@@ -22,4 +22,11 @@
     <priority>0.6</priority>
   </url>
 
+  <url>
+    <loc>https://vega-tur.pp.ua/tours/hoverla.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
 </urlset>

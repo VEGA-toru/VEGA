@@ -124,6 +124,13 @@ fbq('track', 'ViewContent', {content_name: 'Говерла 2061'});
   .more a{display:inline-block;margin:4px 8px 4px 0;}
   footer{padding:26px 0 42px;color:var(--muted);font-size:.87rem;text-align:center;}
   @media (max-width:640px){.btn{width:100%;justify-content:center;}}
+
+    .hero-photo{border:0;padding:0;background:none;min-height:0;}
+    .hero-photo img{display:block;width:100%;height:auto;}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+    .gallery figure{margin:0;}
+    .gallery img{width:100%;height:auto;border-radius:12px;display:block;}
+    @media (max-width:700px){.gallery{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
@@ -137,7 +144,12 @@ fbq('track', 'ViewContent', {content_name: 'Говерла 2061'});
 
 <div class="wrap">
   <div class="hero">
-    <div class="hero-photo">Фото з Говерли з'являться тут — додамо найближчим часом</div>
+    <div class="hero-photo">
+      <picture>
+        <source srcset="/img/hoverla-1-1600.webp" type="image/webp">
+        <img src="/img/hoverla-1-1600.jpg" alt="Група туристів на вершині Говерли з українським прапором" width="1600" height="900" fetchpriority="high">
+      </picture>
+    </div>
 
     <span class="eyebrow">Один день · найвища точка України</span>
     <h1>Сходження на Говерлу — 2061 м</h1>
@@ -158,6 +170,30 @@ fbq('track', 'ViewContent', {content_name: 'Говерла 2061'});
       <a class="btn ghost" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D1%83" target="_blank" rel="noopener noreferrer">Telegram</a>
     </div>
   </div>
+
+  <section>
+    <h2>Фото з Говерли</h2>
+    <div class="gallery">
+      <figure>
+        <picture>
+          <source srcset="/img/hoverla-2-1200.webp" type="image/webp">
+          <img src="/img/hoverla-2-1200.jpg" alt="Краєвид із хребта на Говерлу та Чорногору" width="1200" height="800" loading="lazy">
+        </picture>
+      </figure>
+      <figure>
+        <picture>
+          <source srcset="/img/hoverla-3-1200.webp" type="image/webp">
+          <img src="/img/hoverla-3-1200.jpg" alt="Група підіймається до вершини Говерли" width="1200" height="800" loading="lazy">
+        </picture>
+      </figure>
+      <figure>
+        <picture>
+          <source srcset="/img/hoverla-4-1200.webp" type="image/webp">
+          <img src="/img/hoverla-4-1200.jpg" alt="Туристи на кам'янистій стежці до Говерли" width="1200" height="800" loading="lazy">
+        </picture>
+      </figure>
+    </div>
+  </section>
 
   <section>
     <h2>Як ми йдемо</h2>

@@ -116,6 +116,13 @@ fbq('track', 'ViewContent', {content_name: 'Озірна та озеро Син�
   .more a{display:inline-block;margin:4px 8px 4px 0;}
   footer{padding:26px 0 42px;color:var(--muted);font-size:.87rem;text-align:center;}
   @media (max-width:640px){.btn{width:100%;justify-content:center;}}
+
+    .hero-photo{border:0;padding:0;background:none;min-height:0;}
+    .hero-photo img{display:block;width:100%;height:auto;}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+    .gallery figure{margin:0;}
+    .gallery img{width:100%;height:auto;border-radius:12px;display:block;}
+    @media (max-width:700px){.gallery{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
@@ -129,7 +136,12 @@ fbq('track', 'ViewContent', {content_name: 'Озірна та озеро Син�
 
 <div class="wrap">
   <div class="hero">
-    <div class="hero-photo">Фото з Озірної та Синевиру з'являться тут — додамо найближчим часом</div>
+    <div class="hero-photo">
+      <picture>
+        <source srcset="/img/ozirna-1-1600.webp" type="image/webp">
+        <img src="/img/ozirna-1-1600.jpg" alt="Група туристів на полонині над озером Синевир" width="1600" height="900" fetchpriority="high">
+      </picture>
+    </div>
 
     <span class="eyebrow">Один день · панорамна вершина і найбільше високогірне озеро України</span>
     <h1>«Погляд зверху»: гора Озірна та озеро Синевир</h1>
@@ -153,6 +165,30 @@ fbq('track', 'ViewContent', {content_name: 'Озірна та озеро Син�
   <section>
     <h2>Чим вражає маршрут</h2>
     <p>Природа Ґорган тут просто неповторна: суцільна тиша, спокій і справжнє поєднання з дикими Карпатами — часом на маршруті зустрічаємо лише пару людей, а то й узагалі нікого. 95% туристів бачили озеро Синевир знизу, але в такому панорамному ракурсі з висоти його не бачив майже ніхто. Це справжній «вау»-ефект, від якого ледве забираєш людей із гори!</p>
+  </section>
+
+  <section>
+    <h2>Фото з Озірної та озера Синевир</h2>
+    <div class="gallery">
+      <figure>
+        <picture>
+          <source srcset="/img/ozirna-2-1200.webp" type="image/webp">
+          <img src="/img/ozirna-2-1200.jpg" alt="Хутори на полонині біля Синевиру" width="1200" height="800" loading="lazy">
+        </picture>
+      </figure>
+      <figure>
+        <picture>
+          <source srcset="/img/ozirna-3-1200.webp" type="image/webp">
+          <img src="/img/ozirna-3-1200.jpg" alt="Туристки з прапором на тлі Ґорґан" width="1200" height="800" loading="lazy">
+        </picture>
+      </figure>
+      <figure>
+        <picture>
+          <source srcset="/img/ozirna-4-1200.webp" type="image/webp">
+          <img src="/img/ozirna-4-1200.jpg" alt="Озеро Синевир з альтанкою на березі" width="1200" height="800" loading="lazy">
+        </picture>
+      </figure>
+    </div>
   </section>
 
   <section>

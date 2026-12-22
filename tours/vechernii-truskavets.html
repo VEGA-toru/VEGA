@@ -114,6 +114,13 @@ fbq('track', 'ViewContent', {content_name: 'Вечірній Трускавец�
   .more a{display:inline-block;margin:4px 8px 4px 0;}
   footer{padding:26px 0 42px;color:var(--muted);font-size:.87rem;text-align:center;}
   @media (max-width:640px){.btn{width:100%;justify-content:center;}}
+
+    .hero-photo{border:0;padding:0;background:none;min-height:0;}
+    .hero-photo img{display:block;width:100%;height:auto;}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+    .gallery figure{margin:0;}
+    .gallery img{width:100%;height:auto;border-radius:12px;display:block;}
+    @media (max-width:700px){.gallery{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
@@ -127,7 +134,12 @@ fbq('track', 'ViewContent', {content_name: 'Вечірній Трускавец�
 
 <div class="wrap">
   <div class="hero">
-    <div class="hero-photo">Фото вечірнього Трускавця з'являться тут — додамо найближчим часом</div>
+    <div class="hero-photo">
+      <picture>
+        <source srcset="/img/vecherniy-1-1600.webp" type="image/webp">
+        <img src="/img/vecherniy-1-1600.jpg" alt="Вечірній Трускавець: бювет мінеральних вод і бронзовий птах-гусак" width="1600" height="900" fetchpriority="high">
+      </picture>
+    </div>
 
     <span class="eyebrow">Дві години · вечірнє місто</span>
     <h1>Вечірня екскурсія Трускавцем «Сміх та гріх»</h1>
@@ -160,6 +172,30 @@ fbq('track', 'ViewContent', {content_name: 'Вечірній Трускавец�
       <li>Легкий настрій і заряд позитиву перед вашим вечірнім відпочинком у закладах курорту.</li>
     </ul>
     <p>Незалежно від того, чи ви лише плануєте свою відпустку, чи вже насолоджуєтеся відпочинком у Трускавці — ця прогулянка подарує вам свіжий погляд на знайоме місто.</p>
+  </section>
+
+  <section>
+    <h2>Фото вечірнього Трускавця</h2>
+    <div class="gallery">
+      <figure>
+        <picture>
+          <source srcset="/img/vecherniy-2-1200.webp" type="image/webp">
+          <img src="/img/vecherniy-2-1200.jpg" alt="Старовинна дерев'яна будівля ввечері, ілюмінація" width="1200" height="800" loading="lazy">
+        </picture>
+      </figure>
+      <figure>
+        <picture>
+          <source srcset="/img/vecherniy-3-1200.webp" type="image/webp">
+          <img src="/img/vecherniy-3-1200.jpg" alt="Альтанка в парку Трускавця з нічною підсвіткою" width="1200" height="800" loading="lazy">
+        </picture>
+      </figure>
+      <figure>
+        <picture>
+          <source srcset="/img/vecherniy-4-1200.webp" type="image/webp">
+          <img src="/img/vecherniy-4-1200.jpg" alt="Готель із дерев'яними балконами у вечірньому Трускавці" width="1200" height="800" loading="lazy">
+        </picture>
+      </figure>
+    </div>
   </section>
 
   <section>

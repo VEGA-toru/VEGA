@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1112206997668752');
+fbq('track', 'PageView');
+
+(function () {
+  function tourName(a) {
+    var card = a.closest ? a.closest('.tour-card') : null;
+    var h = card ? card.querySelector('h3') : null;
+    return h ? h.textContent.trim().slice(0, 60) : 'site';
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a') : null;
+    if (!a || typeof fbq !== 'function') return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('tel:') !== 0 && href.indexOf('viber:') !== 0 && href.indexOf('t.me') === -1) return;
+    fbq('track', 'Contact', { content_name: tourName(a) });
+  });
+  document.addEventListener('toggle', function (e) {
+    if (!e.target || e.target.tagName !== 'DETAILS' || !e.target.open) return;
+    if (typeof fbq !== 'function') return;
+    var card = e.target.closest ? e.target.closest('.tour-card') : null;
+    var h = card ? card.querySelector('h3') : null;
+    fbq('track', 'ViewContent', { content_name: h ? h.textContent.trim().slice(0, 60) : 'site' });
+  }, true);
+})();
+</script>
+<!-- End Meta Pixel Code -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z2ZVCCCWDT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Z2ZVCCCWDT');
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a') : null;
+    if (!a || typeof gtag !== 'function') return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('tel:') !== 0 && href.indexOf('viber:') !== 0 && href.indexOf('t.me') === -1) return;
+    var card = a.closest('.tour-card');
+    var h = card ? card.querySelector('h3') : null;
+    gtag('event', 'contact_click', {
+      contact_type: href.indexOf('tel:') === 0 ? 'phone' : (href.indexOf('viber:') === 0 ? 'viber' : 'telegram'),
+      tour: h ? h.textContent.trim().slice(0, 60) : '',
+      page: location.pathname,
+      link_text: (a.textContent || '').trim().slice(0, 40)
+    });
+  });
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Екскурсії з Трускавця 2026 — Карпати, замки. Від 800 грн</title>
+<meta name="description" content="Автобусні екскурсії та піші походи з Трускавця: Косино, Буковель, Ужгород, Синевир, Боржава, Говерла. Виїзд щотижня, бронювання за телефоном.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,900&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+    :root{
+        --night:#0b1f2a;
+        --steam:#f4ead9;
+        --gold:#c98a2c;
+        --teal:#4f8a8b;
+        --ink:#241b14;
+        --card:#fffaf2;
+    }
+    *{margin:0;padding:0;box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{
+        font-family:'Work Sans', sans-serif;
+        background:var(--steam);
+        color:var(--ink);
+    }
+    h1,h2,h3{font-family:'Fraunces', serif;}
+    a{color:inherit;}
+
+    /* Header */
+    header{
+        background:rgba(11,31,42,0.95);
+        padding:15px 5%;
+        position:fixed;
+        width:100%;
+        top:0;
+        z-index:1000;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        border-bottom:2px solid var(--gold);
+    }
+    .logo{color:#fff;font-size:1.6rem;font-weight:800;letter-spacing:2px;font-family:'Work Sans',sans-serif;}
+    .logo span{color:var(--gold);}
+    .back-link{
+        color:#f4ead9;
+        text-decoration:none;
+        font-weight:600;
+        font-size:0.95rem;
+        border:1px solid rgba(244,234,217,0.4);
+        padding:8px 16px;
+        border-radius:30px;
+        transition:.25s;
+    }
+    .back-link:hover{background:rgba(244,234,217,0.12);}
+
+    /* Hero — same style as the main page, festive photo */
+    .hero {
+        position:relative;
+        min-height:min(900px,100svh);
+        display:grid;
+        grid-template-columns:minmax(0,1fr) minmax(280px,0.9fr);
+        align-items:center;
+        gap:36px;
+        text-align:left;
+        color:white;
+        padding:110px 6% 48px;
+        background:radial-gradient(ellipse at 75% 48%, #254d63 0, #0b1f2a 66%);
+        overflow:hidden;
+    }
+    .hero-copy{position:relative;z-index:2;max-width:680px;}
+    .hero-image{display:block;height:min(76vh,820px);width:auto;max-width:100%;object-fit:contain;justify-self:center;border-radius:16px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.28));}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-start;}
+    .evening-poster{background:var(--night);padding:34px 5%;text-align:center;}
+    .evening-poster img{display:block;width:min(100%,520px);height:auto;margin:0 auto;border-radius:8px;}
+    .evening-poster a{display:inline-block;margin-top:16px;color:#fff;background:var(--gold);padding:13px 24px;text-decoration:none;font-weight:700;border-radius:6px;}
+    .hero h1 { font-size: clamp(2.8rem, 4.8vw, 4.2rem); line-height:1.04; text-transform: uppercase; margin-bottom: 16px; }
+    .hero p { font-size: clamp(1.1rem, 1.7vw, 1.45rem); max-width: 640px; margin-bottom: 26px; font-weight: 400; line-height:1.5; }
+
+    .btn-gold{
+        background:var(--gold);
+        color:#fff;
+        padding:15px 34px;
+        text-decoration:none;
+        font-weight:700;
+        border-radius:6px;
+        transition:.25s;
+        display:inline-block;
+    }
+    .btn-gold:hover{background:#b3781f;transform:translateY(-2px);}
+
+    .btn-main {
+        background: #f39c12;
+        color: white;
+        padding: 15px 40px;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 5px;
+        text-transform: uppercase;
+        transition: 0.3s;
+        display: inline-block;
+    }
+    .btn-main:hover { background: #e67e22; transform: scale(1.05); }
+
+    /* Wave divider */
+    .wave{display:block;width:100%;height:70px;margin-top:-3px;}
+
+    /* Intro strip */
+    .intro{
+        text-align:center;
+        max-width:720px;
+        margin:0 auto;
+        padding:60px 20px 20px;
+        color:#5a4c3c;
+        font-size:1.08rem;
+        line-height:1.6;
+    }
+
+    /* Category filter labels */
+    .legend{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:14px;
+        padding:10px 5% 50px;
+    }
+    .legend span{
+        font-size:0.85rem;
+        font-weight:600;
+        padding:7px 16px;
+        border-radius:30px;
+        background:var(--card);
+        border:1px solid rgba(36,27,20,0.12);
+    }
+    .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;}
+    .dot.thermal{background:var(--teal);}
+    .dot.winter{background:#7b8fa1;}
+    .dot.history{background:var(--gold);}
+    .dot.evening{background:#8a5c8f;}
+
+    /* Routes grid — same card style as the trekking page */
+    .tours-grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+        gap:30px;
+        padding:0 5% 70px;
+        max-width:1300px;
+        margin:0 auto;
+    }
+    .tour-card{
+        background:#fff;
+        border-radius:15px;
+        overflow:hidden;
+        box-shadow:0 10px 20px rgba(0,0,0,0.1);
+        transition:0.3s;
+        position:relative;
+    }
+    .tour-card:hover{transform:translateY(-10px);}
+
+    .tour-img{
+        display:block;
+        width:100%;
+        height:250px;
+        object-fit:cover;
+        object-position:center;
+        background-color:#0b1f2a;
+    }
+    .tour-content{padding:25px;}
+    .tour-details{margin:18px 0 8px;border-top:1px solid rgba(15,32,39,.16);border-bottom:1px solid rgba(15,32,39,.16);}
+    .tour-details summary{cursor:pointer;list-style:none;padding:14px 0;font-weight:800;color:#000;}
+    .tour-details summary::-webkit-details-marker{display:none;}
+    .tour-details summary::after{content:"＋";float:right;color:#f39c12;font-size:1.15rem;}
+    .tour-details[open] summary::after{content:"−";}
+    .tour-details-content{padding:0 0 16px;font-size:.94rem;line-height:1.55;}
+    .tour-details-content h4{margin:14px 0 8px;color:#0f2027;font-size:1rem;}
+    .tour-details-content h4.expenses-heading{color:#000;font-weight:800;}
+    .tour-details-content .expense-line{color:#000;font-weight:700;}
+    .tour-details-content .expense-line strong{color:#000;font-weight:800;}
+    .tour-details-content .expense-list{margin:8px 0 12px;padding-left:22px;}
+    .tour-details-content .expense-list li{margin:8px 0;line-height:1.5;}
+    .tour-details-content ul{padding-left:20px;}
+    .tour-details-content li{margin:4px 0;}
+    .tour-label{
+        position:absolute;
+        top:15px;
+        right:15px;
+        color:#fff;
+        padding:5px 15px;
+        font-weight:bold;
+        border-radius:20px;
+        font-size:0.85rem;
+    }
+    .tour-label.thermal{background:var(--teal);}
+    .tour-label.winter{background:#7b8fa1;}
+    .tour-label.history{background:var(--gold);}
+    .tour-label.evening{background:#8a5c8f;}
+    .tour-stats{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;margin:15px 0;font-size:0.9rem;color:#777;font-weight:bold;}
+    .price{font-size:1.5rem;color:var(--night);font-weight:800;}
+
+    /* Contact bar */
+    .contact-bar{
+        background:var(--night);
+        padding:50px 5%;
+        text-align:center;
+        color:#f4ead9;
+    }
+    .contact-bar h2{font-size:1.7rem;margin-bottom:10px;font-weight:650;}
+    .contact-bar p{color:#c8d3d6;margin-bottom:22px;}
+    .social-btns{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;}
+    .social-btns .social-facebook{background:#1877f2;}
+    .social-btns .social-facebook:hover{background:#166fe5;}
+    .social-btns .social-youtube{background:#ff0000;}
+    .social-btns .social-youtube:hover{background:#d90000;}
+    .social-btns .social-instagram{background:linear-gradient(45deg,#ffd600 0%,#ff7a00 36%,#ff3040 70%,#c13584 100%);}
+    .social-btns .social-instagram:hover{filter:brightness(.92);}
+
+    footer{text-align:center;padding:22px;color:#8a7a63;font-size:0.85rem;background:var(--steam);}
+
+    @media (max-width:768px){
+        header{padding:12px 4%;gap:10px;}
+        .logo{font-size:1.35rem;letter-spacing:1px;}
+        .back-link{font-size:.82rem;padding:8px 12px;}
+        .hero{position:relative;display:flex;min-height:100svh;height:auto;grid-template-columns:1fr;text-align:center;justify-content:flex-end;padding:92px 18px 30px;}
+        .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(5,20,31,.06) 0%,rgba(5,20,31,.18) 40%,rgba(5,20,31,.88) 100%);}
+        .hero-image{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center 36%;border-radius:0;filter:none;opacity:.82;}
+        .hero-copy{margin-top:auto;width:100%;padding:22px 14px 18px;background:linear-gradient(180deg,rgba(11,31,42,0),rgba(11,31,42,.9));}
+        .hero h1{font-size:clamp(2rem,8vw,2.7rem);text-wrap:balance;margin-bottom:12px;}
+        .hero p{font-size:1.05rem;margin-bottom:18px;}
+        .hero-actions{display:grid;grid-template-columns:1fr;gap:10px;}
+        .hero-actions .btn-gold{width:100%;}
+        .tours-grid{grid-template-columns:1fr;gap:18px;padding:0 4% 44px;}
+        .tour-content{padding:18px;}
+        .tour-stats{justify-content:flex-start;font-size:.86rem;}
+        .tour-content>div{flex-wrap:wrap;gap:10px;}
+        .legend{padding:10px 4% 26px;}
+        .evening-poster{padding:22px 0;}
+        .evening-poster img{width:100%;border-radius:0;}
+        .evening-poster a{margin:14px 4% 0;}
+        .contact-bar{padding:34px 5%;}
+        .social-btns{gap:12px;}
+    }
+
+    /* Shared VEGA-TUR styling, matched to the trekking page */
+    :root{
+        --night:#0f2027;
+        --steam:#f4f4f4;
+        --gold:#f39c12;
+        --teal:#2c5364;
+        --ink:#333333;
+        --card:#ffffff;
+    }
+    body{font-family:'Segoe UI',Roboto,sans-serif;background:var(--steam);color:var(--ink);}
+    h1,h2,h3{font-family:'Segoe UI',Roboto,sans-serif;}
+    header{background:rgba(15,32,39,.95);border-bottom:2px solid var(--gold);}
+    .logo{font-family:'Segoe UI',Roboto,sans-serif;font-size:1.8rem;}
+    .logo span{color:var(--gold);}
+    .back-link{color:#fff;border-color:rgba(255,255,255,.45);}
+    .back-link:hover{background:rgba(255,255,255,.12);}
+    .hero{background-color:var(--night);}
+    .hero h1{font-weight:800;letter-spacing:.01em;}
+    .btn-gold,.btn-main{background:var(--gold);color:#fff;border-radius:5px;}
+    .btn-gold:hover,.btn-main:hover{background:#e67e22;}
+    .intro{color:#333;}
+    .legend span{background:#fff;border-color:rgba(15,32,39,.15);}
+    .tour-card{background:#fff;border-radius:15px;box-shadow:0 10px 20px rgba(0,0,0,.1);}
+    .tour-card:hover{transform:translateY(-10px);}
+    .tour-label.thermal{background:#2c5364;}
+    .tour-label.winter{background:#607d8b;}
+    .tour-label.history{background:#f39c12;}
+    .tour-stats{color:#666;}
+    .price{color:#0f2027;}
+    .contact-bar{background:#f39c12;color:#fff;}
+    .contact-bar p{color:#fff;}
+    footer{background:#f4f4f4;color:#666;}
+    #business-promo{background:#0f2027!important;color:#fff!important;}
+    #business-promo p{color:#e7edf0!important;}
+    @media(max-width:768px){
+        .logo{font-size:1.35rem;letter-spacing:1px;}
+        .tour-card:hover{transform:none;}
+    }
+
+    picture{display:contents;}
+        .hero-copy{text-align:left;margin-inline:0;}
+    .hero h1{font-size:clamp(2.6rem,6.4vw,4.9rem);line-height:1.02;letter-spacing:.01em;}
+    @media (max-width:640px){
+        .hero-copy{padding:26px 20px 24px;text-align:left;background:linear-gradient(180deg,rgba(11,31,42,0) 0%,rgba(11,31,42,.94) 58%);}
+        .hero h1{font-size:clamp(1.95rem,8.4vw,2.7rem);line-height:1.08;letter-spacing:.005em;text-wrap:balance;margin-bottom:10px;}
+        .hero p{font-size:1rem;line-height:1.5;max-width:33ch;margin-bottom:0;color:rgba(255,255,255,.9);}
+    }
+        /* HERO v2: photo as full-bleed background on every screen */
+    .hero{position:relative;display:flex;align-items:center;justify-content:flex-start;
+        min-height:100svh;padding:104px 6% 56px;overflow:hidden;
+        background:#08161e;text-align:left;}
+    .hero picture{display:contents;}
+    .hero .hero-image{position:absolute;inset:0;z-index:0;width:100%;height:100%;max-width:none;
+        object-fit:cover;object-position:right top;opacity:1;filter:none;border-radius:0;}
+    .hero::before{content:"";position:absolute;inset:0;z-index:1;
+        background:
+            linear-gradient(180deg,rgba(6,17,24,0) 40%,rgba(6,17,24,.55) 68%,rgba(6,17,24,.95) 100%),
+            linear-gradient(90deg,rgba(6,17,24,.93) 0%,rgba(6,17,24,.78) 18%,rgba(6,17,24,.28) 38%,rgba(6,17,24,0) 56%);}
+    .hero-copy{position:relative;z-index:2;max-width:540px;margin:0;padding:0;background:none;text-align:left;}
+    .hero h1{font-size:clamp(2.5rem,4.9vw,4.6rem);line-height:1.03;letter-spacing:.005em;
+        text-wrap:balance;margin-bottom:16px;color:#fff;}
+    .hero p{font-size:clamp(1rem,1.3vw,1.18rem);line-height:1.5;max-width:44ch;
+        margin-bottom:26px;color:rgba(255,255,255,.9);}
+    .hero-actions{display:flex;gap:12px;justify-content:flex-start;flex-wrap:wrap;}
+    .hero-actions .btn-gold{min-width:170px;text-align:center;}
+    @media (max-width:1024px){
+        .hero{min-height:100svh;align-items:flex-end;justify-content:flex-start;
+            padding:88px 0 20px 0;text-align:left!important;}
+        .hero::before{background:linear-gradient(180deg,rgba(6,17,24,0) 30%,rgba(6,17,24,.55) 60%,rgba(6,17,24,.96) 100%);}
+        .hero .hero-image{object-position:center 26%;}
+        .hero-copy{position:relative;z-index:2;width:100%;max-width:none;margin:0!important;
+            padding:0 14px 0 6px!important;text-align:left!important;background:none!important;}
+        .hero h1{font-size:clamp(1.7rem,7.4vw,2.35rem)!important;line-height:1.08!important;
+            text-align:left!important;margin-left:0!important;margin-bottom:10px!important;
+            max-width:9.5ch;text-wrap:balance;}
+        .hero p{font-size:.95rem!important;line-height:1.5!important;text-align:left!important;
+            margin-left:0!important;margin-bottom:16px!important;max-width:21ch;color:rgba(255,255,255,.92)!important;}
+        .hero-actions{justify-content:flex-start!important;display:flex!important;gap:10px;}
+        .hero-actions .btn-gold{width:auto!important;min-width:0!important;padding:12px 26px!important;}
+    }
+    @media (max-width:1024px){
+        .hero{justify-content:flex-start;text-align:left;padding-left:4px;padding-right:10px;}
+        .hero-copy{text-align:left;margin-left:0;margin-right:auto;padding-left:0;padding-right:0;max-width:none;width:100%;}
+        .hero h1,.hero p{text-align:left;margin-left:0;}
+        .hero-actions{justify-content:flex-start;}
+    }
+
+    .order-group{display:flex;flex-direction:column;align-items:flex-end;gap:4px;}
+    .order-group .btn-main{padding:10px 20px;}
+    .order-alt{font-size:.78rem;color:#7d8f99;}
+    .order-alt a{color:#0f6b8f;text-decoration:none;border-bottom:1px dotted #9fc3d3;}
+    .order-alt .dot{margin:0 5px;color:#b9c6cd;}
+
+    /* ---- readable tour details (both pages) ---- */
+    .tour-details{margin:18px 0 6px;border-top:1px solid rgba(15,32,39,.12);}
+    .tour-details summary{display:flex;align-items:center;justify-content:space-between;gap:12px;
+        cursor:pointer;list-style:none;padding:13px 16px;background:#f4ead9;border-radius:12px;
+        font-weight:800;color:#0f2027;font-size:.95rem;line-height:1.35;transition:background .2s;}
+    .tour-details summary:hover{background:#efe0c6;}
+    .tour-details summary::-webkit-details-marker{display:none;}
+    .tour-details summary::after{content:"＋";color:#c9821a;font-size:1.2rem;line-height:1;flex:0 0 auto;}
+    .tour-details[open] summary::after{content:"−";}
+    .tour-details[open] summary{border-radius:12px 12px 0 0;}
+    .tour-details-content{padding:18px 18px 20px;background:#fffdf8;border:1px solid #efe3cc;border-top:0;
+        border-radius:0 0 12px 12px;font-size:.95rem;line-height:1.68;color:#2f3d45;}
+    .tour-details-content p{margin:0 0 14px;}
+    .tour-details-content p:last-child{margin-bottom:0;}
+    .tour-details-content strong{color:#12232c;}
+    .tour-details-content h4{display:flex;align-items:center;gap:9px;margin:22px 0 12px;
+        color:#0f2027;font-size:1rem;line-height:1.3;}
+    .tour-details-content h4::before{content:"";width:4px;height:17px;background:#c9821a;border-radius:2px;flex:0 0 auto;}
+    .tour-details-content h4:first-child{margin-top:0;}
+    .tour-details-content ul{margin:0 0 14px;padding:0;list-style:none;}
+    .tour-details-content ul:last-child{margin-bottom:0;}
+    .tour-details-content li{position:relative;padding-left:20px;margin:0 0 9px;line-height:1.62;}
+    .tour-details-content li:last-child{margin-bottom:0;}
+    .tour-details-content li::before{content:"•";position:absolute;left:3px;top:0;color:#c9821a;font-weight:800;}
+    .tour-details-content .expense-list{background:#fdf3e2;border:1px solid #f0dfc2;border-radius:12px;
+        padding:14px 16px;margin:10px 0 6px;}
+    .tour-details-content .expense-list li{padding-left:22px;margin:0 0 10px;font-weight:600;color:#1d2a31;}
+    .tour-details-content .expense-list li:last-child{margin-bottom:0;}
+    .tour-details-content .expense-list li::before{content:"₴";left:0;color:#b8791c;font-size:.95rem;}
+    .tour-details-content .expense-line{font-weight:600;color:#1d2a31;margin:10px 0 0;}
+    .tour-content > p{font-size:.96rem;line-height:1.6;color:#2f3d45;}
+
+    .hero-lead{font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.55;color:rgba(255,255,255,.92);max-width:46ch;margin:0 0 18px;}
+
+        @media (min-width:1025px){
+        .hero{align-items:flex-end;padding:120px 6% 58px;}
+        .hero::before{background:
+            linear-gradient(180deg,rgba(6,17,24,0) 26%,rgba(6,17,24,.42) 58%,rgba(6,17,24,.94) 100%),
+            linear-gradient(90deg,rgba(6,17,24,.72) 0%,rgba(6,17,24,0) 52%);}
+        .hero-copy{max-width:740px;}
+        .hero h1{font-size:clamp(2.2rem,4.1vw,3.7rem);margin-bottom:12px;}
+        .hero .hero-lead{max-width:60ch;margin-bottom:20px;}
+    }
+
+    /* reviews call to action */
+    .reviews-cta{margin:36px 0;padding:30px 24px;text-align:center;border-radius:18px;
+        background:linear-gradient(135deg,#fffaf0,#fdf3e2);border:1px solid #efe0c4;}
+    .reviews-cta h2{font-family:"Fraunces",Georgia,serif;font-size:clamp(1.25rem,2.4vw,1.6rem);
+        color:#12232c;margin:0 0 10px;}
+    .reviews-cta p{max-width:62ch;margin:0 auto 20px;color:#46545c;font-size:.96rem;line-height:1.6;}
+    .reviews-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
+    .rv-btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:10px;
+        text-decoration:none;font-weight:700;font-size:.96rem;transition:transform .15s,opacity .15s;}
+    .rv-btn:hover{transform:translateY(-2px);opacity:.94;}
+    .rv-btn.google{background:#fff;color:#1a1206;border:1px solid #d8c9a8;}
+    .rv-btn.facebook{background:#1877f2;color:#fff;}
+    @media (max-width:600px){.rv-btn{width:100%;justify-content:center;}}
+
+    .reviews-cta .reviews-btns{justify-content:center;}
+    .reviews-cta .rv-btn.google{background:#fff;color:#1f2a31;border:1px solid #ded0b4;
+        padding:16px 32px;font-size:1rem;font-weight:700;border-radius:12px;
+        box-shadow:0 6px 18px rgba(0,0,0,.08);min-width:300px;justify-content:center;}
+    .reviews-cta .rv-btn.google:hover{box-shadow:0 10px 24px rgba(0,0,0,.12);}
+    .reviews-cta .g-ico{flex:0 0 auto;}
+    .rv-btn.facebook{display:none;}
+
+    .tours-title{font-family:"Fraunces",Georgia,serif;font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.2;margin:30px 0 8px;}
+
+    .btn-details{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;
+        border:2px solid #b8791c;color:#b8791c;text-decoration:none;font-weight:800;font-size:.95rem;
+        transition:background .2s,color .2s;background:transparent;}
+    .btn-details:hover{background:#b8791c;color:#fff;}
+</style>
+<link rel="canonical" href="https://vega-tur.pp.ua/avtobusni-ekskursii.html">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" as="image" href="img/hero-desk-1920.webp" imagesrcset="img/hero-desk-1200.webp 1200w, img/hero-desk-1920.webp 1920w" imagesizes="100vw" media="(min-width:1025px)" type="image/webp">
+<link rel="preload" as="image" href="img/bus-hero-720.webp" imagesrcset="img/bus-hero-480.webp 480w, img/bus-hero-720.webp 720w, img/bus-hero-941.webp 941w" imagesizes="100vw" media="(max-width:1024px)" type="image/webp">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VEGA-ТУР Трускавець">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:url" content="https://vega-tur.pp.ua/avtobusni-ekskursii.html">
+<meta property="og:title" content="Екскурсії з Трускавця 2026 — Карпати, замки. Від 800 грн">
+<meta property="og:description" content="Автобусні екскурсії та піші походи з Трускавця: Косино, Буковель, Ужгород, Синевир, Боржава, Говерла. Виїзд щотижня, бронювання за телефоном.">
+<meta property="og:image" content="https://vega-tur.pp.ua/img/logo-vega.png">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="800">
+<meta property="og:image:alt" content="Зимовий Буковель — гірськолижний курорт у Карпатах">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<header>
+    <div class="logo">VEGA<span>-ТУР</span></div>
+    <a href="trekking.html" class="back-link">← Піші маршрути</a>
+</header>
+
+<section class="hero">
+    <picture><source media="(min-width:1025px)" type="image/webp" srcset="img/hero-desk-1200.webp 1200w, img/hero-desk-1920.webp 1920w" sizes="100vw"><source type="image/webp" srcset="img/bus-hero-480.webp 480w, img/bus-hero-720.webp 720w, img/bus-hero-941.webp 941w" sizes="100vw"><img class="hero-image" src="img/bus-hero-720.jpg" alt="Лижниця VEGA-ТУР серед засніжених Карпат" fetchpriority="high" decoding="async"></picture>
+    <div class="hero-copy">
+        <h1>СВЯТКУЙ з VEGA-ТУР!</h1>
+        <p class="hero-lead">Автобусні екскурсії та піші походи з Трускавця: Косино, Буковель, Ужгород, Синевир, Боржава, Говерла. Виїзд щотижня, ціни від 800 грн. Ми піклуємось про ваш відпочинок.</p>
+        <div class="hero-actions">
+            <a class="btn-gold" href="about.html">Про нас</a>
+        </div>
+    </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1200 70" preserveAspectRatio="none">
+    <path d="M0,40 C300,90 900,0 1200,40 L1200,0 L0,0 Z" fill="#0b1f2a"></path>
+    <path d="M0,40 C300,90 900,0 1200,40 L1200,70 L0,70 Z" fill="#f4ead9"></path>
+</svg>
+
+<p class="intro">VEGA-ТУР запрошує на автобусні екскурсії з Трускавця впродовж року: термальні води, замки, міста, природа й зимові розваги в Карпатах. Дати виїздів можуть змінюватися залежно від набору групи, тож телефонуйте та бронюйте завчасно!<br><strong>Відпочивайте з VEGA-ТУР! 📞 +380674296132, +380502278002</strong></p>
+
+<div class="social-btns" aria-label="Соціальні мережі">
+    <a href="https://www.facebook.com/volodimir.bukalo.2025" class="btn-gold social-facebook" target="_blank" rel="noopener noreferrer">FACEBOOK</a>
+    <a href="https://www.youtube.com/@VEGA-TUR" class="btn-gold social-youtube" target="_blank" rel="noopener noreferrer">YOUTUBE</a>
+    <a href="https://www.instagram.com/vega.tur.truskavec/" class="btn-gold social-instagram" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+</div>
+
+<h2 class="tours-title">Наші тури з Трускавця</h2>
+<div class="tours-grid" id="routes">
+
+    <div class="tour-card">
+        <picture><source type="image/webp" srcset="img/bus-vecherniy-400.webp 400w, img/bus-vecherniy-800.webp 800w, img/bus-vecherniy-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-vecherniy-800.jpg" width="1200" height="800" alt="Вечірня прогулянка Трускавцем" loading="lazy" decoding="async"></picture>
+        <div class="tour-content">
+            <h3>Вечірній Трускавець</h3>
+            <div class="tour-stats"><span>⏱️ 16:00–18:00</span><span>💰 150 грн</span><span>📅 Середа та субота</span></div>
+            <p><strong>Вечірня екскурсія по Трускавцю «Сміх та гріх».</strong> Запрошуємо на веселу пішохідну прогулянку центральною частиною міста. Відкрийте Трускавець з іншого боку: його архітектуру, історії курорту, легенди й кумедні байки.</p>
+            
+            <p style="margin:14px 0 0"><a href="/tours/vechernii-truskavets.html" class="btn-details">Детальніше про екскурсію →</a></p>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:20px;">
+                <span class="price">150 грн</span>
+                <a href="tel:+380674296132" class="btn-main" style="padding:10px 20px;">Зателефонувати</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="tour-card">
+        <picture><source type="image/webp" srcset="img/bus-uzhhorod-400.webp 400w, img/bus-uzhhorod-800.webp 800w, img/bus-uzhhorod-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-uzhhorod-800.jpg" width="1200" height="1200" alt="Зимовий круїз історичними центрами Ужгорода й Мукачева та замками Закарпаття" loading="lazy" decoding="async"></picture>
+        <div class="tour-content">
+            <h3>Круїз по Закарпаттю: Ужгород — Мукачево</h3>
+            <div class="tour-stats"><span>⏱️ 6:00–20:00</span><span>💰 1400 грн</span><span>📅 Неділя</span></div>
+            <p><strong>Екскурсія з Трускавця до Ужгорода та Мукачева.</strong> Круїз по Закарпаттю: два міста-суперники, два замки, багата історія.</p>
+            
+            <p style="margin:14px 0 0"><a href="/tours/uzhhorod-mukachevo.html" class="btn-details">Детальніше про екскурсію →</a></p>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:20px;">
+                <span class="price">1400 грн</span>
+                <div class="order-group"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D1%8E%D0%B2%D0%B0%D1%82%D0%B8%3A%20%D0%9A%D1%80%D1%83%D1%97%D0%B7%20%D0%BF%D0%BE%20%D0%97%D0%B0%D0%BA%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%82%D1%8E%3A%20%D0%A3%D0%B6%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%20%E2%80%94%20%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%B5%20%E2%80%94%201400%20%D0%B3%D1%80%D0%BD" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="tour-card">
+        <picture><source type="image/webp" srcset="img/bus-berehove-400.webp 400w, img/bus-berehove-800.webp 800w, img/bus-berehove-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-berehove-800.jpg" width="1200" height="800" alt="Автобусна екскурсія до Берегова і термального басейну Жайворонок" loading="lazy" decoding="async"></picture>
+        <div class="tour-content">
+            <h3>Берегове, Закарпаття</h3>
+            <div class="tour-stats"><span>⏱️ 9:00–21:00</span><span>💰 1100 грн</span><span>📅 Субота</span></div>
+            <p><strong>Екскурсія з Трускавця до Берегова.</strong> Відпочиньте в теплій мінеральній воді, скуштуйте закарпатські вина та познайомтеся зі смаками угорської кухні.</p>
+            
+            <p style="margin:14px 0 0"><a href="/tours/berehove.html" class="btn-details">Детальніше про екскурсію →</a></p>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px;">
+                <span class="price">1100 грн</span>
+                <div class="order-group"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D1%8E%D0%B2%D0%B0%D1%82%D0%B8%3A%20%D0%91%D0%B5%D1%80%D0%B5%D0%B3%D0%BE%D0%B2%D0%B5%2C%20%D0%97%D0%B0%D0%BA%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%82%D1%8F%20%E2%80%94%201100%20%D0%B3%D1%80%D0%BD" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tour-card">
+        <picture><source type="image/webp" srcset="img/bus-kosyno-400.webp 400w, img/bus-kosyno-800.webp 800w, img/bus-kosyno-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-kosyno-800.jpg" width="1200" height="800" alt="Автобусна екскурсія до термального комплексу Косино" loading="lazy" decoding="async"></picture>
+        <div class="tour-content">
+            <h3>Косино</h3>
+            <div class="tour-stats"><span>⏱️ 9:00–22:00</span><span>💰 1100 грн</span><span>📅 Четвер</span></div>
+            <p><strong>Екскурсія з Трускавця до Косино.</strong> На вас чекають безкоштовна дегустація закарпатських вин і три години відпочинку в термальних басейнах. У холодну пору вода в басейнах має комфортну температуру +36…+38°C.</p>
+            
+            <p style="margin:14px 0 0"><a href="/tours/kosyno.html" class="btn-details">Детальніше про екскурсію →</a></p>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px;">
+                <span class="price">1100 грн</span>
+                <div class="order-group"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D1%8E%D0%B2%D0%B0%D1%82%D0%B8%3A%20%D0%9A%D0%BE%D1%81%D0%B8%D0%BD%D0%BE%20%E2%80%94%201100%20%D0%B3%D1%80%D0%BD" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    
+
+    <div class="tour-card">
+        <picture><source type="image/webp" srcset="img/bus-bukovel-400.webp 400w, img/bus-bukovel-800.webp 800w, img/bus-bukovel-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-bukovel-800.jpg" width="1200" height="800" alt="Автобусна екскурсія до Буковеля" loading="lazy" decoding="async"></picture>
+        <div class="tour-content">
+            <h3>Буковель (на лижі)</h3>
+            <div class="tour-stats"><span>⏱️ 6:00–21:00</span><span>💰 1700 грн</span><span>📅 За набором групи</span></div>
+            <p><strong>Екскурсія з Трускавця до Буковеля.</strong> Проведіть насичений день у серці Карпат і самі оберіть, яким буде ваш відпочинок: швидкі спуски, водні розваги, СПА чи знайомство з гуцульською культурою.</p>
+            <details class="tour-details">
+                <summary>Деталі програми та витрати</summary>
+                <div class="tour-details-content">
+                    <p>Буковель — гірський курорт біля села Поляниця на Івано-Франківщині. Тут на вас чекають карпатські краєвиди та різні способи провести день.</p>
+                    <p>Любите активний відпочинок? Обирайте лижі або сноуборд, користуйтеся витягами, прокатом спорядження чи заняттями з інструктором. Також можна спробувати тюбінг або родельбан, завітати до етнопарку «Гуцул Ленд», погуляти курортом чи відпочити в аквапарку MAVKA з гірками, басейнами та СПА-зоною.</p>
+                    <h4 class="expenses-heading" class="expenses-heading">Розваги та додаткові витрати</h4><p class="expense-line">Розваги оплачуються окремо. Ціни встановлюють курорт і відповідні локації; доступність залежить від сезону та погоди.</p><ul class="expense-list"><li class="expense-line"><strong>За тарифами курорту — лижні витяги та скі-паси</strong></li><li class="expense-line"><strong>За тарифами прокату — лижі, сноуборди, черевики, шоломи й інше спорядження</strong></li><li class="expense-line"><strong>За тарифами інструктора — заняття з лижного катання та сноубордингу</strong></li><li class="expense-line"><strong>За тарифами атракціонів — тюбінг, родельбан та інші розваги</strong></li><li class="expense-line"><strong>Окремий квиток — етнопарк «Гуцул Ленд», аквапарк MAVKA та СПА-зона</strong></li><li class="expense-line"><strong>За меню — харчування й напої</strong></li></ul><h4>Технологічна карта поїздки</h4>
+                    <ul>
+                        <li><strong>06:00</strong> — збір групи у Трускавці.</li>
+                        <li><strong>06:15</strong> — виїзд.</li>
+                        <li><strong>08:00</strong> — зупинка на сніданок у кафе швидкого харчування.</li>
+                        <li><strong>08:30</strong> — продовження подорожі.</li>
+                        <li><strong>10:00–17:00</strong> — вільний час у Буковелі.</li>
+                        <li><strong>17:00</strong> — виїзд до Трускавця.</li>
+                        <li><strong>21:00</strong> — повернення до Трускавця.</li>
+                    </ul>
+                </div>
+            </details>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px;">
+                <span class="price">1700 грн</span>
+                <div class="order-group"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D1%8E%D0%B2%D0%B0%D1%82%D0%B8%3A%20%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D0%B5%D0%BB%D1%8C%20%28%D0%BD%D0%B0%20%D0%BB%D0%B8%D0%B6%D1%96%29%20%E2%80%94%201700%20%D0%B3%D1%80%D0%BD" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tour-card">
+        <picture><source type="image/webp" srcset="img/bus-borzhava-400.webp 400w, img/bus-borzhava-800.webp 800w, img/bus-borzhava-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-borzhava-800.jpg" width="1200" height="800" alt="Екскурсія на Боржаву: гора Гимба та водоспад Шипіт" loading="lazy" decoding="async"></picture>
+        <div class="tour-content">
+            <h3>Боржава: Гимба та водоспад Шипіт</h3>
+            <div class="tour-stats"><span>⏱️ 9:00–19:00</span><span>💰 1100 грн</span><span>📅 Четвер</span></div>
+            <p><strong>Екскурсія з Трускавця на Боржаву.</strong> Воловецький перевал, підйом канатно-крісельним витягом на гору Гимба та водоспад Шипіт. Оглядова природнича подорож; катання на лижах і санках не передбачене.</p>
+            
+            <p style="margin:14px 0 0"><a href="/tours/borzhava-hymba.html" class="btn-details">Детальніше про екскурсію →</a></p>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px;">
+                <span class="price">1100 грн</span>
+                <div class="order-group"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D1%8E%D0%B2%D0%B0%D1%82%D0%B8%3A%20%D0%97%D0%B8%D0%BC%D0%BE%D0%B2%D0%B0%20%D0%91%D0%BE%D1%80%D0%B6%D0%B0%D0%B2%D0%B0%20%E2%80%94%201200%20%D0%B3%D1%80%D0%BD" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tour-card">
+        <picture><source type="image/webp" srcset="img/bus-synevyr-400.webp 400w, img/bus-synevyr-800.webp 800w, img/bus-synevyr-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-synevyr-800.jpg" width="1200" height="800" alt="Озеро Синевир, ведмежий центр і гора Маковиця" loading="lazy" decoding="async"></picture>
+        <div class="tour-content">
+            <h3>Синевир: озеро, ведмеді та Маковиця</h3>
+            <div class="tour-stats"><span>⏱️ 9:00–20:30</span><span>💰 1200 грн</span><span>📅 П'ятниця</span></div>
+            <p><strong>Екскурсія з Трускавця на Синевир.</strong> Підйом канатною дорогою на гору Маковиця, реабілітаційний центр бурих ведмедів і прогулянка берегами найбільшого гірського озера України.</p>
+            
+            <p style="margin:14px 0 0"><a href="/tours/synevyr.html" class="btn-details">Детальніше про екскурсію →</a></p>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px;">
+                <span class="price">1200 грн</span>
+                <div class="order-group"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D1%8E%D0%B2%D0%B0%D1%82%D0%B8%3A%20%D0%97%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%B9%20%D0%A1%D0%B8%D0%BD%D0%B5%D0%B2%D0%B8%D1%80%20%E2%80%94%201200%20%D0%B3%D1%80%D0%BD" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tour-card">
+        <picture><source type="image/webp" srcset="img/bus-plai-400.webp 400w, img/bus-plai-800.webp 800w, img/bus-plai-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-plai-800.jpg" width="1200" height="1200" alt="Зимова екскурсія на Плай" loading="lazy" decoding="async"></picture>
+        <div class="tour-content">
+            <h3>Зимовий Плай</h3>
+            <div class="tour-stats"><span>⏱️ 9:00–19:30</span><span>💰 900 грн</span><span>📅 Щодня</span></div>
+            <p><strong>Зимова екскурсія з Трускавця до гірськолижного курорту Плай.</strong> Проведіть день серед Карпатських гір: обирайте лижі чи сноуборд, підйом канатно-крісельним витягом або відпочинок у СПА-центрі «Шафран». А після гірських розваг завітайте на вечерю до водоспаду Кам’янка — смачна кухня та мальовничі краєвиди стануть чудовим завершенням подорожі.</p>
+            <details class="tour-details">
+                <summary>Деталі програми та витрати</summary>
+                <div class="tour-details-content">
+                    <p>На курорті Плай кожен може обрати відпочинок до душі: покататися на лижах або сноуборді, піднятися канатно-крісельним витягом чи провести час у СПА-центрі «Шафран». Прокат лиж, сноуборда та спорядження доступний у Козьовій. Щоб не витрачати час на довгу зупинку для харчування на курорті, залишимо більше часу для розваг, а на вечерю вирушимо до водоспаду Кам’янка.</p>
+                    <h4>Технологічна карта поїздки</h4>
+                    <ul>
+                        <li><strong>09:00</strong> — збір групи у Трускавці.</li>
+                        <li><strong>09:15</strong> — виїзд.</li>
+                        <li><strong>10:30</strong> — прокат лиж або сноуборда зі спорядженням у Козьовій.</li>
+                        <li><strong>11:00</strong> — прибуття на курорт Плай, вільний час.</li>
+                        <li><strong>17:00</strong> — виїзд із Плаю.</li>
+                        <li><strong>17:30</strong> — водоспад Кам’янка (вхід на територію заповідника включений у вартість туру) та вечеря.</li>
+                        <li><strong>18:30</strong> — виїзд до Трускавця.</li>
+                        <li><strong>19:30</strong> — прибуття до Трускавця.</li>
+                    </ul>
+                    <h4 class="expenses-heading">Додаткові витрати</h4><ul class="expense-list"><li class="expense-line"><strong>300–500 грн — прокат лиж або сноуборда зі спорядженням</strong></li><li class="expense-line"><strong>350 грн — повний квиток на канатно-крісельний витяг</strong></li><li class="expense-line"><strong>250 грн — пільговий квиток на витяг для дітей 6–12 років, пенсіонерів, людей з інвалідністю I–III груп, учасників бойових дій і сімей загиблих</strong></li><li class="expense-line"><strong>250 грн за годину — відвідування СПА-центру «Шафран»</strong></li><li class="expense-line"><strong>Знижка 20 грн — для учасників бойових дій і людей з інвалідністю внаслідок війни на квиток до СПА</strong></li><li class="expense-line"><strong>Безкоштовно — дітям до 6 років у СПА-центрі «Шафран»</strong></li></ul><p class="expense-line"><strong>Вечеря біля водоспаду Кам’янка</strong> — оплачується окремо за меню.</p></details>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px;">
+                <span class="price">900 грн</span>
+                <div class="order-group"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D1%8E%D0%B2%D0%B0%D1%82%D0%B8%3A%20%D0%97%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%B9%20%D0%9F%D0%BB%D0%B0%D0%B9%20%E2%80%94%20900%20%D0%B3%D1%80%D0%BD" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tour-card">
+        <picture><source type="image/webp" srcset="img/bus-trostyan-400.webp 400w, img/bus-trostyan-800.webp 800w, img/bus-trostyan-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-trostyan-800.jpg" width="1200" height="800" alt="Зимова екскурсія до Славського і на Тростян" loading="lazy" decoding="async"></picture>
+        <div class="tour-content">
+            <h3>Славське (Тростян)</h3>
+            <div class="tour-stats"><span>⏱️ 10:15–19:00</span><span>💰 800 грн</span><span>📅 Неділя</span></div>
+            <p><strong>Екскурсія з Трускавця на гору Тростян — день катання на лижах і сноуборді в Карпатах.</strong> На вас чекають гірські схили, зимові краєвиди та час для активного відпочинку. На горі можна перепочити й замовити страви в колибі.</p>
+            <details class="tour-details">
+                <summary>Деталі програми та витрати</summary>
+                <div class="tour-details-content">
+                    <p>Їдемо на Тростян за зимовим драйвом і катанням! Підніміться крісельним витягом і проведіть день на гірських схилах: катайтеся на лижах чи сноуборді, насолоджуйтеся карпатськими краєвидами та відпочинком у колибі.</p>
+                    <p>У вільний час можна замовити їжу в колибі або обрати інші доступні на курорті зимові розваги. За наявності місцевих операторів можуть пропонуватися квадроцикли чи снігоходи; їхня доступність залежить від погоди та роботи операторів.</p>
+                    <h4>Технологічна карта поїздки</h4>
+                    <ul>
+                        <li><strong>10:15</strong> — збір групи у Трускавці.</li>
+                        <li><strong>10:30</strong> — виїзд.</li>
+                        <li><strong>11:30</strong> — прибуття на гору Тростян, підйом крісельним витягом.</li>
+                        <li>Катання на лижах і сноуборді, замовлення їжі в колибі та вільний час.</li>
+                        <li><strong>16:30</strong> — спуск із гори.</li>
+                        <li><strong>17:00</strong> — виїзд із Тростяна.</li>
+                        <li><strong>19:00</strong> — повернення до Трускавця.</li>
+                    </ul>
+                    <h4 class="expenses-heading">Додаткові витрати</h4><ul class="expense-list"><li class="expense-line"><strong>400 грн — канатно-крісельна дорога (підйомник)</strong></li></ul><p class="expense-line"><strong>За тарифами курорту</strong> оплачуються катання на лижах і сноуборді, прокат спорядження та додаткові розваги. <strong>Харчування</strong> — за власний рахунок.</p></details>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px;">
+                <span class="price">800 грн</span>
+                <div class="order-group"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D1%8E%D0%B2%D0%B0%D1%82%D0%B8%3A%20%D0%A1%D0%BB%D0%B0%D0%B2%D1%81%D1%8C%D0%BA%D0%B5%20%28%D0%A2%D1%80%D0%BE%D1%81%D1%82%D1%8F%D0%BD%29%20%E2%80%94%20800%20%D0%B3%D1%80%D0%BD" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tour-card">
+        <picture><source type="image/webp" srcset="img/bus-pohar-400.webp 400w, img/bus-pohar-800.webp 800w, img/bus-pohar-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-pohar-800.jpg" width="1200" height="800" alt="Зимова екскурсія до Славського і на Погар" loading="lazy" decoding="async"></picture>
+        <div class="tour-content">
+            <h3>Славське (Погар)</h3>
+            <div class="tour-stats"><span>⏱️ 10:15–19:00</span><span>💰 900 грн</span><span>📅 Щодня</span></div>
+            <p><strong>Екскурсія з Трускавця на Погар і до водоспаду Кам’янка.</strong> Підйом канатно-крісельним витягом, гірські краєвиди та час для зимових розваг — у короткій, але насиченій поїздці. За бажанням можна спробувати сноутюбінг, скористатися лижною школою, покататися на квадроциклах або відпочити на гойдалках та атракціонах. На завершення — Кам’янка й смачна вечеря.</p>
+            <details class="tour-details">
+                <summary>Деталі програми та витрати</summary>
+                <div class="tour-details-content">
+                    <p>На Погарі кожен може обрати заняття до душі: піднятися канатно-крісельним витягом, провести час на схилах, спробувати сноутюбінг або взяти заняття у лижній школі. Також на горі можуть бути доступні квадроцикли, гойдалки та інші атракціони — їхня робота залежить від сезону, погоди й місцевих операторів.</p>
+                    <p>Після відпочинку на горі вирушимо до водоспаду Кам’янка. Там можна помилуватися природою та повечеряти. <strong>Вхід на територію заповідника з водоспадом Кам’янка включений у вартість квитка на екскурсію.</strong></p>
+                    <h4>Технологічна карта поїздки</h4>
+                    <ul>
+                        <li><strong>10:15</strong> — збір групи у Трускавці.</li>
+                        <li><strong>10:30</strong> — виїзд.</li>
+                        <li><strong>12:00</strong> — підйом на гору Погар канатно-крісельним витягом.</li>
+                        <li>Вільний час на горі для відпочинку та розваг.</li>
+                        <li><strong>15:30</strong> — виїзд з-під гори Погар.</li>
+                        <li><strong>16:30</strong> — водоспад Кам’янка та вечеря.</li>
+                        <li><strong>18:00</strong> — виїзд від водоспаду.</li>
+                        <li><strong>19:00</strong> — повернення до Трускавця.</li>
+                    </ul>
+                    <h4 class="expenses-heading">Додаткові витрати</h4><ul class="expense-list"><li class="expense-line"><strong>350 грн — квиток на канатно-крісельний витяг для дорослих</strong></li><li class="expense-line"><strong>300 грн — квиток для дітей 12–14 років</strong></li><li class="expense-line"><strong>200 грн — квиток для дітей 6–11 років та учасників бойових дій</strong></li><li class="expense-line"><strong>За окремими тарифами — сноутюбінг, лижна школа, квадроцикли й атракціони</strong></li></ul><p class="expense-line"><strong>Вхід до заповідника з водоспадом Кам’янка</strong> — включений у вартість екскурсії.</p><p class="expense-line"><strong>Вечеря</strong> — оплачується окремо за меню.</p></details>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px;">
+                <span class="price">900 грн</span>
+                <div class="order-group"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D1%8E%D0%B2%D0%B0%D1%82%D0%B8%3A%20%D0%A1%D0%BB%D0%B0%D0%B2%D1%81%D1%8C%D0%BA%D0%B5%20%28%D0%9F%D0%BE%D0%B3%D0%B0%D1%80%29%20%E2%80%94%20900%20%D0%B3%D1%80%D0%BD" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tour-card">
+        <picture><source type="image/webp" srcset="img/bus-tram-400.webp 400w, img/bus-tram-800.webp 800w, img/bus-tram-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-tram-800.jpg" width="1200" height="1200" alt="Екскурсія Карпатським трамваєм: Вигода, водоспади та Гошівський монастир" loading="lazy" decoding="async"></picture>
+        <div class="tour-content">
+            <h3>Карпатський трамвай: Вигода та Гошівський монастир</h3>
+            <div class="tour-stats"><span>⏱️ 8:30–18:30</span><span>💰 800 грн</span><span>📅 За набором групи</span></div>
+            <p><strong>Екскурсія Карпатським трамваєм з Трускавця.</strong> Вузькоколійка долиною Мізунки, Мізунські водоспади «Сріблясті», бойківський обід у кафе «Вигода» та Гошівський монастир на Ясній Горі.</p>
+            
+            <p style="margin:14px 0 0"><a href="/tours/karpatskyi-tramvai.html" class="btn-details">Детальніше про екскурсію →</a></p>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px;">
+                <span class="price">800 грн</span>
+                <div class="order-group"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D1%8E%D0%B2%D0%B0%D1%82%D0%B8%3A%20%D0%97%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%B9%20%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9%20%E2%80%94%20800%20%D0%B3%D1%80%D0%BD" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<section class="contact-bar">
+    <h2>Обрав напрямок? Лишилось забронювати місце.</h2>
+    <p>Виїзд з Трускавця. Працюємо з групами та індивідуально.</p>
+    <div class="social-btns">
+        <a href="viber://chat?number=+380674296132" class="btn-gold">VIBER</a>
+        <a href="https://t.me/gagarin2080" class="btn-gold">TELEGRAM</a>
+    </div>
+</section>
+
+
+<section class="reviews-cta">
+    <h2>Ваша думка важлива для нас</h2>
+    <p>Якщо ви вже їздили з VEGA-ТУР — залиште відгук. Це допоможе іншим туристам зробити правильний вибір, а нам — стати кращими.</p>
+    <div class="reviews-btns"><a class="rv-btn google" href="https://search.google.com/local/writereview?placeid=ChIJH-tksNFJOkcRgare3Z53CHA" target="_blank" rel="noopener noreferrer"><svg class="g-ico" width="21" height="21" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.9 2.6 30.4 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.2C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-2.8-.4-4.1H24v8.4h12.7c-.3 2.1-1.3 3.9-2.9 5.1l7.6 5.9c4.4-4.1 5.1-9.9 5.1-15.3z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.5-.8-3-.8-4.6s.3-3.1.8-4.6l-7.9-6.2C1 16.3 0 20 0 24s1 7.7 2.6 10.8l7.9-6.2z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.6-5.9c-2.1 1.4-4.8 2.3-8.3 2.3-6.3 0-11.6-4.1-13.5-9.9l-7.9 6.2C6.5 42.6 14.6 48 24 48z"/></svg><span>Залишити відгук у Google</span></a></div>
+</section>
+
+<section class="contact-bar" id="business-promo" style="background:#f4ead9;color:#241b14;padding:42px 5%;text-align:center;">
+    <h2>Потрібен сайт або реклама для вашої справи?</h2>
+    <p style="color:#241b14;max-width:760px;margin:14px auto 22px;line-height:1.6;">Створюємо сайти та допомагаємо розповісти про вашу справу онлайн — в Instagram, TikTok, Facebook і YouTube. Напишіть нам, щоб обговорити рекламу, просування чи створення сайту.</p>
+    <div class="social-btns">
+        <a href="https://t.me/gagarin2080" class="btn-gold" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 VEGA-ТУР Трускавець. Тел. +380674296132, +380502278002
+</footer>
+
+</body>
+</html>
+
+
+

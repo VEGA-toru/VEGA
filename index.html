@@ -484,7 +484,6 @@ document.documentElement.dataset.season=month>=3 && month<=10?'summer':'winter'}
 <style>
 html{scroll-padding-top:86px}
 #mountains .tour-img{background-position:center;background-size:cover}
-#catalog .tours-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,325px),1fr))}
 #catalog .tour-card{min-width:0}
 #catalog .tour-stats{flex-wrap:wrap}
 #catalog h2.tours-title{font-size:clamp(25px,4vw,40px);padding:0 12px}
@@ -501,7 +500,7 @@ html{scroll-padding-top:86px}
 #choose svg,.panorama svg{width:23px;height:23px;flex:none;fill:none;stroke:#ffd281;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .panorama{display:grid;place-items:center;background-position:center 46%;background-size:cover;height:270px;margin:0}
 .panorama a{width:min(93%,425px);background:#062238c9;backdrop-filter:blur(5px);padding:15px;gap:13px;border:1px solid #fff9;font-size:23px;color:white;text-align:left;box-shadow:0 5px 28px #00152455}
-.panorama span{flex:1}.panorama b,.tripOpen b{display:grid;place-items:center;border-radius:50%;background:#ffb334;color:#0b293c;width:34px;height:34px;flex:none}
+.panorama span{flex:1}.panorama b{display:grid;place-items:center;border-radius:50%;background:#ffb334;color:#0b293c;width:34px;height:34px;flex:none}
 .panorama svg{width:29px;height:29px}
 #cover a:hover,.panorama a:hover{filter:brightness(1.15)}
 @media(max-width:600px){.infoEnd .social-btns{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.infoEnd .social-btns a{padding:14px 0;font-size:clamp(11px,3.2vw,14px);min-width:0}}
@@ -511,13 +510,6 @@ html{scroll-padding-top:86px}
 .infoEnd{padding:24px 5%;text-align:center}.infoEnd h1{font-size:1.6rem}.infoEnd .hero-lead{color:#12334a;max-width:760px;margin:12px auto}
 #catalog .tours-grid{padding-top:24px}
 .tour-label{background:#10283bea;z-index:1}
-.tripOpen{display:none}
-dialog{background:white;color:#10283b;max-width:min(94vw,660px);max-height:90dvh;border:0;border-radius:18px;margin:auto;padding:0;width:640px}
-dialog::backdrop{background:#041d32bf}
-dialog .closeRow{position:sticky;top:0;z-index:5;background:#10283b;text-align:right;padding:8px}
-dialog button{cursor:pointer;background:#ffb334;color:#10283b;border:0;border-radius:12px;font-weight:700;padding:10px 16px}
-dialog .tour-content>div:last-child{flex-wrap:wrap;gap:8px}
-dialog .tour-card:hover{transform:none}
 #bus-catalog{display:none}
 body.busOnly #bus-catalog{display:block;margin:90px auto 18px;text-align:center}
 .busOnly #cover,.busOnly #mountains,.busOnly .infoEnd,.busOnly #buses h2 a{display:none}
@@ -530,17 +522,6 @@ body.busOnly #bus-catalog{display:block;margin:90px auto 18px;text-align:center}
 .motto{font-size:clamp(24px,6.9vw,36px);margin-bottom:17px}
 #choose a{font-size:clamp(13px,3.9vw,16px);gap:7px}
 .panorama{height:190px}.panorama a{font-size:19px;width:min(93%,345px)}
-#catalog .tours-grid{padding:16px 12px 28px;gap:13px 10px}
-body.compact:not(.busOnly) #catalog .tours-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.compact:not(.busOnly) #catalog .tour-card{display:flex;flex-direction:column;min-width:0}
-.compact:not(.busOnly) #catalog .tour-content{display:none}
-.compact:not(.busOnly) #catalog .tour-img{height:auto;aspect-ratio:1.42;width:100%}
-.compact:not(.busOnly) #catalog .tour-label{font-size:10px;top:6px;right:5px;padding:4px 6px}
-.compact:not(.busOnly) .tripOpen{display:flex;flex-direction:column;text-align:left;align-items:stretch;flex:1;background:white;color:#10283b;padding:11px 10px;font:700 15px/1.2 system-ui;border:0;cursor:pointer}
-.tripOpen:after{content:"";position:absolute;inset:0;z-index:2}
-.tripOpen small{margin:6px 0 10px;color:#536775;font-weight:400}
-.tripOpen span{display:flex;align-items:center;justify-content:space-between;margin-top:auto}
-.tripOpen b{width:25px;height:25px}
 }
 </style></head>
 <body>
@@ -560,7 +541,6 @@ document.getElementById('summit').src=summer?'data:image/webp;base64,UklGRvTKAQB
 <a class="aboutGo" href="about.html">Читайте про нас <b>↗︎</b></a>
 <nav id="choose" aria-label="Оберіть подорож"><a href="avtobusni-ekskursii.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="18" rx="4"/><path d="M4 12h16M5 6h14M8 16h1m6 0h1M7 20v2m10-2v2"/></svg>Автобусні<br>екскурсії</a><a id="goHiking" href="#mountains"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m1 20 8-16 5 10 3-6 6 12H1Zm5-10 3 2 3-2"/></svg>Піші походи<br>в гори</a></nav></div></section>
 <div id="bus-catalog"><a class="btn-gold" href="#buses">← Усі напрямки</a></div>
-<dialog id="tourPopup" aria-label="Програма туру"><div class="closeRow"><button type="button">Закрити ×</button></div></dialog>
 <div id="catalog">
 <section id="buses"><h2 class="panorama" style="background-image:url('img/vecherniy-hero-1600.jpg')"><a href="avtobusni-ekskursii.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="18" rx="4"/><path d="M4 12h16M5 6h14M8 16h1m6 0h1M7 20v2m10-2v2"/></svg><span>Автобусні екскурсії<br>з Трускавця</span><b>↗︎</b></a></h2>
 <div class="tours-grid" id="routes">
@@ -942,29 +922,6 @@ for(const id of ['routes','hikes']){
  const grid=get(id), cards=[...grid.children];
  const order=settings[id].map(key=>cards.find(c=>c.dataset.trip===key)).filter(Boolean);
  if(order.length)grid.append(...new Set([...order,...cards]));
-}
-const popup=get('tourPopup');
-if(popup.showModal){
- const buttons=[];
- for(const card of document.querySelectorAll('#catalog .tour-card')){
-  const button=document.createElement('button');
-  button.type='button';button.className='tripOpen';
-  button.textContent=card.querySelector('h3').textContent;
-  const time=document.createElement('small'),price=document.createElement('span');
-  time.textContent=card.querySelector('.tour-stats span').textContent.replace(/^[^0-9]+/,'');
-  price.textContent=card.querySelector('.price').textContent;
-  price.insertAdjacentHTML('beforeend','<b>↗︎</b>');
-  button.append(time,price);
-  button.onclick=()=>{
-   const copy=card.cloneNode(true);
-   copy.querySelector('.tripOpen').remove();
-   popup.append(copy);popup.showModal();popup.scrollTop=0;
-  };
-  card.append(button);
- }
- popup.querySelector('button').onclick=()=>popup.close();
- popup.onclose=()=>popup.querySelector('.tour-card')?.remove();
- document.body.classList.add('compact');
 }
 function viewCatalog(){
  const bus=location.hash==='#bus-catalog';

@@ -671,7 +671,7 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
 <script>
 (()=>{
 const m=Number(document.documentElement.dataset.kyivMonth);
-const [name,label]=m<3||m===12?['winter-hoverla','Зимова Говерла']:m<6?['spring-rocks','Весняні скелі']:m<10?['summer-synevyr','Озеро Синевир']:['autumn-borzhava','Осіння Боржава'];
+const [name,label]=m<3||m===12?['winter-hoverla','Зимова Говерла']:m<6?['green-hoverla','Зелена Говерла']:m<10?['summer-synevyr','Озеро Синевир']:['autumn-borzhava','Осіння Боржава'];
 const photo=document.getElementById('summit');
 photo.alt=label+' — VEGA-ТУР';
 photo.src='img/'+name+'.webp';

@@ -464,8 +464,8 @@ fbq('track', 'PageView');
 </style>
 <link rel="canonical" href="https://vega-tur.pp.ua/avtobusni-ekskursii.html">
 <link rel="icon" href="/favicon.ico">
-<link rel="preload" as="image" href="img/hero-desk-1920.webp" imagesrcset="img/hero-desk-1200.webp 1200w, img/hero-desk-1920.webp 1920w" imagesizes="100vw" media="(min-width:1025px)" type="image/webp">
-<link rel="preload" as="image" href="img/bus-hero-720.webp" imagesrcset="img/bus-hero-480.webp 480w, img/bus-hero-720.webp 720w, img/bus-hero-941.webp 941w" imagesizes="100vw" media="(max-width:1024px)" type="image/webp">
+
+
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="VEGA-ТУР Трускавець">
 <meta property="og:locale" content="uk_UA">
@@ -594,7 +594,10 @@ body .tour-card .tour-label{background:#08161ee8;color:#f5cd7a}
 @media(min-width:761px){.front.hike:before{background:linear-gradient(90deg,#08161e 42%,transparent 70%),linear-gradient(transparent 65%,#04162599)}}
 
 </style>
-</head>
+<style>
+@media(min-width:761px){.front.bus.rocks img{width:58%;left:auto;object-position:center 12%}
+.front.bus.rocks:before{background:linear-gradient(90deg,#08161e 42%,transparent 68%),linear-gradient(transparent 65%,#04162599)}}
+</style></head>
 <body>
 
 <header id="mast">
@@ -614,7 +617,21 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&m.open){m.open=fals
 m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarget))m.open=false})})();
 </script>
 
-<section class="front bus"><picture><source media="(min-width:1025px)" type="image/webp" srcset="img/hero-desk-1200.webp 1200w, img/hero-desk-1920.webp 1920w" sizes="100vw"><source type="image/webp" srcset="img/bus-hero-480.webp 480w, img/bus-hero-720.webp 720w, img/bus-hero-941.webp 941w" sizes="100vw"><img  src="img/bus-hero-720.jpg" alt="Лижниця VEGA-ТУР серед засніжених Карпат" fetchpriority="high" decoding="async"></picture><div><strong>Автобусні екскурсії з Трускавця</strong><h1>СВЯТКУЙ з VEGA-ТУР!</h1><p>Автобусні екскурсії та піші походи з Трускавця: Косино, Буковель, Ужгород, Синевир, Боржава, Говерла. Виїзд щотижня, ціни від 800 грн. Ми піклуємось про ваш відпочинок.</p></div></section>
+<section class="front bus"><template id="skiCover"><picture><source media="(min-width:1025px)" type="image/webp" srcset="img/hero-desk-1200.webp 1200w, img/hero-desk-1920.webp 1920w" sizes="100vw"><source type="image/webp" srcset="img/bus-hero-480.webp 480w, img/bus-hero-720.webp 720w, img/bus-hero-941.webp 941w" sizes="100vw"><img  src="img/bus-hero-720.jpg" alt="Лижниця VEGA-ТУР серед засніжених Карпат" fetchpriority="high" decoding="async"></picture></template>
+<script>
+(()=>{
+ const m=Number(new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Kyiv',month:'numeric'}).format(new Date()));
+ const slot=document.getElementById('skiCover');
+ if(m>=3 && m<12){
+  const photo=new Image();
+  photo.alt='Скелі в Карпатах — VEGA-ТУР';
+  photo.fetchPriority='high';
+  photo.src='img/spring-rocks.webp';
+  slot.parentElement.classList.add('rocks');
+  slot.replaceWith(photo);
+ }else slot.replaceWith(slot.content);
+})();
+</script><noscript><picture><source media="(min-width:1025px)" type="image/webp" srcset="img/hero-desk-1200.webp 1200w, img/hero-desk-1920.webp 1920w" sizes="100vw"><source type="image/webp" srcset="img/bus-hero-480.webp 480w, img/bus-hero-720.webp 720w, img/bus-hero-941.webp 941w" sizes="100vw"><img  src="img/bus-hero-720.jpg" alt="Лижниця VEGA-ТУР серед засніжених Карпат" fetchpriority="high" decoding="async"></picture></noscript><div><strong>Автобусні екскурсії з Трускавця</strong><h1>СВЯТКУЙ з VEGA-ТУР!</h1><p>Автобусні екскурсії та піші походи з Трускавця: Косино, Буковель, Ужгород, Синевир, Боржава, Говерла. Виїзд щотижня, ціни від 800 грн. Ми піклуємось про ваш відпочинок.</p></div></section>
 <div class="networks"><div class="social-btns" aria-label="Соціальні мережі">
     <a href="https://www.facebook.com/volodimir.bukalo.2025" class="btn-gold vegaSocial social-facebook" target="_blank" rel="noopener noreferrer">FACEBOOK</a>
     <a href="https://www.youtube.com/@VEGA-TUR" class="btn-gold vegaSocial social-youtube" target="_blank" rel="noopener noreferrer">YOUTUBE</a>

@@ -648,15 +648,18 @@ body .tour-card .tour-label{background:#08161ee8;color:#f5cd7a}
 @media(min-width:761px){#summit[src*="summer-synevyr"]{max-width:465px;object-position:center 18%;mask-image:linear-gradient(90deg,black 72%,transparent)}}
 @media(max-width:760px){#cover:has(#summit[src*="summer-synevyr"]){height:calc(min(100vw,480px)*1.36 + 295px)}#summit[src*="summer-synevyr"]{height:calc(100% - 130px);object-position:center 42%;mask-image:linear-gradient(black 78%,transparent)}#cover:has(#summit[src*="summer-synevyr"]):before{background:linear-gradient(transparent 56%,var(--bg) 82%)}}
 </style><style>
-#cover .starLine{position:absolute;z-index:2;left:0;bottom:9%;width:min(46%,570px);text-align:center;font:700 clamp(19px,2.45vw,29px)/1.32 var(--head);color:#fffaf0;text-shadow:0 2px 4px #051421,0 0 12px #04131f;isolation:isolate;pointer-events:none}
-.starLine span{color:#ffda89;font-size:.9em}
-.starLine:before{content:"";position:absolute;inset:-50% -12%;background:radial-gradient(ellipse,#041828c9 0%,transparent 71%);z-index:-1}
-#summit[src*="synevyr"]~.starLine{max-width:440px}
+@font-face{font-family:Caveat;src:url("caveat.ttf") format("truetype");font-weight:600;font-display:swap}
+
+#cover .starLine{position:absolute;z-index:2;left:0;width:min(48%,620px);top:calc(min(48vw,620px)*.41 + 14%);text-align:center;font:600 clamp(24px,3.18vw,40px)/1.08 Caveat,cursive;color:#fff;text-shadow:0 1px 3px #061725,0 2px 7px #061725;isolation:isolate;pointer-events:none}
+.starLine span{color:#fff;font-size:.92em}
+.starLine:before{content:"";position:absolute;inset:-40% -8%;background:radial-gradient(ellipse,#041828bd 0%,transparent 72%);z-index:-1}
+#summit[src*="synevyr"]~.starLine{max-width:465px;top:32%;font-size:min(3.18vw,32px)}
+#summit[src*="borzhava"]~.starLine{top:calc(min(48vw,620px)*.5 + 14%)}
 @media(max-width:760px){
 #cover{height:clamp(684px,187vw,850px)}
-#cover .starLine{width:100%;max-width:none;top:46%;bottom:auto;font-size:clamp(19px,5.65vw,30px)}
-#cover #summit[src*="synevyr"]~.starLine{top:34%;max-width:none}
-#cover #summit[src*="borzhava"]~.starLine{top:46%}
+#cover .starLine{width:100%;max-width:none;top:max(37%,calc(20% + 29vw));font-size:clamp(23px,7.15vw,40px)}
+#cover #summit[src*="synevyr"]~.starLine{top:29%;max-width:none;font-size:clamp(23px,7.15vw,40px)}
+#cover #summit[src*="borzhava"]~.starLine{top:max(42%,calc(20% + 36vw))}
 }
 </style></head>
 <body>

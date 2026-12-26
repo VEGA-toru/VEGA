@@ -554,11 +554,11 @@ document.getElementById('summit').src=summer?'data:image/webp;base64,UklGRvTKAQB
 </script><noscript><style>#summit{display:none!important}#cover .hero-copy{margin-top:0!important}</style></noscript>
 <div class="hero-copy"><div class="motto">Ми вам ще не все<br>показали!</div>
 <a class="aboutGo" href="about.html">Читайте про нас <b>↗︎</b></a>
-<nav id="choose" aria-label="Оберіть подорож"><a href="#buses"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="18" rx="4"/><path d="M4 12h16M5 6h14M8 16h1m6 0h1M7 20v2m10-2v2"/></svg>Автобусні<br>екскурсії</a><a id="goHiking" href="#mountains"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m1 20 8-16 5 10 3-6 6 12H1Zm5-10 3 2 3-2"/></svg>Піші походи<br>в гори</a></nav></div></section>
+<nav id="choose" aria-label="Оберіть подорож"><a href="avtobusni-ekskursii.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="18" rx="4"/><path d="M4 12h16M5 6h14M8 16h1m6 0h1M7 20v2m10-2v2"/></svg>Автобусні<br>екскурсії</a><a id="goHiking" href="#mountains"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m1 20 8-16 5 10 3-6 6 12H1Zm5-10 3 2 3-2"/></svg>Піші походи<br>в гори</a></nav></div></section>
 <div id="bus-catalog"><a class="btn-gold" href="#buses">← Усі напрямки</a></div>
 <dialog id="tourPopup" aria-label="Програма туру"><div class="closeRow"><button type="button">Закрити ×</button></div></dialog>
 <div id="catalog">
-<section id="buses"><h2 class="panorama" style="background-image:url('img/vecherniy-hero-1600.jpg')"><a href="#bus-catalog"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="18" rx="4"/><path d="M4 12h16M5 6h14M8 16h1m6 0h1M7 20v2m10-2v2"/></svg><span>Автобусні екскурсії<br>з Трускавця</span><b>↗︎</b></a></h2>
+<section id="buses"><h2 class="panorama" style="background-image:url('img/vecherniy-hero-1600.jpg')"><a href="avtobusni-ekskursii.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="18" rx="4"/><path d="M4 12h16M5 6h14M8 16h1m6 0h1M7 20v2m10-2v2"/></svg><span>Автобусні екскурсії<br>з Трускавця</span><b>↗︎</b></a></h2>
 <div class="tours-grid" id="routes">
 
     <div class="tour-card" data-trip="evening">
@@ -964,7 +964,7 @@ if(popup.showModal){
 }
 function viewCatalog(){
  const bus=location.hash==='#bus-catalog';
- document.body.classList.toggle('busOnly',bus);
+ if(bus){location.replace('avtobusni-ekskursii.html');return;}
  if(bus)window.scrollTo(0,0);
  else if(location.hash==='#buses')get('buses').scrollIntoView();
 }

@@ -647,6 +647,17 @@ body .tour-card .tour-label{background:#08161ee8;color:#f5cd7a}
 @media(min-width:761px){#summit{object-position:center 13%;max-width:620px}#cover:before{background:linear-gradient(90deg,transparent min(32%,420px),var(--bg) min(48%,620px))}}
 @media(min-width:761px){#summit[src*="summer-synevyr"]{max-width:465px;object-position:center 18%;mask-image:linear-gradient(90deg,black 72%,transparent)}}
 @media(max-width:760px){#cover:has(#summit[src*="summer-synevyr"]){height:calc(min(100vw,480px)*1.36 + 295px)}#summit[src*="summer-synevyr"]{height:calc(100% - 130px);object-position:center 42%;mask-image:linear-gradient(black 78%,transparent)}#cover:has(#summit[src*="summer-synevyr"]):before{background:linear-gradient(transparent 56%,var(--bg) 82%)}}
+</style><style>
+#cover .starLine{position:absolute;z-index:2;left:0;bottom:9%;width:min(46%,570px);text-align:center;font:700 clamp(19px,2.45vw,29px)/1.32 var(--head);color:#fffaf0;text-shadow:0 2px 4px #051421,0 0 12px #04131f;isolation:isolate;pointer-events:none}
+.starLine span{color:#ffda89;font-size:.9em}
+.starLine:before{content:"";position:absolute;inset:-50% -12%;background:radial-gradient(ellipse,#041828c9 0%,transparent 71%);z-index:-1}
+#summit[src*="synevyr"]~.starLine{max-width:440px}
+@media(max-width:760px){
+#cover{height:clamp(684px,187vw,850px)}
+#cover .starLine{width:100%;max-width:none;top:46%;bottom:auto;font-size:clamp(19px,5.65vw,30px)}
+#cover #summit[src*="synevyr"]~.starLine{top:34%;max-width:none}
+#cover #summit[src*="borzhava"]~.starLine{top:46%}
+}
 </style></head>
 <body>
 
@@ -678,6 +689,7 @@ photo.alt=label+' — VEGA-ТУР';
 photo.src='img/'+name+'.webp';
 })();
 </script><noscript><style>#summit{display:none!important}#cover .hero-copy{margin-top:0!important}</style></noscript>
+<div class="starLine">У кожного своя вершина.<br><span>У кожної подорожі — своя зірка.</span></div>
 <div class="hero-copy"><div class="motto">Подорожуй та<br>підтримуй ЗСУ!</div>
 <a class="aboutGo" href="about.html">Читайте про нас <b>&#8599;&#xfe0e;</b></a>
 <div class="social-btns" aria-label="Соціальні мережі">

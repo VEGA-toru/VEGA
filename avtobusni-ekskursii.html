@@ -482,63 +482,106 @@ body a.vegaSocial[href]{display:inline-flex;justify-content:center;align-items:c
 body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-color:#ae790c;color:#775100}
 @media(max-width:600px){.social-btns[aria-label="Соціальні мережі"]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}body .social-btns a.vegaSocial[href]{padding:12px 0;font-size:clamp(11px,3.35vw,14px);min-width:0}}
 </style>
-<style>
-#vegaAid{box-sizing:border-box;width:92%;max-width:1110px;margin:24px auto 32px;padding:22px 26px;display:flex;align-items:center;gap:24px;text-align:left;border:1px solid #cca35a;border-radius:18px;background:linear-gradient(115deg,#0b2132,#143951);color:#fff;box-shadow:0 7px 18px #041d3217}
-#vegaAid img{width:150px;height:auto;border-radius:9px;border:1px solid #ffffff40}
-#vegaAid strong{color:#ffd07b;font-size:13px;letter-spacing:1px;text-transform:uppercase}
-#vegaAid h2{font-size:clamp(20px,2vw,26px);line-height:1.16;color:white;text-align:left;margin:5px 0}
-#vegaAid p{margin:0;color:#edf4f8;font-size:16px;line-height:1.4}
-#vegaAid b{color:#ffd07b;font-size:1.15em}
-#vegaAid a{margin-left:auto;display:flex;flex:none;align-items:center;justify-content:center;gap:10px;padding:12px 17px;border-radius:11px;background:#ffb334;color:#10283b;font-size:16px;font-weight:700;text-decoration:none}
-#vegaAid a:hover{background:#ffd17d}
-@media(max-width:900px){
-#vegaAid{max-width:560px;margin:18px auto 25px;padding:16px;display:grid;grid-template-columns:26% 1fr;gap:11px 13px}
-#vegaAid div{display:contents}
-#vegaAid img{width:100%;grid-row:1/3;align-self:center}
-#vegaAid strong{font-size:11px;letter-spacing:.6px;align-self:end}
-#vegaAid h2{margin:-6px 0 0;font-size:clamp(17px,4.9vw,22px);align-self:start}
-#vegaAid p,#vegaAid a{grid-column:1/-1;margin:0;font-size:15px}
+
+<style>body{--gold:#ffb334;--night:#102b40;background:#f4f6f7;color:#132e42;font-family:'Segoe UI',Roboto,Arial,sans-serif}
+html{scroll-padding-top:75px}
+#mast{display:flex;position:fixed;inset:0 0 auto;align-items:center;justify-content:space-between;gap:12px;background:#0d293e;border-bottom:2px solid #ffb334;height:66px;padding:0 5%;z-index:1000;box-shadow:none}
+#mast .logo{text-decoration:none;letter-spacing:1px;font-size:24px;white-space:nowrap}
+#mast button,#mast summary{cursor:pointer;display:flex;justify-content:center;align-items:center;color:white;background:transparent;min-height:42px}
+#mast button{border:1px solid #d7a549;border-radius:24px;font:700 15px 'Segoe UI',Arial,sans-serif;gap:9px;padding:0 16px;margin-left:auto}
+#mast button:before{content:'';width:20px;height:14px;border-radius:2px;background:linear-gradient(#2389ed 50%,#ffda44 50%)}
+#mast summary{width:44px;list-style:none}
+#mast summary::-webkit-details-marker{display:none}
+#mast summary:before{content:'';width:25px;height:2px;background:white;box-shadow:0 7px white,0 -7px white}
+#mast details[open] summary:before{background:#ffb334;box-shadow:none}
+#mast nav{display:grid;position:absolute;top:100%;right:4%;width:min(315px,92vw);padding:8px;background:#0d293e;border-radius:0 0 16px 16px;box-shadow:0 12px 22px #06172544}
+#mast nav a{padding:14px 16px;color:white;font-size:16px;text-decoration:none;font-weight:600;border-radius:9px;text-align:left}
+#mast a[aria-current],#mast nav a:hover,#mast button:hover{color:#ffca6e;background:#ffffff10}
+#cause{margin:auto;width:min(420px,92vw);border:1px solid #d7a549;border-radius:18px;padding:26px 20px;background:#102b40;color:white;text-align:center}
+#cause::backdrop{background:#051520bb}
+#cause img{width:142px;border-radius:10px}
+#cause h2{font-size:22px;color:#ffd07b;margin:15px auto 10px}
+#cause p{line-height:1.55;margin-bottom:18px}
+#cause button{position:absolute;right:5px;top:5px;width:44px;height:44px;color:white;font-size:30px;cursor:pointer;border:none;background:none}
+#cause a,.tour-card .btn-main,.contact-bar a.btn-gold,.reviews-btns a.rv-btn.google{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;background:#ffb334;color:#10283b;border:0;border-radius:12px;font-weight:700;text-decoration:none;box-shadow:none}
+.tour-card .btn-details{border:1.5px solid #bd831d;border-radius:12px;background:white;color:#865805}
+.tour-card .btn-details:hover{background:#fff3d9;color:#704900}
+body .tour-card{border-radius:18px;box-shadow:0 4px 18px #10283b10;min-width:0}
+.tour-card .tour-img{background-size:cover;background-position:center}
+.tour-stats,.tour-content>div{flex-wrap:wrap;gap:9px}
+.tour-card .tour-label{background:#10283be8;color:white;z-index:1}
+body .tours-title,.brandLine{margin:0;padding:30px 4%;font:750 clamp(22px,2.5vw,32px)/1.23 'Segoe UI',Arial,sans-serif;text-align:center;color:#102b40;text-wrap:balance}
+.brandLine{font-size:clamp(18px,2vw,25px)}
+body .contact-bar,body #business-promo,body footer{background:#102b40!important;color:white;padding:32px 5%!important;text-align:center}
+body footer{font-size:14px}
+body .contact-bar h2,body #business-promo h2{font-size:22px;color:white}
+body .contact-bar p{margin:12px auto 18px;color:#edf3fa}
+#cover{margin-top:66px}
+#cover .motto{font-size:clamp(27px,3.5vw,40px)}
+#cover .aboutGo,#cover #choose a,#cover .vegaSocial{border-radius:12px}
+#cover .aboutGo b{display:none}
+#cover .aboutGo:after{content:'→';position:absolute;right:18px}
+#choose a{background:#0d293ed9}
+.front{position:relative;isolation:isolate;display:flex;align-items:flex-end;margin-top:66px;min-height:clamp(500px,72svh,760px);padding:36px 6%;background:#102b40;color:white}
+.front img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center 23%;z-index:-2}
+.front:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#061d31dc,transparent 68%),linear-gradient(transparent 50%,#041625b8);z-index:-1}
+.front h1{font:800 clamp(36px,5vw,72px)/1.04 'Segoe UI',Arial,sans-serif;color:white;max-width:13ch;text-shadow:0 3px 10px #08233866;text-wrap:balance;margin:10px 0 16px}
+.front strong{color:#ffcf76;font-size:14px;letter-spacing:1.6px;text-transform:uppercase}
+.front p{max-width:48ch;line-height:1.5;font-size:18px;text-shadow:0 1px 6px #041727}
+.front.hike img{object-position:center 5%;width:58%;left:auto}
+.front.hike:before{background:linear-gradient(90deg,#102b40 42%,transparent 70%),linear-gradient(transparent 65%,#04162599)}
+.networks{padding:22px 4%;background:white}
+.networks .social-btns{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.networks a.vegaSocial[href]{padding:10px 0;font-size:clamp(11px,3.25vw,14px)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1200px;margin:0 auto;padding:24px 5% 0}
+.feature-card{background:white;border-radius:12px;padding:16px;line-height:1.5}
+.feature-card h3{font-size:18px;margin-bottom:6px}
+@media(max-width:760px){
+#mast{height:58px;padding:0 3.5%;gap:4px}
+#mast .logo{font-size:clamp(16px,5vw,21px);letter-spacing:0}
+#mast button{font-size:clamp(12px,3.5vw,15px);padding:0 10px;gap:6px;min-height:38px}
+#mast button:before{width:16px;height:11px}
+#cover,.front{margin-top:58px}
+#cover .motto{font-size:clamp(23px,6vw,32px)}
+.front{min-height:clamp(530px,152vw,775px);padding:22px 5%}
+.front.hike img{width:100%;object-position:center 10%}
+.front:before,.front.hike:before{background:linear-gradient(transparent 39%,#04192edb 75%,#061c30fa)}
+.front h1{font-size:clamp(32px,8.5vw,48px);margin:7px 0 10px;max-width:17ch}
+.front strong{font-size:12px;letter-spacing:1px}
+.front p{font-size:15px;line-height:1.4}
+.features{grid-template-columns:1fr;gap:10px}
+.networks{padding:16px 4%}
 }
+@media(min-width:761px) and (max-width:1024px){.front.bus img{width:58%;left:auto;object-position:center 10%}.front.bus:before{background:linear-gradient(90deg,#102b40 42%,transparent 70%),linear-gradient(transparent 50%,#041625b8)}.front p{max-width:39vw}.front h1{font-size:4.5vw}}
 </style>
 </head>
 <body>
 
-<header>
-    <div class="logo">VEGA<span>-ТУР</span></div>
-    <a href="trekking.html" class="back-link">← Піші маршрути</a>
-</header>
+<header id="mast">
+<a href="/" class="logo">VEGA<span>-ТУР</span></a>
+<button type="button" aria-haspopup="dialog" aria-controls="cause" onclick="document.getElementById('cause').showModal()">10% для ЗСУ</button>
+<details id="mainMenu"><summary aria-label="Меню"></summary><nav aria-label="Головна навігація">
+<a href="/">Головна</a><a aria-current="page" href="avtobusni-ekskursii.html">Автобусні екскурсії</a><a href="trekking.html">Піші походи</a><a href="about.html">Про нас</a>
+</nav></details></header>
+<dialog id="cause" aria-labelledby="aidName"><form method="dialog"><button aria-label="Закрити">×</button></form>
+<img src="img/hike-zsu.webp" alt=""><h2 id="aidName">ГО «Кров за Землю»</h2>
+<p>10% вартості кожного квитка на піший похід спрямовуємо на допомогу ЗСУ.</p>
+<a href="https://t.me/krov_za_zemlyu" target="_blank" rel="noopener noreferrer">Звіти в Telegram ↗</a></dialog>
+<script>
+(()=>{const m=document.getElementById('mainMenu');
+document.addEventListener('click',e=>{if(!m.contains(e.target)||e.target.closest('a'))m.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}});
+m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarget))m.open=false})})();
+</script>
 
-<section class="hero">
-    <picture><source media="(min-width:1025px)" type="image/webp" srcset="img/hero-desk-1200.webp 1200w, img/hero-desk-1920.webp 1920w" sizes="100vw"><source type="image/webp" srcset="img/bus-hero-480.webp 480w, img/bus-hero-720.webp 720w, img/bus-hero-941.webp 941w" sizes="100vw"><img class="hero-image" src="img/bus-hero-720.jpg" alt="Лижниця VEGA-ТУР серед засніжених Карпат" fetchpriority="high" decoding="async"></picture>
-    <div class="hero-copy">
-        <h1>СВЯТКУЙ з VEGA-ТУР!</h1>
-        <p class="hero-lead">Автобусні екскурсії та піші походи з Трускавця: Косино, Буковель, Ужгород, Синевир, Боржава, Говерла. Виїзд щотижня, ціни від 800 грн. Ми піклуємось про ваш відпочинок.</p>
-        <div class="hero-actions">
-            <a class="btn-gold" href="about.html">Про нас</a>
-        </div>
-    </div>
-</section>
-
-<svg class="wave" viewBox="0 0 1200 70" preserveAspectRatio="none">
-    <path d="M0,40 C300,90 900,0 1200,40 L1200,0 L0,0 Z" fill="#0b1f2a"></path>
-    <path d="M0,40 C300,90 900,0 1200,40 L1200,70 L0,70 Z" fill="#f4ead9"></path>
-</svg>
-<aside id="vegaAid" aria-label="Підтримка ЗСУ">
-<img src="img/hike-zsu.webp" loading="lazy" alt="">
-<div><strong>ГО «Кров за Землю»</strong>
-<h2>Подорожуй та підтримуй ЗСУ!</h2>
-<p><b>10%</b> вартості кожного квитка на піший похід спрямовуємо на допомогу ЗСУ.</p></div>
-<a href="https://t.me/krov_za_zemlyu" target="_blank" rel="noopener noreferrer">Звіти в Telegram <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-</aside>
-
-
-<p class="intro">VEGA-ТУР запрошує на автобусні екскурсії з Трускавця впродовж року: термальні води, замки, міста, природа й зимові розваги в Карпатах. Дати виїздів можуть змінюватися залежно від набору групи, тож телефонуйте та бронюйте завчасно!<br><strong>Відпочивайте з VEGA-ТУР! 📞 +380674296132, +380502278002</strong></p>
-
-<div class="social-btns" aria-label="Соціальні мережі">
+<section class="front bus"><picture><source media="(min-width:1025px)" type="image/webp" srcset="img/hero-desk-1200.webp 1200w, img/hero-desk-1920.webp 1920w" sizes="100vw"><source type="image/webp" srcset="img/bus-hero-480.webp 480w, img/bus-hero-720.webp 720w, img/bus-hero-941.webp 941w" sizes="100vw"><img  src="img/bus-hero-720.jpg" alt="Лижниця VEGA-ТУР серед засніжених Карпат" fetchpriority="high" decoding="async"></picture><div><strong>Автобусні екскурсії з Трускавця</strong><h1>СВЯТКУЙ з VEGA-ТУР!</h1><p>Автобусні екскурсії та піші походи з Трускавця: Косино, Буковель, Ужгород, Синевир, Боржава, Говерла. Виїзд щотижня, ціни від 800 грн. Ми піклуємось про ваш відпочинок.</p></div></section>
+<div class="networks"><div class="social-btns" aria-label="Соціальні мережі">
     <a href="https://www.facebook.com/volodimir.bukalo.2025" class="btn-gold vegaSocial social-facebook" target="_blank" rel="noopener noreferrer">FACEBOOK</a>
     <a href="https://www.youtube.com/@VEGA-TUR" class="btn-gold vegaSocial social-youtube" target="_blank" rel="noopener noreferrer">YOUTUBE</a>
     <a href="https://www.instagram.com/vega.tur.truskavec/" class="btn-gold vegaSocial social-instagram" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
-</div>
+</div></div><p class="intro">VEGA-ТУР запрошує на автобусні екскурсії з Трускавця впродовж року: термальні води, замки, міста, природа й зимові розваги в Карпатах. Дати виїздів можуть змінюватися залежно від набору групи, тож телефонуйте та бронюйте завчасно!<br><strong>Відпочивайте з VEGA-ТУР! 📞 +380674296132, +380502278002</strong></p>
+
+
 
 <h2 class="tours-title">Наші тури з Трускавця</h2>
 <div class="tours-grid" id="routes">
@@ -774,7 +817,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
 </div>
 
 <section class="contact-bar">
-    <h2>Обрав напрямок? Лишилось забронювати місце.</h2>
+    <h2>Зв’язатися з VEGA-ТУР</h2>
     <p>Виїзд з Трускавця. Працюємо з групами та індивідуально.</p>
     <div class="social-btns">
         <a href="viber://chat?number=+380674296132" class="btn-gold">VIBER</a>

@@ -75,9 +75,11 @@ fbq('track', 'ViewContent', {content_name: 'Карпатський трамва�
   .back{font-size:.87rem;text-decoration:none;color:var(--text);border:1px solid rgba(255,255,255,.25);
     padding:7px 14px;border-radius:999px;}
   .hero{padding:44px 0 34px;border-bottom:1px solid rgba(255,255,255,.07);}
-  .hero-photo{margin:0 0 26px;border-radius:18px;overflow:hidden;border:1px dashed rgba(232,182,76,.35);
-    background:linear-gradient(135deg,#102b38,#0b1f2a);min-height:190px;display:flex;align-items:center;
-    justify-content:center;color:var(--muted);font-size:.9rem;text-align:center;padding:20px;}
+  .hero-photo{display:block;width:100%;aspect-ratio:16/9;height:auto;object-fit:cover;object-position:center bottom;margin:0 0 26px;border-radius:18px}
+  .tram-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,2vw,16px);margin-top:22px}
+  .tram-pair img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 45%;border-radius:14px}
+  .tram-pair.hoshiv img{object-position:50% 0}
+  @media(max-width:600px){.hero-photo{aspect-ratio:4/3}}
   .eyebrow{display:inline-block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);
     border:1px solid var(--line);padding:6px 13px;border-radius:999px;margin-bottom:14px;}
   h1{font-size:clamp(1.7rem,3.9vw,2.5rem);margin-bottom:10px;}
@@ -133,7 +135,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
 
 <div class="wrap">
   <div class="hero">
-    <div class="hero-photo">Фото з Карпатського трамвая з'являться тут — додамо найближчим часом</div>
+    <img class="hero-photo" src="/img/tram-train.webp" width="1187" height="1536" fetchpriority="high" alt="Локомотив і вагони Карпатського трамвая серед засніжених гір">
 
     <span class="eyebrow">Маленький потяг у велику карпатську казку</span>
     <h1>Карпатський трамвай з Трускавця — Вигода та Гошівський монастир</h1>
@@ -179,6 +181,10 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
       <li>Гірські ліси та краєвиди долини Мізунки.</li>
     </ul>
     <p>Тут сама дорога стає головною пригодою!</p>
+    <div class="tram-pair">
+      <img src="/img/tram-forest.webp" width="640" height="1092" loading="lazy" decoding="async" alt="Вагони Карпатського трамвая на повороті у засніженому лісі">
+      <img src="/img/tram-walk.webp" width="640" height="953" loading="lazy" decoding="async" alt="Туристи на зимовій лісовій стежці">
+    </div>
   </section>
 
   <section>
@@ -213,6 +219,10 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Саме тут зберігається одна з найшанованіших святинь Прикарпаття — чудотворна Гошівська ікона Божої Матері, до якої приїжджають паломники з різних куточків України.</p>
     <p>Ми познайомимося з історією монастиря, відвідаємо храм, матимемо час для молитви, особистих роздумів та прогулянки територією святині.</p>
     <p>Після насиченої подорожі серед гір, річок та водоспадів саме тут можна відчути особливий спокій і тишу.</p>
+    <div class="tram-pair hoshiv">
+      <img src="/img/tram-chapel.webp" width="640" height="1100" loading="lazy" decoding="async" alt="Каплиця із золотим куполом на Ясній Горі в Гошеві">
+      <img src="/img/tram-church.webp" width="640" height="750" loading="lazy" decoding="async" alt="Купол і колони храму Гошівського монастиря">
+    </div>
   </section>
 
   <section>

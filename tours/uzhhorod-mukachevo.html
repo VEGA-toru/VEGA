@@ -52,9 +52,7 @@ fbq('track', 'ViewContent', {content_name: 'Круїз по Закарпаттю
   .back{font-size:.87rem;text-decoration:none;color:var(--text);border:1px solid rgba(255,255,255,.25);
     padding:7px 14px;border-radius:999px;}
   .hero{padding:44px 0 34px;border-bottom:1px solid rgba(255,255,255,.07);}
-  .hero-photo{margin:0 0 26px;border-radius:18px;overflow:hidden;border:1px dashed rgba(232,182,76,.35);
-    background:linear-gradient(135deg,#102b38,#0b1f2a);min-height:190px;display:flex;align-items:center;
-    justify-content:center;color:var(--muted);font-size:.9rem;text-align:center;padding:20px;}
+  .tour-cover{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1.6vw,14px);max-width:650px;margin:0 auto 26px}.tour-cover img{display:block;width:100%;height:auto;border-radius:16px}
   .eyebrow{display:inline-block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);
     border:1px solid var(--line);padding:6px 13px;border-radius:999px;margin-bottom:14px;}
   h1{font-size:clamp(1.7rem,3.9vw,2.5rem);margin-bottom:10px;}
@@ -110,7 +108,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
 
 <div class="wrap">
   <div class="hero">
-    <div class="hero-photo">Фото з Ужгорода та Мукачева з'являться тут — додамо найближчим часом</div>
+    <div class="tour-cover"><img src="/img/palanok-winter.webp" width="390" height="586" alt="Замок Паланок у Мукачеві взимку" fetchpriority="high" decoding="async"><img src="/img/uzhhorod-fort.webp" width="390" height="586" alt="Ужгородський замок, вигляд згори" fetchpriority="high" decoding="async"></div>
 
     <span class="eyebrow">Два міста · два замки · тисяча років історії</span>
     <h1>Екскурсія з Трускавця в Ужгород та Мукачево</h1>

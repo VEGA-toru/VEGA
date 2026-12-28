@@ -75,9 +75,7 @@ fbq('track', 'ViewContent', {content_name: 'Боржава: Гимба та во
   .back{font-size:.87rem;text-decoration:none;color:var(--text);border:1px solid rgba(255,255,255,.25);
     padding:7px 14px;border-radius:999px;}
   .hero{padding:44px 0 34px;border-bottom:1px solid rgba(255,255,255,.07);}
-  .hero-photo{margin:0 0 26px;border-radius:18px;overflow:hidden;border:1px dashed rgba(232,182,76,.35);
-    background:linear-gradient(135deg,#102b38,#0b1f2a);min-height:190px;display:flex;align-items:center;
-    justify-content:center;color:var(--muted);font-size:.9rem;text-align:center;padding:20px;}
+  .tour-cover{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:clamp(8px,1.6vw,14px);max-width:760px;margin:0 auto 26px}.tour-cover img{display:block;width:100%;height:auto;border-radius:16px}.tour-detail{display:block;width:100%;max-width:390px;height:auto;border-radius:16px;margin:22px auto 0}
   .eyebrow{display:inline-block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);
     border:1px solid var(--line);padding:6px 13px;border-radius:999px;margin-bottom:14px;}
   h1{font-size:clamp(1.7rem,3.9vw,2.5rem);margin-bottom:10px;}
@@ -133,7 +131,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
 
 <div class="wrap">
   <div class="hero">
-    <div class="hero-photo">Фото з Боржави з'являться тут — додамо найближчим часом</div>
+    <div class="tour-cover"><img src="/img/hymba-view.webp" width="760" height="504" alt="Ілюстрація літнього краєвиду Боржавських полонин" fetchpriority="high" decoding="async"></div>
 
     <span class="eyebrow">Карпати з висоти пташиного польоту</span>
     <h1>Екскурсія з Трускавця на Боржаву — гора Гимба та водоспад Шипіт</h1>
@@ -190,7 +188,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Ще дорогою до водоспаду серед лісової тиші починає долинати шум води. З кожним кроком він стає дедалі гучнішим, аж поки перед нами не відкривається мальовнича картина — гірський потік каскадами спадає кам'яними уступами, розбиваючись на тисячі дрібних бризок.</p>
     <p>Навесні Шипіт демонструє свою силу, влітку дарує приємну прохолоду, восени ховається серед золотого листя, а взимку прикрашається крижаними скульптурами, створеними самою природою.</p>
     <p>Тут матимемо час для прогулянки, відпочинку та фотографій.</p>
-  </section>
+  <img class="tour-detail" src="/img/hymba-shypit.webp" width="590" height="720" alt="Водоспад Шипіт серед засніжених скель" loading="lazy" decoding="async"></section>
 
   <section>
     <h2>🍲 Закарпатська гостинність — корчма «У Івана Хрипти»</h2>

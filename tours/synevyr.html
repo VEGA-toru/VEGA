@@ -76,9 +76,7 @@ fbq('track', 'ViewContent', {content_name: 'Синевир — озеро, ве�
   .back{font-size:.87rem;text-decoration:none;color:var(--text);border:1px solid rgba(255,255,255,.25);
     padding:7px 14px;border-radius:999px;}
   .hero{padding:44px 0 34px;border-bottom:1px solid rgba(255,255,255,.07);}
-  .hero-photo{margin:0 0 26px;border-radius:18px;overflow:hidden;border:1px dashed rgba(232,182,76,.35);
-    background:linear-gradient(135deg,#102b38,#0b1f2a);min-height:190px;display:flex;align-items:center;
-    justify-content:center;color:var(--muted);font-size:.9rem;text-align:center;padding:20px;}
+  .tour-cover{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:clamp(8px,1.6vw,14px);max-width:760px;margin:0 auto 26px}.tour-cover img{display:block;width:100%;height:auto;border-radius:16px}.tour-detail{display:block;width:100%;max-width:570px;height:auto;border-radius:16px;margin:22px auto 0}
   .eyebrow{display:inline-block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);
     border:1px solid var(--line);padding:6px 13px;border-radius:999px;margin-bottom:14px;}
   h1{font-size:clamp(1.7rem,3.9vw,2.5rem);margin-bottom:10px;}
@@ -134,7 +132,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
 
 <div class="wrap">
   <div class="hero">
-    <div class="hero-photo">Фото з Синевиру з'являться тут — додамо найближчим часом</div>
+    <div class="tour-cover"><img src="/img/synevyr-lake.webp" width="760" height="504" alt="Ілюстрація осіннього озера Синевир" fetchpriority="high" decoding="async"></div>
 
     <span class="eyebrow">Три локації за один день</span>
     <h1>Екскурсія з Трускавця на озеро Синевир — ведмеді та гора Маковиця</h1>
@@ -176,7 +174,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     
     <p>Кожен із них має свою історію, характер і звички.</p>
     <p>Це одна з тих зупинок, які особливо запам'ятовуються дітям та дорослим. А чи вдасться побачити клишоногих під час нашого візиту — залежатиме від їхнього настрою та пори року.</p>
-  </section>
+  <img class="tour-detail" src="/img/synevyr-bears.webp" width="586" height="254" alt="Бурі ведмеді у реабілітаційному центрі" loading="lazy" decoding="async"></section>
 
   <section>
     <h2>💙 Озеро Синевир — перлина Закарпаття</h2>

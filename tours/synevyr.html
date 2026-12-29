@@ -120,7 +120,7 @@ fbq('track', 'ViewContent', {content_name: 'Синевир — озеро, ве�
 body a.vegaSocial[href]{display:inline-flex;justify-content:center;align-items:center;background:#fff;color:#906607;border:2px solid #d39e31;border-radius:10px;padding:13px 21px;min-height:46px;line-height:1.25;font-weight:700;text-align:center;text-decoration:none;box-shadow:none;filter:none}
 body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-color:#ae790c;color:#775100}
 </style>
-</head>
+<style>@media(max-width:640px){.cta.switch{flex-wrap:nowrap}.switch .btn{flex:1 1 0;width:auto;min-width:0;padding-inline:4px}}.switch button{cursor:pointer;background:transparent;color:var(--gold);border:1px solid var(--gold)}.switch [aria-pressed=true]{background:var(--gold);color:#08161e}</style></head>
 <body>
 
 <header>
@@ -132,7 +132,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
 
 <div class="wrap">
   <div class="hero">
-    <figure class="route-photo aerial"><img src="/img/synevyr-tour-aerial.webp" width="1120" height="946" alt="Озеро Синевир та острівець із висоти" fetchpriority="high" decoding="async"></figure>
+    <div class="cta switch" role="group" aria-label="Сезон фотографій" style="margin-bottom:20px;display:none"><button class="btn" type="button" data-season="winter">❄ Зима</button><button class="btn" type="button" data-season="summer">☀ Літо</button></div><div data-photos><template data-set="summer"><figure class="route-photo aerial"><img src="/img/synevyr-tour-aerial.webp" width="1120" height="946" alt="Озеро Синевир та острівець із висоти" fetchpriority="high" decoding="async"></figure></template><template data-set="winter"><figure class="route-photo aerial"><img src="/img/synevyr-winter-lake.webp" width="1050" height="962" alt="Озеро Синевир серед засніжених смерек" fetchpriority="high" decoding="async"></figure></template><div class="current-photos"></div><noscript><figure class="route-photo aerial"><img src="/img/synevyr-tour-aerial.webp" width="1120" height="946" alt="Озеро Синевир та острівець із висоти" fetchpriority="high" decoding="async"></figure></noscript></div>
 
     <span class="eyebrow">Три локації за один день</span>
     <h1 data-winter-title="Зимовий Синевир з Трускавця — ведмеді та гора Маковиця">Екскурсія з Трускавця на озеро Синевир — ведмеді та гора Маковиця</h1>
@@ -163,7 +163,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Саме тут розпочинається наша перша пригода — підйом канатно-крісельним витягом на гору Маковиця.</p>
     <p>Повільно підіймаючись над верхівками дерев, ми спостерігатимемо, як далеко внизу залишаються будиночки, дороги та долина, а перед нами відкриваються величні панорами Карпат.</p>
     <p>На горі матимемо час насолодитися краєвидами та зробити фотографії на згадку.</p>
-    <figure class="route-photo makovytsia"><img src="/img/synevyr-tour-makovytsia.webp" width="920" height="894" alt="Крісельний витяг на Маковицю серед зелених схилів" loading="lazy" decoding="async"></figure>
+    <div data-photos><template data-set="summer"><figure class="route-photo makovytsia"><img src="/img/synevyr-tour-makovytsia.webp" width="920" height="894" alt="Крісельний витяг на Маковицю серед зелених схилів" loading="lazy" decoding="async"></figure></template><template data-set="winter"><figure class="route-photo makovytsia"><img src="/img/synevyr-winter-lift.webp" width="800" height="590" alt="Засніжений крісельний витяг на Маковицю" loading="lazy" decoding="async"></figure></template><div class="current-photos"></div><noscript><figure class="route-photo makovytsia"><img src="/img/synevyr-tour-makovytsia.webp" width="920" height="894" alt="Крісельний витяг на Маковицю серед зелених схилів" loading="lazy" decoding="async"></figure></noscript></div>
   </section>
 
   <section>
@@ -175,7 +175,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     
     <p>Кожен із них має свою історію, характер і звички.</p>
     <p>Це одна з тих зупинок, які особливо запам'ятовуються дітям та дорослим. А чи вдасться побачити клишоногих під час нашого візиту — залежатиме від їхнього настрою та пори року.</p>
-    <figure class="route-photo bears"><img src="/img/synevyr-tour-bears.webp" width="900" height="865" alt="Бурі ведмеді в реабілітаційному центрі «Синевир»" loading="lazy" decoding="async"></figure>
+    <div data-photos><template data-set="summer"><figure class="route-photo bears"><img src="/img/synevyr-tour-bears.webp" width="900" height="865" alt="Бурі ведмеді в реабілітаційному центрі «Синевир»" loading="lazy" decoding="async"></figure></template><template data-set="winter"><figure class="route-photo bears"><img src="/img/synevyr-winter-bears.webp" width="800" height="834" alt="Двоє бурих ведмедів на снігу" loading="lazy" decoding="async"></figure></template><div class="current-photos"></div><noscript><figure class="route-photo bears"><img src="/img/synevyr-tour-bears.webp" width="900" height="865" alt="Бурі ведмеді в реабілітаційному центрі «Синевир»" loading="lazy" decoding="async"></figure></noscript></div>
   </section>
 
   <section>
@@ -186,7 +186,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Посередині озера видніється маленький острівець, який нагадує зіницю величезного блакитного ока. Саме тому Синевир називають Морським Оком Карпат.</p>
     <p>Тут панує особлива тиша, яку час від часу порушує лише шелест вітру в кронах дерев.</p>
     <p>Ми прогуляємося берегами озера, помилуємося відображенням гір у воді та відкриємо для себе наймальовничіші куточки Синевиру.</p>
-    <figure class="route-photo reflection"><img src="/img/synevyr-tour-reflection.webp" width="800" height="991" alt="Відображення лісу й гір у воді Синевиру" loading="lazy" decoding="async"></figure>
+    <div data-photos><template data-set="summer"><figure class="route-photo reflection"><img src="/img/synevyr-tour-reflection.webp" width="800" height="991" alt="Відображення лісу й гір у воді Синевиру" loading="lazy" decoding="async"></figure></template><template data-set="winter"></template><div class="current-photos"></div><noscript><figure class="route-photo reflection"><img src="/img/synevyr-tour-reflection.webp" width="800" height="991" alt="Відображення лісу й гір у воді Синевиру" loading="lazy" decoding="async"></figure></noscript></div>
   </section>
 
   <section>
@@ -212,7 +212,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Перед прогулянкою до озера ми завітаємо до колиби та заздалегідь замовимо страви, щоб після повернення можна було смачно поїсти й перепочити.</p>
     <p>Ароматна грибна юшка, банош із бринзою, бограч, деруни та запашний карпатський чай — чимало причин познайомитися з місцевою кухнею.</p>
     <p>Після насиченого дня вирушаємо додому, залишаючи позаду гори, які ще довго нагадуватимуть про себе приємними спогадами.</p>
-  </section>
+  <div data-photos><template data-set="summer"></template><template data-set="winter"><figure class="route-photo"><img src="/img/synevyr-winter-kolyba.webp" width="800" height="518" alt="Вогнище в дерев’яній колибі" loading="lazy" decoding="async"></figure></template><div class="current-photos"></div></div></section>
 
   <section>
     <h2>Чому варто поїхати на Синевир із VEGA-ТУР?</h2>
@@ -328,6 +328,18 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
       link.href = url.href;
     }
   }
+  const controls = document.querySelector('.switch');
+  const buttons = controls.querySelectorAll('button');
+  function showPhotos(season) {
+    for (const slot of document.querySelectorAll('[data-photos]')) {
+      const source = slot.querySelector('template[data-set="' + season + '"]');
+      slot.querySelector('.current-photos').replaceChildren(source.content.cloneNode(true));
+    }
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.season === season));
+  }
+  for (const button of buttons) button.addEventListener('click', () => showPhotos(button.dataset.season));
+  showPhotos(month === 12 || month < 3 ? 'winter' : 'summer');
+  controls.style.display = 'flex';
 })();
 </script>
 </body>

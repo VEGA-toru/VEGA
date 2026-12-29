@@ -119,7 +119,7 @@ fbq('track', 'ViewContent', {content_name: 'Боржава: Гимба та во
 body a.vegaSocial[href]{display:inline-flex;justify-content:center;align-items:center;background:#fff;color:#906607;border:2px solid #d39e31;border-radius:10px;padding:13px 21px;min-height:46px;line-height:1.25;font-weight:700;text-align:center;text-decoration:none;box-shadow:none;filter:none}
 body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-color:#ae790c;color:#775100}
 </style>
-</head>
+<style>@media(max-width:640px){.cta.switch{flex-wrap:nowrap}.switch .btn{flex:1 1 0;width:auto;min-width:0;padding-inline:4px}}.switch button{cursor:pointer;background:transparent;color:var(--gold);border:1px solid var(--gold)}.switch [aria-pressed=true]{background:var(--gold);color:#08161e}</style><style>.winter-pair{display:flex;gap:12px;align-items:center;max-width:800px;margin:22px auto 0}.winter-pair img{min-width:0;flex:1;width:48%;border-radius:16px;height:auto}@media(max-width:540px){.winter-pair{flex-direction:column}.winter-pair img{width:100%;max-width:390px}}</style></head>
 <body>
 
 <header>
@@ -131,7 +131,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
 
 <div class="wrap">
   <div class="hero">
-    <div class="tour-cover"><img src="/img/hymba-view.webp" width="760" height="504" alt="Ілюстрація літнього краєвиду Боржавських полонин" fetchpriority="high" decoding="async"></div>
+    <div class="cta switch" role="group" aria-label="Сезон фотографій" style="margin-bottom:20px;display:none"><button class="btn" type="button" data-season="winter">❄ Зима</button><button class="btn" type="button" data-season="summer">☀ Літо</button></div><div data-photos><template data-set="summer"><div class="tour-cover"><img src="/img/borzhava-4-1200.jpg" alt="Полонини Боржави" width="1200" height="800" fetchpriority="high"></div></template><template data-set="winter"><div class="tour-cover"><img src="/img/hymba-winter-lift.webp" width="1050" height="1091" alt="Червоні крісла витягу над засніженим схилом Гимби" fetchpriority="high" decoding="async"></div></template><div class="current-photos"></div><noscript><div class="tour-cover"><img src="/img/borzhava-4-1200.jpg" alt="Полонини Боржави" width="1200" height="800" fetchpriority="high"></div></noscript></div>
 
     <span class="eyebrow">Карпати з висоти пташиного польоту</span>
     <h1 data-winter-title="Зимова Боржава з Трускавця — гора Гимба та водоспад Шипіт">Екскурсія з Трускавця на Боржаву — гора Гимба та водоспад Шипіт</h1>
@@ -188,7 +188,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Ще дорогою до водоспаду серед лісової тиші починає долинати шум води. З кожним кроком він стає дедалі гучнішим, аж поки перед нами не відкривається мальовнича картина — гірський потік каскадами спадає кам'яними уступами, розбиваючись на тисячі дрібних бризок.</p>
     <p>Навесні Шипіт демонструє свою силу, влітку дарує приємну прохолоду, восени ховається серед золотого листя, а взимку прикрашається крижаними скульптурами, створеними самою природою.</p>
     <p>Тут матимемо час для прогулянки, відпочинку та фотографій.</p>
-  <img class="tour-detail" src="/img/hymba-shypit.webp" width="590" height="720" alt="Водоспад Шипіт серед засніжених скель" loading="lazy" decoding="async"></section>
+  <div data-photos><template data-set="summer"><img class="tour-detail" src="/img/borzhava-3-1200.jpg" alt="Водоспад Шипіт" width="1200" height="800" loading="lazy"></template><template data-set="winter"><div class="winter-pair"><img src="/img/hymba-winter-falls.webp" width="800" height="1185" alt="Крижані каскади водоспаду Шипіт" loading="lazy" decoding="async"><img src="/img/hymba-winter-group.webp" width="800" height="1043" alt="Група туристів біля зимового Шипоту" loading="lazy" decoding="async"></div></template><div class="current-photos"></div><noscript><img class="tour-detail" src="/img/borzhava-3-1200.jpg" alt="Водоспад Шипіт" width="1200" height="800" loading="lazy"></noscript></div></section>
 
   <section>
     <h2>🍲 Закарпатська гостинність — корчма «У Івана Хрипти»</h2>
@@ -196,7 +196,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Після гірського повітря та прогулянок апетит буде особливим!</p>
     <p>Завітаємо до колоритної корчми «У Івана Хрипти», де кожен зможе замовити страви на власний смак, перепочити та поділитися враженнями від нашої мандрівки.</p>
     <p>Попереду дорога додому, а в телефоні — десятки фотографій, які ще довго нагадуватимуть про цей день у Карпатах.</p>
-  </section>
+  <div data-photos><template data-set="summer"></template><template data-set="winter"><img class="tour-detail" src="/img/hymba-winter-grill.webp" width="800" height="1364" alt="М’ясо та овочі на шампурах" loading="lazy" decoding="async"></template><div class="current-photos"></div></div></section>
 
   <section>
     <h2>❤️ Кому підійде ця екскурсія?</h2>
@@ -308,6 +308,18 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
       link.href = url.href;
     }
   }
+  const controls = document.querySelector('.switch');
+  const buttons = controls.querySelectorAll('button');
+  function showPhotos(season) {
+    for (const slot of document.querySelectorAll('[data-photos]')) {
+      const source = slot.querySelector('template[data-set="' + season + '"]');
+      slot.querySelector('.current-photos').replaceChildren(source.content.cloneNode(true));
+    }
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.season === season));
+  }
+  for (const button of buttons) button.addEventListener('click', () => showPhotos(button.dataset.season));
+  showPhotos(month === 12 || month < 3 ? 'winter' : 'summer');
+  controls.style.display = 'flex';
 })();
 </script>
 </body>

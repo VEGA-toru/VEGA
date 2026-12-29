@@ -697,7 +697,7 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
 
 
     <div class="tour-card">
-        <picture><source type="image/webp" srcset="img/bus-berehove-400.webp 400w, img/bus-berehove-800.webp 800w, img/bus-berehove-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-berehove-800.jpg" width="1200" height="800" alt="Автобусна екскурсія до Берегова і термального басейну Жайворонок" loading="lazy" decoding="async"></picture>
+        <template class="warm-berehove"><div class="summer-grid" role="img" aria-label="Відкритий та критий басейни Берегова й закарпатська кухня"><img loading="lazy" decoding="async" src="img/card-berehove-summer-outdoor.webp" alt=""><img loading="lazy" decoding="async" src="img/card-berehove-thermal-indoor.webp" alt=""><img loading="lazy" decoding="async" src="img/card-berehove-table.webp" alt=""></div></template><picture><source type="image/webp" srcset="img/bus-berehove-400.webp 400w, img/bus-berehove-800.webp 800w, img/bus-berehove-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-berehove-800.jpg" width="1200" height="800" alt="Автобусна екскурсія до Берегова і термального басейну Жайворонок" loading="lazy" decoding="async"></picture>
         <div class="tour-content">
             <h3>Берегове, Закарпаття</h3>
             <div class="tour-stats"><span>⏱️ 9:00–21:00</span><span>💰 1100 грн</span><span>📅 Субота</span></div>
@@ -917,7 +917,7 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
   for (const img of document.querySelectorAll('img[alt^="Зимовий круїз"],img[alt^="Зимова екскурсія до Славського і на Тростян"]')) {
     img.alt = img.alt.replace(/^Зимовий круїз/, 'Круїз').replace(/^Зимова екскурсія/, 'Екскурсія');
   }
-  for (const slug of ['synevyr','borzhava','uzhhorod','tram']) {
+  for (const slug of ['synevyr','borzhava','uzhhorod','tram','berehove']) {
     const warm = document.querySelector('template.warm-' + slug);
     const cover = warm?.nextElementSibling;
     if (cover?.matches('picture')) cover.replaceWith(warm.content);

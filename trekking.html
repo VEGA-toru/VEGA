@@ -261,7 +261,6 @@ fbq('track', 'PageView');
     .tour-label.winter{background:#7b8fa1;}
     .tour-label.history{background:var(--gold);}
     .tour-label.evening{background:#8a5c8f;}
-    .tour-stats{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;margin:15px 0;font-size:0.9rem;color:#777;font-weight:bold;}
     .price{font-size:1.5rem;color:var(--night);font-weight:800;}
 
     /* Contact bar */
@@ -297,7 +296,6 @@ fbq('track', 'PageView');
         .hero-actions .btn-gold{width:100%;}
         .tours-grid{grid-template-columns:1fr;gap:18px;padding:0 4% 44px;}
         .tour-content{padding:18px;}
-        .tour-stats{justify-content:flex-start;font-size:.86rem;}
         .tour-content>div{flex-wrap:wrap;gap:10px;}
         .legend{padding:10px 4% 26px;}
         .evening-poster{padding:22px 0;}
@@ -334,7 +332,6 @@ fbq('track', 'PageView');
     .tour-label.thermal{background:#2c5364;}
     .tour-label.winter{background:#607d8b;}
     .tour-label.history{background:#f39c12;}
-    .tour-stats{color:#666;}
     .price{color:#0f2027;}
     .contact-bar{background:#f39c12;color:#fff;}
     .contact-bar p{color:#fff;}
@@ -502,7 +499,7 @@ html{scroll-padding-top:75px}
 .tour-card .btn-details:hover{background:#fff3d9;color:#704900}
 body .tour-card{border-radius:18px;box-shadow:0 4px 18px #10283b10;min-width:0}
 .tour-card .tour-img{background-size:cover;background-position:center}
-.tour-stats,.tour-content>div{flex-wrap:wrap;gap:9px}
+.tour-content>div{flex-wrap:wrap;gap:9px}
 .tour-card .tour-label{background:#10283be8;color:white;z-index:1}
 body .tours-title,.brandLine{margin:0;padding:30px 4%;font:750 clamp(22px,2.5vw,32px)/1.23 'Segoe UI',Arial,sans-serif;text-align:center;color:#102b40;text-wrap:balance}
 .brandLine{font-size:clamp(18px,2vw,25px)}
@@ -562,9 +559,6 @@ body #choose a{color:#f5cd7a}
 body .tour-card{border:1px solid var(--edge);background:var(--panel);color:var(--ink)}
 .tour-content{padding:0!important;background:var(--panel)}
 .tour-content h3{font-size:24px;line-height:1.12;padding:19px 17px 12px;margin:0}
-.tour-card .tour-stats{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 17px;margin:0;background:none;border:0}
-.tour-card .tour-stats span{padding:5px 7px;background:#ffffff0d;color:#dfedff;border-radius:7px;font-size:12px}
-body .tour-stats span{background:rgba(232,182,76,.07);border:1px solid var(--edge);color:#f5cd7a}
 body .tour-content>p,body .tour-details{margin:0!important;background:var(--detail);color:var(--copy);padding:15px 17px;font-size:16px;line-height:1.55}
 body .tour-content>p+p{padding-top:0}
 body .tour-content>div:last-child{margin:0!important;padding:16px}
@@ -597,18 +591,7 @@ body .tour-card .tour-label{background:#08161ee8;color:#f5cd7a}
 .front.hike h1{font-size:clamp(28px,7.6vw,42px);max-width:21ch}
 .front.hike:before{background:linear-gradient(transparent 24%,#04192ee8 53%,#061c30fa)}
 }
-#difficulty{text-align:center;padding:0 4% 16px}
-#difficulty [role="group"]{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
-#difficulty button{border:1px solid var(--edge);border-radius:12px;color:var(--ink);background:var(--panel);font:inherit;font-weight:700;min-height:44px;padding:8px 18px;cursor:pointer}
-#difficulty button[aria-pressed="true"]{color:var(--bg);background:var(--accent)}
-#difficulty button:hover{border-color:var(--accent)}
-#difficulty button:focus-visible,.front.hike .aboutGo:focus-visible{outline:3px solid white;outline-offset:3px}
-#difficulty [role="status"]{margin-top:10px;font-size:14px;color:var(--ink)}
-.tours-grid .tour-card[hidden]{display:none!important}
-@media(max-width:560px){
-#difficulty [role="group"]{display:grid;grid-template-columns:1fr 1fr}
-#difficulty button{font-size:15px;padding:8px 4px}
-}
+.front.hike .aboutGo:focus-visible{outline:3px solid white;outline-offset:3px}
 </style>
 </head>
 <body>
@@ -638,7 +621,7 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
 </div></div><section class="features" aria-label="Переваги походів з VEGA-ТУР">
     <div class="feature-card">
         <h3>🏔️ Авторські маршрути</h3>
-        <p>На Говерлу піднімаємося однією стежкою, а спускаємося іншою. На Боржаві йдемо від Гимби через Великий Верх до водоспаду Шипіт.</p>
+        <p>На Говерлі ми йдемо по колу, щоб на спуску побачити Чорногору з іншого боку. А на Боржаві за день встигаємо пройти полонинами від Гимби до Великого Верху й спуститися в прохолоду лісу до водоспаду Шипіт.</p>
     </div>
     <div class="feature-card">
         <h3>🥾 Понад 25 років досвіду</h3>
@@ -652,22 +635,12 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
 
 <h2 class="tours-title" id="tours">Авторські походи та пішохідні екскурсії Карпатами</h2>
 
-<div id="difficulty" hidden>
-    <div role="group" aria-label="Складність походу">
-        <button type="button" data-level="all" aria-pressed="true">Усі маршрути</button>
-        <button type="button" data-level="easy" aria-pressed="false">Легкі</button>
-        <button type="button" data-level="medium" aria-pressed="false">Середні</button>
-        <button type="button" data-level="hard" aria-pressed="false">Складні</button>
-    </div>
-    <div role="status"></div>
-</div>
 <div class="tours-grid">
-        <div class="tour-card" data-difficulty="easy">
+        <div class="tour-card">
         <div class="tour-label">ТУР НА КАНІКУЛАХ</div>
         <div class="tour-img" style="background-image: image-set(url('img/hike-kluch.webp') type('image/webp'), url('img/hike-kluch.jpg') type('image/jpeg'));"></div>
         <div class="tour-content">
-            <h3>Похід на гору Ключ, Журавлине озеро та водоспад Кам’янка</h3>
-            <div class="tour-stats"><span>⏱️ 8 год</span><span>🏃 Легка</span><span>📍 160 км</span></div>
+            <h3>Екскурсія на гору Ключ, до Журавлиного озера й водоспаду Кам’янка</h3>
             <p>Найлегший похід у нашому списку: гора Ключ (969 м), озеро Журавлине й скельний масив, куди не заходять 98% туристів. Дві з половиною години підйому — а наприкінці обід біля водоспаду Кам'янка. Підходить навіть дітям.</p>
             <details class="tour-details">
                 <summary>Детальна програма, складність і витрати</summary>
@@ -695,12 +668,11 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
         </div>
         </div>
     
-    <div class="tour-card" data-difficulty="medium">
+    <div class="tour-card">
         <div class="tour-label">ТУР НА КАНІКУЛАХ</div>
         <div class="tour-img" style="background-image: image-set(url('img/hike-parashka.webp') type('image/webp'), url('img/hike-parashka.jpg') type('image/jpeg'));"></div>
         <div class="tour-content">
-            <h3>Похід на Парашку та водоспад Гуркало</h3>
-            <div class="tour-stats"><span>⏱️ 10 год</span><span>🏃 Середня</span><span>📍 160 км</span></div>
+            <h3>Екскурсія на Парашку та до водоспаду Гуркало</h3>
             <p>Найвища точка Сколівських Бескидів і маршрут, яким майже ніхто не ходить. Йдемо наскрізь: Сколе → Корчанка → хребет → Парашка (1268 м), а транспорт уже чекає біля водоспаду Гуркало. Назад дороги немає — і це головна родзинка.</p>
             <details class="tour-details">
                 <summary>Детальна програма, складність і витрати</summary>
@@ -728,12 +700,11 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
         </div>
     </div>
 
-    <div class="tour-card" data-difficulty="medium">
+    <div class="tour-card">
         <div class="tour-label">ТУР НА КАНІКУЛАХ</div>
         <div class="tour-img" style="background-image: image-set(url('img/hike-ozirna.webp') type('image/webp'), url('img/hike-ozirna.jpg') type('image/jpeg'));"></div>
         <div class="tour-content">
-            <h3>Похід на гору Озірну та до озера Синевир</h3>
-            <div class="tour-stats"><span>⏱️ 14 год</span><span>🏃 Середня</span><span>📍 400 км</span></div>
+            <h3>Екскурсія на Синевир зі сходженням на гору Озірну</h3>
             <p>Синевир з висоти 1498 метрів бачили одиниці. Підйом на Озірну, панорами озера й Ґорґанів, спуск до самої води — і все це без натовпів, бо великі групи сюди не доходять.</p>
             
             
@@ -745,12 +716,11 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
         </div>
     </div>
 
-    <div class="tour-card" data-difficulty="medium">
+    <div class="tour-card">
         <div class="tour-label">ТУР НА КАНІКУЛАХ</div>
         <div class="tour-img" style="background-image: image-set(url('img/hike-borzhava.webp') type('image/webp'), url('img/hike-borzhava.jpg') type('image/jpeg'));"></div>
         <div class="tour-content">
-            <h3>Похід Боржавою — Гимба, Великий Верх і водоспад Шипіт</h3>
-            <div class="tour-stats"><span>⏱️ 12 год</span><span>🏃 Середня</span><span>📍 360 км</span></div>
+            <h3>Екскурсія Боржавою — Гимба, Великий Верх і водоспад Шипіт</h3>
             <p>Єдиний маршрут, де частину підйому робить канатка: Пилипець → Гимба → Великий Верх (1598 м) → водоспад Шипіт. Восени хребет стає червоним і виглядає як інша планета.</p>
             
             
@@ -762,12 +732,11 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
         </div>
     </div>
 
-    <div class="tour-card" data-difficulty="hard">
+    <div class="tour-card">
         <div class="tour-label">ТУР НА КАНІКУЛАХ</div>
         <div class="tour-img" style="background-image: image-set(url('img/hike-hoverla.webp') type('image/webp'), url('img/hike-hoverla.jpg') type('image/jpeg'));"></div>
         <div class="tour-content">
-            <h3>Сходження на Говерлу з Трускавця — кільцевий маршрут</h3>
-            <div class="tour-stats"><span>⏱️ 15 год</span><span>🏃 Складна</span><span>📍 480 км</span></div>
+            <h3>Екскурсія з Трускавця зі сходженням на Говерлу</h3>
             <p>«Золоте коло» по Даху України: піднімаємось зеленим маршрутом, а спускаємось панорамною синьою стороною. 2061 метр і дві різні стежки — Говерла, яку бачать не всі.</p>
             
             
@@ -778,12 +747,11 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
             </div>
         </div>
     </div>
-    <div class="tour-card" data-difficulty="hard">
+    <div class="tour-card">
     <div class="tour-label">ТУР НА КАНІКУЛАХ</div>
     <div class="tour-img" style="background-image: image-set(url('img/hike-shpytsi.webp') type('image/webp'), url('img/hike-shpytsi.jpg') type('image/jpeg'))"></div>
     <div class="tour-content">
-        <h3>Похід на Шпиці та до озера Несамовите</h3>
-        <div class="tour-stats"><span>⏱ 13 год</span><span>🏃 Складна</span><span>📍 Чорногора</span></div>
+        <h3>Екскурсія на Шпиці та до озера Несамовите</h3>
         <p>Уяви гребінь Чорногори: зліва — схил у безодню, справа — скелі, що стирчать із хребта, а попереду — озеро Несамовите на висоті 1750 метрів, одне з найвищих озер України. Шпиці, 1863 м — це ти будеш пам'ятати все життя! </p>
             
             
@@ -825,25 +793,7 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
     &copy; 2026 VEGA-ТУР Трускавець. Тел. +380674296132, +380502278002
 </footer>
 
-<script>
-(() => {
-  const filter = document.getElementById('difficulty');
-  const buttons = filter.querySelectorAll('button[data-level]');
-  const cards = document.querySelectorAll('.tours-grid [data-difficulty]');
-  function selectLevel(active) {
-    let visible = 0;
-    for (const card of cards) {
-      card.hidden = active.dataset.level !== 'all' && card.dataset.difficulty !== active.dataset.level;
-      if (!card.hidden) visible++;
-    }
-    for (const button of buttons) button.setAttribute('aria-pressed', String(button === active));
-    filter.querySelector('[role="status"]').textContent = 'Показано маршрутів: ' + visible + ' з ' + cards.length;
-  }
-  for (const button of buttons) button.addEventListener('click', () => selectLevel(button));
-  selectLevel(buttons[0]);
-  filter.hidden = false;
-})();
-</script>
+
 </body>
 </html>
 

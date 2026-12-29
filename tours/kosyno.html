@@ -119,6 +119,7 @@ fbq('track', 'ViewContent', {content_name: 'Косино термальні ба
 body a.vegaSocial[href]{display:inline-flex;justify-content:center;align-items:center;background:#fff;color:#906607;border:2px solid #d39e31;border-radius:10px;padding:13px 21px;min-height:46px;line-height:1.25;font-weight:700;text-align:center;text-decoration:none;box-shadow:none;filter:none}
 body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-color:#ae790c;color:#775100}
 </style>
+<style>@media(max-width:640px){.cta.switch{flex-wrap:nowrap}.switch .btn{flex:1 1 0;width:auto;min-width:0;padding-inline:4px}}.switch button{cursor:pointer;background:transparent;color:var(--gold);border:1px solid var(--gold)}.switch [aria-pressed=true]{background:var(--gold);color:#08161e}</style><style>.tour-cover.pool-summer img{aspect-ratio:4/3;object-fit:cover}.pool-summer img:first-child{object-position:left center}.tour-detail[src$="kosyno-sauna.webp"]{max-width:400px}</style>
 </head>
 <body>
 
@@ -131,7 +132,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
 
 <div class="wrap">
   <div class="hero">
-    <div class="tour-cover"><img src="/img/kosyno-tower.webp" width="590" height="590" alt="Вежа термального комплексу Косино" fetchpriority="high" decoding="async"><img src="/img/kosyno-pool.webp" width="590" height="590" alt="Термальний басейн із фонтаном у Косині" fetchpriority="high" decoding="async"></div>
+    <div class="cta switch" role="group" aria-label="Сезон фотографій" style="margin-bottom:20px;display:none"><button class="btn" type="button" data-season="winter">❄ Зима</button><button class="btn" type="button" data-season="summer">☀ Літо</button></div><div data-photos><template data-set="summer"><div class="tour-cover pool-summer"><img src="/img/kosyno-aqua.webp" width="820" height="516" fetchpriority="high" decoding="async" alt="Відкритий басейн з аквабаром у Косині"><img src="/img/kosyno-fountain.webp" width="800" height="617" fetchpriority="high" decoding="async" alt="Басейн із фонтаном у формі пляшки в Косині"></div></template><template data-set="winter"><div class="tour-cover"><img src="/img/kosyno-tower.webp" width="590" height="590" alt="Вежа термального комплексу Косино" fetchpriority="high" decoding="async"><img src="/img/kosyno-pool.webp" width="590" height="590" alt="Термальний басейн із фонтаном у Косині" fetchpriority="high" decoding="async"></div></template><div class="current-photos"></div><noscript><div class="tour-cover pool-summer"><img src="/img/kosyno-aqua.webp" width="820" height="516" fetchpriority="high" decoding="async" alt="Відкритий басейн з аквабаром у Косині"><img src="/img/kosyno-fountain.webp" width="800" height="617" fetchpriority="high" decoding="async" alt="Басейн із фонтаном у формі пляшки в Косині"></div></noscript></div>
 
     <span class="eyebrow">Чотири години задоволення серед закарпатських дубів</span>
     <h1>Екскурсія з Трускавця в Косино — термальні води Закарпаття</h1>
@@ -160,7 +161,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Наша подорож розпочинається у Трускавці й пролягає через мальовничі Карпати. За вікном змінюватимуться гірські пейзажі, маленькі села, річки та ліси, а за перевалами нас зустріне гостинне Закарпаття.</p>
     <p>Після зупинки на сніданок вирушаємо знайомитися з місцевими традиціями виноробства.</p>
     <p>На нас чекає безкоштовна дегустація закарпатських вин, під час якої ви зможете відкрити для себе нові смаки й аромати та за бажанням придбати вино додому.</p>
-  <img class="tour-detail" src="/img/kosyno-wine.webp" width="760" height="504" alt="Ілюстрація дегустації вин у закарпатському погребі" loading="lazy" decoding="async"></section>
+  </section>
 
   <section>
     <h2>♨️ Косино — термальний рай посеред дубового гаю</h2>
@@ -184,7 +185,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Королівські сауни — одна з найцікавіших частин термального комплексу. Кожна має власний характер, інтер'єр та атмосферу.</p>
     <p>Тут можна урізноманітнити відпочинок між купаннями й отримати нові враження.</p>
     <p>За програмою VEGA-ТУР, 30 хвилин відвідування Королівських саун входять у вартість вхідного квитка.</p>
-  </section>
+  <img class="tour-detail" src="/img/kosyno-sauna.webp" width="660" height="765" loading="lazy" decoding="async" alt="Інтер’єр Королівських саун у Косині"></section>
 
   <section>
     <h2>☀️ Косино прекрасне в будь-яку пору року</h2>
@@ -193,7 +194,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Восени — золоті Карпати, різнобарвний дубовий гай та особлива атмосфера виноградного краю.</p>
     <p>Взимку — справжня магія! Морозне повітря, клуби пари над басейнами, гаряча термальна вода та сніжинки, що тануть на обличчі.</p>
     <p>Кожна пора року дарує Косино свій характер і нові враження.</p>
-  </section>
+  <div data-photos><template data-set="summer"><img class="tour-detail" src="/img/kosyno-slides.webp" width="840" height="668" loading="lazy" decoding="async" alt="Різнокольорові гірки літнього аквапарку Косино"></template><template data-set="winter"></template><div class="current-photos"></div><noscript><img class="tour-detail" src="/img/kosyno-slides.webp" width="840" height="668" loading="lazy" decoding="async" alt="Різнокольорові гірки літнього аквапарку Косино"></noscript></div></section>
 
   <section>
     <h2>🍽️ Смачна вечеря дорогою додому</h2>
@@ -294,5 +295,30 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
   <footer>© 2026 VEGA-ТУР Трускавець · <a href="tel:+380674296132">+380 67 429 61 32</a></footer>
 </div>
 
+<script>
+(() => {
+  const month = (() => {
+    const now = new Date();
+    for (const timeZone of ['Europe/Kyiv', 'Europe/Kiev']) {
+      try {
+        return Number(new Intl.DateTimeFormat('en-US', {timeZone, month:'numeric'}).format(now));
+      } catch (error) { /* Older browsers may only recognize the former name. */ }
+    }
+    return now.getMonth() + 1;
+  })();
+  const controls = document.querySelector('.switch');
+  const buttons = controls.querySelectorAll('button');
+  function showPhotos(season) {
+    for (const slot of document.querySelectorAll('[data-photos]')) {
+      const source = slot.querySelector('template[data-set="' + season + '"]');
+      slot.querySelector('.current-photos').replaceChildren(source.content.cloneNode(true));
+    }
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.season === season));
+  }
+  for (const button of buttons) button.addEventListener('click', () => showPhotos(button.dataset.season));
+  showPhotos(month === 12 || month < 3 ? 'winter' : 'summer');
+  controls.style.display = 'flex';
+})();
+</script>
 </body>
 </html>

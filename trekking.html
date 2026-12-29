@@ -59,16 +59,16 @@ fbq('track', 'PageView');
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Піші походи з Трускавця — Карпати, Говерла, Шпиці | VEGA-ТУР</title>
-    <meta name="description" content="Екскурсії з Трускавця 2026. Сходження в гори Говерла, Шпиці ,Озірна+Синевир, Великий Верх Боржава, Ключ . Виїзд щодня. Тел: +380674296132, +380502278002">
+<title>Піші походи та екскурсії в гори з Трускавця | VEGA-ТУР</title>
+    <meta name="description" content="Походи з гідом у Карпатах із виїздом із Трускавця. Порівняйте складність, тривалість і ціни маршрутів на Говерлу, Боржаву, Парашку, Ключ, Озірну та Шпиці.">
     <link rel="canonical" href="https://vega-tur.pp.ua/trekking.html">
     <link rel="icon" href="/favicon.ico">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="VEGA-ТУР Трускавець">
     <meta property="og:locale" content="uk_UA">
     <meta property="og:url" content="https://vega-tur.pp.ua/trekking.html">
-    <meta property="og:title" content="Піші походи з Трускавця — Карпати, Говерла, Шпиці">
-    <meta property="og:description" content="Піші походи Карпатами з Трускавця. Бронювання: +380 67 429 61 32">
+    <meta property="og:title" content="Піші походи та екскурсії в гори з Трускавця | VEGA-ТУР">
+    <meta property="og:description" content="Походи з гідом у Карпатах із виїздом із Трускавця. Порівняйте складність, тривалість і ціни маршрутів на Говерлу, Боржаву, Парашку, Ключ, Озірну та Шпиці.">
     <meta property="og:image" content="https://vega-tur.pp.ua/img/logo-vega.png">
     <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="600">
@@ -588,6 +588,28 @@ body .tour-card .tour-label{background:#08161ee8;color:#f5cd7a}
 @media(min-width:761px){.front.hike:before{background:linear-gradient(90deg,#08161e 42%,transparent 70%),linear-gradient(transparent 65%,#04162599)}}
 
 </style>
+<style>
+.front.hike h1{font-size:clamp(32px,4vw,62px);line-height:1.09;max-width:16ch}
+.front.hike .aboutGo{position:relative;display:flex;align-items:center;justify-content:center;background:var(--accent);color:#10283b;min-height:51px;font-size:18px;line-height:1.18;border-radius:12px;text-decoration:none;font-weight:700;margin-top:18px;max-width:440px}
+.front.hike .aboutGo span{position:absolute;right:18px}
+@media(min-width:761px){.front.hike>div{width:46%}}
+@media(max-width:760px){
+.front.hike h1{font-size:clamp(28px,7.6vw,42px);max-width:21ch}
+.front.hike:before{background:linear-gradient(transparent 24%,#04192ee8 53%,#061c30fa)}
+}
+#difficulty{text-align:center;padding:0 4% 16px}
+#difficulty [role="group"]{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+#difficulty button{border:1px solid var(--edge);border-radius:12px;color:var(--ink);background:var(--panel);font:inherit;font-weight:700;min-height:44px;padding:8px 18px;cursor:pointer}
+#difficulty button[aria-pressed="true"]{color:var(--bg);background:var(--accent)}
+#difficulty button:hover{border-color:var(--accent)}
+#difficulty button:focus-visible,.front.hike .aboutGo:focus-visible{outline:3px solid white;outline-offset:3px}
+#difficulty [role="status"]{margin-top:10px;font-size:14px;color:var(--ink)}
+.tours-grid .tour-card[hidden]{display:none!important}
+@media(max-width:560px){
+#difficulty [role="group"]{display:grid;grid-template-columns:1fr 1fr}
+#difficulty button{font-size:15px;padding:8px 4px}
+}
+</style>
 </head>
 <body>
 
@@ -607,36 +629,44 @@ document.addEventListener('click',e=>{if(!m.contains(e.target)||e.target.closest
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}});
 m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarget))m.open=false})})();
 </script>
-<section class="front hike"><img src="img/trek-girl.webp" alt="Мандрівниця в Карпатах" fetchpriority="high"><div><strong>Піші походи з Трускавця</strong><h1>Тут починаються Карпати</h1><p>Досить дивитися на гори з вікна автобуса. Ми ведемо вас на вершини, куди інші можуть тільки глянути.</p></div></section>
+<section class="front hike"><img src="img/trek-girl.webp" alt="Мандрівниця в Карпатах" fetchpriority="high"><div><strong>Тут починаються Карпати</strong><h1>Піші походи та екскурсії в гори з Трускавця</h1><p>Пройти хребтом Боржави, побачити Синевир з гори Озірної чи піднятися на Говерлу? Обирайте одноденний похід із гідом за складністю та тривалістю.</p>
+<a class="aboutGo" href="about.html">Читайте про нас <span aria-hidden="true">→</span></a></div></section>
 <div class="networks"><div class="social-btns" aria-label="Соціальні мережі">
     <a href="https://www.facebook.com/volodimir.bukalo.2025" class="btn-gold vegaSocial social-facebook" target="_blank" rel="noopener noreferrer">FACEBOOK</a>
     <a href="https://www.youtube.com/@VEGA-TUR" class="btn-gold vegaSocial social-youtube" target="_blank" rel="noopener noreferrer">YOUTUBE</a>
     <a href="https://www.instagram.com/vega.tur.truskavec/" class="btn-gold vegaSocial social-instagram" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
-</div></div><section class="features">
+</div></div><section class="features" aria-label="Переваги походів з VEGA-ТУР">
     <div class="feature-card">
-        <h3>🔥 Жодних "туди-сюди"</h3>
-        <p>Наші маршрути нові та унікальні. Ви ніколи не підете на просту екскурсію туди, куди ходимо ми!. Кожен крок — новий вид.</p>
-        
-        
+        <h3>🏔️ Авторські маршрути</h3>
+        <p>На Говерлу піднімаємося однією стежкою, а спускаємося іншою. На Боржаві йдемо від Гимби через Великий Верх до водоспаду Шипіт.</p>
     </div>
     <div class="feature-card">
-        <h3>⛰️ Гіди-провідники</h3>
-        <p>Ми єдині в Трускавці, хто професійно проводить активний трекінг. Досвід 25+ років.</p>
+        <h3>🥾 Понад 25 років досвіду</h3>
+        <p>Гід допоможе обрати маршрут під вашу підготовку, підкаже, що взяти в гори, і супроводжуватиме групу від старту до фінішу.</p>
     </div>
     <div class="feature-card">
-        <h3>🚐 Комфортний транспорт</h3>
-        <p>Виїжджаємо рано, повертаємось вчасно. Тільки ви і гори.</p>
+        <h3>🚐 Виїзд із Трускавця</h3>
+        <p>Разом їдемо до початку стежки. Після походу транспорт забирає групу на фініші й повертає до Трускавця.</p>
     </div>
 </section>
 
-<h2 class="tours-title" id="tours">Авторські маршрути 2026</h2>
+<h2 class="tours-title" id="tours">Авторські походи та пішохідні екскурсії Карпатами</h2>
 
+<div id="difficulty" hidden>
+    <div role="group" aria-label="Складність походу">
+        <button type="button" data-level="all" aria-pressed="true">Усі маршрути</button>
+        <button type="button" data-level="easy" aria-pressed="false">Легкі</button>
+        <button type="button" data-level="medium" aria-pressed="false">Середні</button>
+        <button type="button" data-level="hard" aria-pressed="false">Складні</button>
+    </div>
+    <div role="status"></div>
+</div>
 <div class="tours-grid">
-        <div class="tour-card">
+        <div class="tour-card" data-difficulty="easy">
         <div class="tour-label">ТУР НА КАНІКУЛАХ</div>
         <div class="tour-img" style="background-image: image-set(url('img/hike-kluch.webp') type('image/webp'), url('img/hike-kluch.jpg') type('image/jpeg'));"></div>
         <div class="tour-content">
-            <h3>г. Ключ + Журавлине озеро + водоспад Кам'янка</h3>
+            <h3>Похід на гору Ключ, Журавлине озеро та водоспад Кам’янка</h3>
             <div class="tour-stats"><span>⏱️ 8 год</span><span>🏃 Легка</span><span>📍 160 км</span></div>
             <p>Найлегший похід у нашому списку: гора Ключ (969 м), озеро Журавлине й скельний масив, куди не заходять 98% туристів. Дві з половиною години підйому — а наприкінці обід біля водоспаду Кам'янка. Підходить навіть дітям.</p>
             <details class="tour-details">
@@ -665,11 +695,11 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
         </div>
         </div>
     
-    <div class="tour-card">
+    <div class="tour-card" data-difficulty="medium">
         <div class="tour-label">ТУР НА КАНІКУЛАХ</div>
         <div class="tour-img" style="background-image: image-set(url('img/hike-parashka.webp') type('image/webp'), url('img/hike-parashka.jpg') type('image/jpeg'));"></div>
         <div class="tour-content">
-            <h3>г. Парашка + Водоспад Гуркало</h3>
+            <h3>Похід на Парашку та водоспад Гуркало</h3>
             <div class="tour-stats"><span>⏱️ 10 год</span><span>🏃 Середня</span><span>📍 160 км</span></div>
             <p>Найвища точка Сколівських Бескидів і маршрут, яким майже ніхто не ходить. Йдемо наскрізь: Сколе → Корчанка → хребет → Парашка (1268 м), а транспорт уже чекає біля водоспаду Гуркало. Назад дороги немає — і це головна родзинка.</p>
             <details class="tour-details">
@@ -698,12 +728,12 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
         </div>
     </div>
 
-    <div class="tour-card">
+    <div class="tour-card" data-difficulty="medium">
         <div class="tour-label">ТУР НА КАНІКУЛАХ</div>
         <div class="tour-img" style="background-image: image-set(url('img/hike-ozirna.webp') type('image/webp'), url('img/hike-ozirna.jpg') type('image/jpeg'));"></div>
         <div class="tour-content">
-            <h3>Синевир: Погляд з неба (г. Озірна)</h3>
-            <div class="tour-stats"><span>⏱️ 14 год</span><span>🏃 Актив</span><span>📍 400 км</span></div>
+            <h3>Похід на гору Озірну та до озера Синевир</h3>
+            <div class="tour-stats"><span>⏱️ 14 год</span><span>🏃 Середня</span><span>📍 400 км</span></div>
             <p>Синевир з висоти 1498 метрів бачили одиниці. Підйом на Озірну, панорами озера й Ґорґанів, спуск до самої води — і все це без натовпів, бо великі групи сюди не доходять.</p>
             
             
@@ -715,12 +745,12 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
         </div>
     </div>
 
-    <div class="tour-card">
+    <div class="tour-card" data-difficulty="medium">
         <div class="tour-label">ТУР НА КАНІКУЛАХ</div>
         <div class="tour-img" style="background-image: image-set(url('img/hike-borzhava.webp') type('image/webp'), url('img/hike-borzhava.jpg') type('image/jpeg'));"></div>
         <div class="tour-content">
-            <h3>Боржавські полонини: Гимба — Великий Верх — Шипіт</h3>
-            <div class="tour-stats"><span>⏱️ 12 год</span><span>🏃 Енергійно</span><span>📍 360 км</span></div>
+            <h3>Похід Боржавою — Гимба, Великий Верх і водоспад Шипіт</h3>
+            <div class="tour-stats"><span>⏱️ 12 год</span><span>🏃 Середня</span><span>📍 360 км</span></div>
             <p>Єдиний маршрут, де частину підйому робить канатка: Пилипець → Гимба → Великий Верх (1598 м) → водоспад Шипіт. Восени хребет стає червоним і виглядає як інша планета.</p>
             
             
@@ -732,12 +762,12 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
         </div>
     </div>
 
-    <div class="tour-card">
+    <div class="tour-card" data-difficulty="hard">
         <div class="tour-label">ТУР НА КАНІКУЛАХ</div>
         <div class="tour-img" style="background-image: image-set(url('img/hike-hoverla.webp') type('image/webp'), url('img/hike-hoverla.jpg') type('image/jpeg'));"></div>
         <div class="tour-content">
-            <h3>Говерла: з двох сторін</h3>
-            <div class="tour-stats"><span>⏱️ 15 год</span><span>🏃 Важко</span><span>📍 480 км</span></div>
+            <h3>Сходження на Говерлу з Трускавця — кільцевий маршрут</h3>
+            <div class="tour-stats"><span>⏱️ 15 год</span><span>🏃 Складна</span><span>📍 480 км</span></div>
             <p>«Золоте коло» по Даху України: піднімаємось зеленим маршрутом, а спускаємось панорамною синьою стороною. 2061 метр і дві різні стежки — Говерла, яку бачать не всі.</p>
             
             
@@ -748,12 +778,12 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
             </div>
         </div>
     </div>
-    <div class="tour-card">
+    <div class="tour-card" data-difficulty="hard">
     <div class="tour-label">ТУР НА КАНІКУЛАХ</div>
     <div class="tour-img" style="background-image: image-set(url('img/hike-shpytsi.webp') type('image/webp'), url('img/hike-shpytsi.jpg') type('image/jpeg'))"></div>
     <div class="tour-content">
-        <h3>Шпиці та озеро Несамовите</h3>
-        <div class="tour-stats"><span>⏱ 13 год</span><span>🏃‍♂️ Важко</span><span>📍 Чорногора</span></div>
+        <h3>Похід на Шпиці та до озера Несамовите</h3>
+        <div class="tour-stats"><span>⏱ 13 год</span><span>🏃 Складна</span><span>📍 Чорногора</span></div>
         <p>Уяви гребінь Чорногори: зліва — схил у безодню, справа — скелі, що стирчать із хребта, а попереду — озеро Несамовите на висоті 1750 метрів, одне з найвищих озер України. Шпиці, 1863 м — це ти будеш пам'ятати все життя! </p>
             
             
@@ -795,6 +825,25 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
     &copy; 2026 VEGA-ТУР Трускавець. Тел. +380674296132, +380502278002
 </footer>
 
+<script>
+(() => {
+  const filter = document.getElementById('difficulty');
+  const buttons = filter.querySelectorAll('button[data-level]');
+  const cards = document.querySelectorAll('.tours-grid [data-difficulty]');
+  function selectLevel(active) {
+    let visible = 0;
+    for (const card of cards) {
+      card.hidden = active.dataset.level !== 'all' && card.dataset.difficulty !== active.dataset.level;
+      if (!card.hidden) visible++;
+    }
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button === active));
+    filter.querySelector('[role="status"]').textContent = 'Показано маршрутів: ' + visible + ' з ' + cards.length;
+  }
+  for (const button of buttons) button.addEventListener('click', () => selectLevel(button));
+  selectLevel(buttons[0]);
+  filter.hidden = false;
+})();
+</script>
 </body>
 </html>
 

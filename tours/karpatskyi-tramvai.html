@@ -123,6 +123,7 @@ fbq('track', 'ViewContent', {content_name: 'Карпатський трамва�
 body a.vegaSocial[href]{display:inline-flex;justify-content:center;align-items:center;background:#fff;color:#906607;border:2px solid #d39e31;border-radius:10px;padding:13px 21px;min-height:46px;line-height:1.25;font-weight:700;text-align:center;text-decoration:none;box-shadow:none;filter:none}
 body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-color:#ae790c;color:#775100}
 </style>
+<style>@media(max-width:640px){.cta.switch{flex-wrap:nowrap}.switch .btn{flex:1 1 0;width:auto;min-width:0;padding-inline:4px}}.switch button{cursor:pointer;background:transparent;color:var(--gold);border:1px solid var(--gold)}.switch [aria-pressed=true]{background:var(--gold);color:#08161e}</style><style>.tram-detail{display:block;width:100%;max-width:550px;height:auto;margin:22px auto 0;border-radius:14px}.tram-detail.forest{max-width:370px}.tram-detail.hoshiv{max-width:480px}</style>
 </head>
 <body>
 
@@ -135,7 +136,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
 
 <div class="wrap">
   <div class="hero">
-    <img class="hero-photo" src="/img/tram-train.webp" width="1187" height="1536" fetchpriority="high" alt="Локомотив і вагони Карпатського трамвая серед засніжених гір">
+    <div class="cta switch" role="group" aria-label="Сезон фотографій" style="margin-bottom:20px;display:none"><button class="btn" type="button" data-season="winter">❄ Зима</button><button class="btn" type="button" data-season="summer">☀ Літо</button></div><div data-photos><template data-set="summer"><img class="hero-photo" src="/img/tram-summer-train.webp" width="1100" height="934" fetchpriority="high" decoding="async" alt="Карпатський трамвай з відкритими вагонами на тлі зелених гір"></template><template data-set="winter"><img class="hero-photo" src="/img/tram-train.webp" width="1187" height="1536" fetchpriority="high" alt="Локомотив і вагони Карпатського трамвая серед засніжених гір"></template><div class="current-photos"></div><noscript><img class="hero-photo" src="/img/tram-summer-train.webp" width="1100" height="934" fetchpriority="high" decoding="async" alt="Карпатський трамвай з відкритими вагонами на тлі зелених гір"></noscript></div>
 
     <span class="eyebrow">Маленький потяг у велику карпатську казку</span>
     <h1>Карпатський трамвай з Трускавця — Вигода та Гошівський монастир</h1>
@@ -181,10 +182,10 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
       <li>Гірські ліси та краєвиди долини Мізунки.</li>
     </ul>
     <p>Тут сама дорога стає головною пригодою!</p>
-    <div class="tram-pair">
+    <div data-photos><template data-set="summer"><img class="tram-detail forest" src="/img/tram-summer-forest.webp" width="630" height="977" loading="lazy" decoding="async" alt="Пасажири Карпатського трамвая на повороті вузькоколійки в лісі"></template><template data-set="winter"><div class="tram-pair">
       <img src="/img/tram-forest.webp" width="640" height="1092" loading="lazy" decoding="async" alt="Вагони Карпатського трамвая на повороті у засніженому лісі">
       <img src="/img/tram-walk.webp" width="640" height="953" loading="lazy" decoding="async" alt="Туристи на зимовій лісовій стежці">
-    </div>
+    </div></template><div class="current-photos"></div><noscript><img class="tram-detail forest" src="/img/tram-summer-forest.webp" width="630" height="977" loading="lazy" decoding="async" alt="Пасажири Карпатського трамвая на повороті вузькоколійки в лісі"></noscript></div>
   </section>
 
   <section>
@@ -193,7 +194,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Гірська річка перекочується через кам'яні пороги, утворюючи численні каскади, білі потоки піни та тисячі дрібних бризок.</p>
     <p>У сонячну погоду вода переливається сріблястими барвами, а навколишні ліси створюють природне обрамлення цієї картини.</p>
     <p>Саме заради таких моментів варто хоча б на день залишити міську метушню та вирушити в Карпати.</p>
-  </section>
+  <div data-photos><template data-set="summer"><img class="tram-detail falls" src="/img/tram-summer-falls.webp" width="850" height="791" loading="lazy" decoding="async" alt="Каскади Мізунських водоспадів під мостом"></template><template data-set="winter"></template><div class="current-photos"></div><noscript><img class="tram-detail falls" src="/img/tram-summer-falls.webp" width="850" height="791" loading="lazy" decoding="async" alt="Каскади Мізунських водоспадів під мостом"></noscript></div></section>
 
   <section>
     <h2>🌿 Карпатський трамвай у будь-яку пору року</h2>
@@ -219,10 +220,10 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Саме тут зберігається одна з найшанованіших святинь Прикарпаття — чудотворна Гошівська ікона Божої Матері, до якої приїжджають паломники з різних куточків України.</p>
     <p>Ми познайомимося з історією монастиря, відвідаємо храм, матимемо час для молитви, особистих роздумів та прогулянки територією святині.</p>
     <p>Після насиченої подорожі серед гір, річок та водоспадів саме тут можна відчути особливий спокій і тишу.</p>
-    <div class="tram-pair hoshiv">
+    <div data-photos><template data-set="summer"><img class="tram-detail hoshiv" src="/img/tram-summer-hoshiv.webp" width="800" height="900" loading="lazy" decoding="async" alt="Брама та золоті куполи Гошівського монастиря на Ясній Горі"></template><template data-set="winter"><div class="tram-pair hoshiv">
       <img src="/img/tram-chapel.webp" width="640" height="1100" loading="lazy" decoding="async" alt="Каплиця із золотим куполом на Ясній Горі в Гошеві">
       <img src="/img/tram-church.webp" width="640" height="750" loading="lazy" decoding="async" alt="Купол і колони храму Гошівського монастиря">
-    </div>
+    </div></template><div class="current-photos"></div><noscript><img class="tram-detail hoshiv" src="/img/tram-summer-hoshiv.webp" width="800" height="900" loading="lazy" decoding="async" alt="Брама та золоті куполи Гошівського монастиря на Ясній Горі"></noscript></div>
   </section>
 
   <section>
@@ -327,6 +328,18 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
       link.href = url.href;
     }
   }
+  const controls = document.querySelector('.switch');
+  const buttons = controls.querySelectorAll('button');
+  function showPhotos(season) {
+    for (const slot of document.querySelectorAll('[data-photos]')) {
+      const source = slot.querySelector('template[data-set="' + season + '"]');
+      slot.querySelector('.current-photos').replaceChildren(source.content.cloneNode(true));
+    }
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.season === season));
+  }
+  for (const button of buttons) button.addEventListener('click', () => showPhotos(button.dataset.season));
+  showPhotos(month === 12 || month < 3 ? 'winter' : 'summer');
+  controls.style.display = 'flex';
 })();
 </script>
 </body>

@@ -598,7 +598,16 @@ body .tour-card .tour-label{background:#08161ee8;color:#f5cd7a}
 <style>
 @media(min-width:761px){.front.bus.rocks img{width:58%;left:auto;object-position:center 12%}
 .front.bus.rocks:before{background:linear-gradient(90deg,#08161e 42%,transparent 68%),linear-gradient(transparent 65%,#04162599)}}
-</style></head>
+</style><style>
+.summer-grid{display:grid;grid-template-columns:56fr 44fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:3px;width:100%;aspect-ratio:1.43;max-height:340px;overflow:hidden;background:#fff}
+.summer-grid img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:cover}
+.summer-grid img:first-child{grid-row:1/3;object-position:50% 60%}
+.plai-grid img:nth-child(2){object-position:50% 75%}
+.plai-grid img:last-child{object-position:50% 68%}
+.synevyr-grid img:nth-child(2){object-position:left 48%}
+.synevyr-grid img:last-child{object-position:center 44%}
+</style>
+</head>
 <body>
 
 <header id="mast">
@@ -763,7 +772,7 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
     </div>
 
     <div class="tour-card">
-        <picture><source type="image/webp" srcset="img/bus-synevyr-400.webp 400w, img/bus-synevyr-800.webp 800w, img/bus-synevyr-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-synevyr-800.jpg" width="1200" height="800" alt="Озеро Синевир, ведмежий центр і гора Маковиця" loading="lazy" decoding="async"></picture>
+        <template class="warm-synevyr"><div class="summer-grid synevyr-grid" role="img" aria-label="Озеро Синевир з висоти, бурі ведмеді й витяг на Маковицю"><img loading="lazy" decoding="async" src="img/summer-synevyr-lake.webp" alt=""><img loading="lazy" decoding="async" src="img/summer-synevyr-bears.webp" alt=""><img loading="lazy" decoding="async" src="img/summer-synevyr-lift.webp" alt=""></div></template><picture><source type="image/webp" srcset="img/bus-synevyr-400.webp 400w, img/bus-synevyr-800.webp 800w, img/bus-synevyr-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-synevyr-800.jpg" width="1200" height="800" alt="Озеро Синевир, ведмежий центр і гора Маковиця" loading="lazy" decoding="async"></picture>
         <div class="tour-content">
             <h3>Синевир: озеро, ведмеді та Маковиця</h3>
             <div class="tour-stats"><span>⏱️ 9:00–20:30</span><span>💰 1200 грн</span><span>📅 П'ятниця</span></div>
@@ -789,7 +798,7 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
                 <div class="order-group"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D1%8E%D0%B2%D0%B0%D1%82%D0%B8%3A%20%D0%97%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%B9%20%D0%9F%D0%BB%D0%B0%D0%B9%20%E2%80%94%20900%20%D0%B3%D1%80%D0%BD" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div>
             </div>
         </div>
-    <template class="warm-plai"><div style="overflow:hidden;padding-top:48%;position:relative"><img class="tour-img" src="img/hike-kluch.jpg" style="position:absolute;top:0;width:100%;height:auto" alt="Водоспад Кам’янка" loading="lazy"></div><div class="tour-content"><h3>Літній Плай</h3><div class="tour-stats"><span>⏱️ 14:30–19:30</span><span>💰 Ціну уточнюйте</span></div><p>Піднімемося крісельною канатною дорогою, прогуляємося до українського прапора й погойдаємося на гойдалках над схилами Плаю. Зупинимося, щоб помилуватися горами й зробити кілька світлин на згадку.</p><p style="margin:14px 0 0"><a href="/tours/plai.html" class="btn-details">Детальніше про екскурсію →</a></p><div class="order-group" style="margin-top:20px"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D0%9F%D0%BB%D0%B0%D0%B9" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div></div></template></div>
+    <template class="warm-plai"><div class="summer-grid plai-grid" role="img" aria-label="Літній Плай, крісельний витяг і водоспад Кам’янка"><img loading="lazy" decoding="async" src="img/summer-plai-sign.webp" alt=""><img loading="lazy" decoding="async" src="img/summer-plai-lift.webp" alt=""><img loading="lazy" decoding="async" src="img/summer-plai-falls.webp" alt=""></div><div class="tour-content"><h3>Літній Плай</h3><div class="tour-stats"><span>⏱️ 14:30–19:30</span><span>💰 Ціну уточнюйте</span></div><p>Піднімемося крісельною канатною дорогою, прогуляємося до українського прапора й погойдаємося на гойдалках над схилами Плаю. Зупинимося, щоб помилуватися горами й зробити кілька світлин на згадку.</p><p style="margin:14px 0 0"><a href="/tours/plai.html" class="btn-details">Детальніше про екскурсію →</a></p><div class="order-group" style="margin-top:20px"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D0%9F%D0%BB%D0%B0%D0%B9" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div></div></template></div>
 
     <div class="tour-card">
         <picture><source type="image/webp" srcset="img/bus-trostyan-400.webp 400w, img/bus-trostyan-800.webp 800w, img/bus-trostyan-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-trostyan-800.jpg" width="1200" height="800" alt="Зимова екскурсія до Славського і на Тростян" loading="lazy" decoding="async"></picture>
@@ -891,6 +900,9 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
     return now.getMonth() + 1;
   })();
   if (month < 3 || month > 11) return;
+  const lake = document.querySelector('template.warm-synevyr');
+  const winterPicture = lake?.nextElementSibling;
+  if (winterPicture?.matches('picture')) winterPicture.replaceWith(lake.content);
   for (const slug of ['plai','pohar']) {
     const summer = document.querySelector('.warm-' + slug);
     if (!summer) continue;

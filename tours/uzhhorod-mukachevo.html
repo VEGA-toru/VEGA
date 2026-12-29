@@ -52,7 +52,7 @@ fbq('track', 'ViewContent', {content_name: 'Круїз по Закарпаттю
   .back{font-size:.87rem;text-decoration:none;color:var(--text);border:1px solid rgba(255,255,255,.25);
     padding:7px 14px;border-radius:999px;}
   .hero{padding:44px 0 34px;border-bottom:1px solid rgba(255,255,255,.07);}
-  .tour-cover{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1.6vw,14px);max-width:650px;margin:0 auto 26px}.tour-cover img{display:block;width:100%;height:auto;border-radius:16px}
+  .route-photo{margin:22px auto 0;max-width:700px}.hero .route-photo{max-width:760px;margin:0 auto 26px}.route-photo.portrait{max-width:340px}.route-photo img{display:block;width:100%;height:auto;border-radius:16px}.route-photo figcaption{font-size:.78rem;line-height:1.45;text-align:center;color:var(--muted);margin-top:7px}.route-photo a{color:inherit;text-underline-offset:2px}
   .eyebrow{display:inline-block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);
     border:1px solid var(--line);padding:6px 13px;border-radius:999px;margin-bottom:14px;}
   h1{font-size:clamp(1.7rem,3.9vw,2.5rem);margin-bottom:10px;}
@@ -108,7 +108,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
 
 <div class="wrap">
   <div class="hero">
-    <div class="tour-cover"><img src="/img/palanok-winter.webp" width="390" height="586" alt="Замок Паланок у Мукачеві взимку" fetchpriority="high" decoding="async"><img src="/img/uzhhorod-fort.webp" width="390" height="586" alt="Ужгородський замок, вигляд згори" fetchpriority="high" decoding="async"></div>
+    <figure class="route-photo"><img src="/img/mukachevo-palanok.jpg" width="1000" height="640" alt="Замок Паланок у Мукачеві з висоти" fetchpriority="high" decoding="async"><figcaption>Замок Паланок у Мукачеві з висоти · <a href="https://commons.wikimedia.org/wiki/File:Aero_%D0%97%D0%B0%D0%BC%D0%BE%D0%BA_%D0%9F%D0%B0%D0%BB%D0%B0%D0%BD%D0%BE%D0%BA.jpg">Revtiy</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure>
 
     <span class="eyebrow">Два міста · два замки · тисяча років історії</span>
     <h1>Екскурсія з Трускавця в Ужгород та Мукачево</h1>
@@ -143,6 +143,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Затишні пішохідні вулички, старовинні будівлі, велична міська ратуша та особлива атмосфера маленького європейського міста.</p>
     <p>Під час прогулянки історичним центром Мукачева ми познайомимося з його минулим, місцевими легендами та архітектурними пам'ятками.</p>
     <p>А після екскурсії матимемо час на ароматну закарпатську каву, смачний десерт і фотографії на згадку.</p>
+    <figure class="route-photo portrait"><img src="/img/mukachevo-ratusha.jpg" width="619" height="1000" alt="Мукачівська ратуша" loading="lazy" decoding="async"><figcaption>Мукачівська ратуша · <a href="https://commons.wikimedia.org/wiki/File:Town_hall%2C_Mukachevo_P1370701.jpg">Posterrr</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure>
   </section>
 
   <section>
@@ -157,6 +158,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Наступна наша зупинка — столиця Закарпаття.</p>
     <p>У самому серці старовинного Ужгорода на Замковій горі розташована фортеця, історія якої нерозривно пов'язана з італійським родом Другетів.</p>
     <p>Прогуляємося територією замку, познайомимося з його оборонною архітектурою, музейними експозиціями та почуємо загадкову легенду про Білу Діву.</p>
+    <figure class="route-photo"><img src="/img/uzhhorod-bastion.jpg" width="1000" height="665" alt="Мури й бастіон Ужгородського замку" loading="lazy" decoding="async"><figcaption>Мури й бастіон Ужгородського замку · <a href="https://commons.wikimedia.org/wiki/File:Uzhhorod-castle-frontal-wall-and-bastion.jpg">Vasyl Haborets</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure>
   </section>
 
   <section>
@@ -165,6 +167,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <p>Пішохідний міст, затишні кав'ярні, історична архітектура та знамениті мініскульптури створюють неповторну атмосферу обласного центру Закарпаття.</p>
     <p>Навесні місто перетворюється на справжню рожеву казку, коли розквітають японські сакури.</p>
     <p>Після екскурсії у вас буде півтори години вільного часу, щоб самостійно дослідити місто, придбати сувеніри або скуштувати традиційні закарпатські страви — бограч, банош чи кремзлики.</p>
+    <figure class="route-photo"><img src="/img/uzhhorod-synagogue.jpg" width="1000" height="770" alt="Колишня синагога в Ужгороді" loading="lazy" decoding="async"><figcaption>Колишня синагога в Ужгороді · <a href="https://commons.wikimedia.org/wiki/File:%D0%A3%D0%B6%D0%B3%D0%BE%D1%80%D0%BE%D0%B4._%D0%9A%D0%BE%D0%BB%D0%B8%D1%88%D0%BD%D1%8F_%D1%81%D0%B8%D0%BD%D0%B0%D0%B3%D0%BE%D0%B3%D0%B0.jpg">Trip-impressions</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure>
   </section>
 
   <section>

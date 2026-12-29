@@ -135,7 +135,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <div class="cta switch" role="group" aria-label="Сезон фотографій" style="margin-bottom:20px;display:none"><button class="btn" type="button" data-season="winter">❄ Зима</button><button class="btn" type="button" data-season="summer">☀ Літо</button></div><div data-photos><template data-set="summer"><figure class="route-photo aerial"><img src="/img/synevyr-tour-aerial.webp" width="1120" height="946" alt="Озеро Синевир та острівець із висоти" fetchpriority="high" decoding="async"></figure></template><template data-set="winter"><figure class="route-photo aerial"><img src="/img/synevyr-winter-lake.webp" width="1050" height="962" alt="Озеро Синевир серед засніжених смерек" fetchpriority="high" decoding="async"></figure></template><div class="current-photos"></div><noscript><figure class="route-photo aerial"><img src="/img/synevyr-tour-aerial.webp" width="1120" height="946" alt="Озеро Синевир та острівець із висоти" fetchpriority="high" decoding="async"></figure></noscript></div>
 
     <span class="eyebrow">Три локації за один день</span>
-    <h1 data-winter-title="Зимовий Синевир з Трускавця — ведмеді та гора Маковиця">Екскурсія з Трускавця на озеро Синевир — ведмеді та гора Маковиця</h1>
+    <h1>Екскурсія з Трускавця на озеро Синевир — ведмеді та гора Маковиця</h1>
     <div class="sub">Морське Око Карпат — подорож до найбільшого гірського озера України</div>
     <p class="lead">Чи доводилося вам бачити, як величезні смереки милуються своїм відображенням у кришталевій воді гірського озера? Як ранковий туман повільно здіймається над лісом, відкриваючи заховану серед гір перлину Карпат?</p>
     <p class="lead">Запрошуємо вас у подорож до одного з найромантичніших куточків Закарпаття — легендарного озера Синевир.</p>
@@ -319,9 +319,6 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     return now.getMonth() + 1;
   })();
   if (month === 12 || month < 3) {
-    for (const title of document.querySelectorAll('[data-winter-title]')) {
-      title.textContent = title.dataset.winterTitle;
-    }
     for (const link of document.querySelectorAll('a[data-winter-text]')) {
       const url = new URL(link.href);
       url.searchParams.set('text', link.dataset.winterText);

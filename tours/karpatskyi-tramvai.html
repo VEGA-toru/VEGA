@@ -138,7 +138,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <img class="hero-photo" src="/img/tram-train.webp" width="1187" height="1536" fetchpriority="high" alt="Локомотив і вагони Карпатського трамвая серед засніжених гір">
 
     <span class="eyebrow">Маленький потяг у велику карпатську казку</span>
-    <h1 data-winter-title="Зимовий Карпатський трамвай з Трускавця — Вигода та Гошівський монастир">Карпатський трамвай з Трускавця — Вигода та Гошівський монастир</h1>
+    <h1>Карпатський трамвай з Трускавця — Вигода та Гошівський монастир</h1>
     <div class="sub">Вузькоколійка долиною Мізунки, водоспади «Сріблясті» та Гошівська святиня</div>
     <p class="lead">А коли ви востаннє подорожували потягом, який везе вас просто в серце Карпат?</p>
     <p class="lead">Під ритмічний стукіт коліс за вікном пропливають густі ліси, гірські схили, маленькі бойківські села, стрімкі річки та водоспади. Дорогою вас супроводжує шум води, а за кожним поворотом відкривається новий краєвид.</p>
@@ -321,9 +321,6 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     return now.getMonth() + 1;
   })();
   if (month === 12 || month < 3) {
-    for (const title of document.querySelectorAll('[data-winter-title]')) {
-      title.textContent = title.dataset.winterTitle;
-    }
     for (const link of document.querySelectorAll('a[data-winter-text]')) {
       const url = new URL(link.href);
       url.searchParams.set('text', link.dataset.winterText);

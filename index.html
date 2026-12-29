@@ -672,6 +672,10 @@ body .tour-card .tour-label{background:#08161ee8;color:#f5cd7a}
 </style><style>
 .summer-grid{display:grid;grid-template-columns:56fr 44fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:3px;width:100%;aspect-ratio:1.43;max-height:340px;overflow:hidden;background:#fff}
 .summer-grid img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:cover}
+.cities-grid img:last-child{object-position:center top}
+.summer-grid.hymba-grid img:first-child{object-position:right center}
+.hymba-grid img:nth-child(2){object-position:center 85%}
+.summer-grid.pohar-grid img:first-child{object-position:left top}
 .summer-grid img:first-child{grid-row:1/3;object-position:50% 60%}
 .plai-grid img:nth-child(2){object-position:50% 75%}
 .plai-grid img:last-child{object-position:50% 68%}
@@ -740,7 +744,7 @@ photo.src='img/'+name+'.webp';
     </div>
 
     <div class="tour-card" data-trip="uzhhorod">
-        <picture><source type="image/webp" srcset="img/bus-uzhhorod-400.webp 400w, img/bus-uzhhorod-800.webp 800w, img/bus-uzhhorod-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-uzhhorod-800.jpg" width="1200" height="1200" alt="Зимовий круїз історичними центрами Ужгорода й Мукачева та замками Закарпаття" loading="lazy" decoding="async"></picture>
+        <template class="warm-uzhhorod"><div class="summer-grid cities-grid" role="img" aria-label="Сакури біля Ужгородської синагоги, замок Паланок і Мукачівська ратуша"><img loading="lazy" decoding="async" src="img/card-uzhhorod-sakura.webp" alt=""><img loading="lazy" decoding="async" src="img/card-mukachevo-palanok.webp" alt=""><img loading="lazy" decoding="async" src="img/card-mukachevo-town-hall.webp" alt=""></div></template><picture><source type="image/webp" srcset="img/bus-uzhhorod-400.webp 400w, img/bus-uzhhorod-800.webp 800w, img/bus-uzhhorod-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-uzhhorod-800.jpg" width="1200" height="1200" alt="Зимовий круїз історичними центрами Ужгорода й Мукачева та замками Закарпаття" loading="lazy" decoding="async"></picture>
         <div class="tour-content">
             <h3>Круїз по Закарпаттю: Ужгород — Мукачево</h3>
             <div class="tour-stats"><span>⏱️ 6:00–20:00</span><span>💰 1400 грн</span><span>📅 Неділя</span></div>
@@ -820,7 +824,7 @@ photo.src='img/'+name+'.webp';
     </div>
 
     <div class="tour-card" data-trip="hymba">
-        <picture><source type="image/webp" srcset="img/bus-borzhava-400.webp 400w, img/bus-borzhava-800.webp 800w, img/bus-borzhava-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-borzhava-800.jpg" width="1200" height="800" alt="Екскурсія на Боржаву: гора Гимба та водоспад Шипіт" loading="lazy" decoding="async"></picture>
+        <template class="warm-borzhava"><div class="summer-grid hymba-grid" role="img" aria-label="Параплани над Боржавою, витяг на Гимбу і водоспад Шипіт"><img loading="lazy" decoding="async" src="img/card-hymba-summer-paragliders.webp" alt=""><img loading="lazy" decoding="async" src="img/card-hymba-summer-lift.webp" alt=""><img loading="lazy" decoding="async" src="img/card-hymba-summer-shypit.webp" alt=""></div></template><picture><source type="image/webp" srcset="img/bus-borzhava-400.webp 400w, img/bus-borzhava-800.webp 800w, img/bus-borzhava-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-borzhava-800.jpg" width="1200" height="800" alt="Екскурсія на Боржаву: гора Гимба та водоспад Шипіт" loading="lazy" decoding="async"></picture>
         <div class="tour-content">
             <h3 data-winter-title="Зимова Боржава: Гимба та водоспад Шипіт">Боржава: Гимба та водоспад Шипіт</h3>
             <div class="tour-stats"><span>⏱️ 9:00–19:00</span><span>💰 1100 грн</span><span>📅 Четвер</span></div>
@@ -861,7 +865,7 @@ photo.src='img/'+name+'.webp';
                 <div class="order-group"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D1%8E%D0%B2%D0%B0%D1%82%D0%B8%3A%20%D0%97%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%B9%20%D0%9F%D0%BB%D0%B0%D0%B9%20%E2%80%94%20900%20%D0%B3%D1%80%D0%BD" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div>
             </div>
         </div>
-    <template class="warm-plai"><div class="summer-grid plai-grid" role="img" aria-label="Літній Плай, крісельний витяг і водоспад Кам’янка"><img loading="lazy" decoding="async" src="img/summer-plai-sign.webp" alt=""><img loading="lazy" decoding="async" src="img/summer-plai-lift.webp" alt=""><img loading="lazy" decoding="async" src="img/summer-plai-falls.webp" alt=""></div><div class="tour-content"><h3>Літній Плай</h3><div class="tour-stats"><span>⏱️ 14:30–19:30</span><span>💰 Ціну уточнюйте</span></div><p>Піднімемося крісельною канатною дорогою, прогуляємося до українського прапора й погойдаємося на гойдалках над схилами Плаю. Зупинимося, щоб помилуватися горами й зробити кілька світлин на згадку.</p><p style="margin:14px 0 0"><a href="/tours/plai.html" class="btn-details">Детальніше про екскурсію →</a></p><div class="order-group" style="margin-top:20px"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D0%9F%D0%BB%D0%B0%D0%B9" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div></div></template></div>
+    <template class="warm-plai"><div class="summer-grid plai-grid" role="img" aria-label="Літній Плай, крісельний витяг і водоспад Кам’янка"><img loading="lazy" decoding="async" src="img/summer-plai-sign.webp" alt=""><img loading="lazy" decoding="async" src="img/summer-plai-lift.webp" alt=""><img loading="lazy" decoding="async" src="img/summer-plai-falls.webp" alt=""></div><div class="tour-content"><h3>Плай</h3><div class="tour-stats"><span>⏱️ 14:30–19:30</span><span>💰 Ціну уточнюйте</span></div><p>Піднімемося крісельною канатною дорогою, прогуляємося до українського прапора й погойдаємося на гойдалках над схилами Плаю. Зупинимося, щоб помилуватися горами й зробити кілька світлин на згадку.</p><p style="margin:14px 0 0"><a href="/tours/plai.html" class="btn-details">Детальніше про екскурсію →</a></p><div class="order-group" style="margin-top:20px"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D0%9F%D0%BB%D0%B0%D0%B9" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div></div></template></div>
 
     <div class="tour-card" data-trip="trostian">
         <picture><source type="image/webp" srcset="img/bus-trostyan-400.webp 400w, img/bus-trostyan-800.webp 800w, img/bus-trostyan-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-trostyan-800.jpg" width="1200" height="800" alt="Зимова екскурсія до Славського і на Тростян" loading="lazy" decoding="async"></picture>
@@ -895,7 +899,7 @@ photo.src='img/'+name+'.webp';
     <div class="tour-card" data-trip="pohar">
         <picture><source type="image/webp" srcset="img/bus-pohar-400.webp 400w, img/bus-pohar-800.webp 800w, img/bus-pohar-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-pohar-800.jpg" width="1200" height="800" alt="Зимова екскурсія до Славського і на Погар" loading="lazy" decoding="async"></picture>
         <div class="tour-content">
-            <h3>Славське (Погар)</h3>
+            <h3>Зимовий Погар</h3>
             <div class="tour-stats"><span>⏱️ 10:15–19:00</span><span>💰 900 грн</span><span>📅 Щодня</span></div>
             <p><strong>Екскурсія з Трускавця на Погар і до водоспаду Кам’янка.</strong> Підйом канатно-крісельним витягом, гірські краєвиди та час для зимових розваг — у короткій, але насиченій поїздці. За бажанням можна спробувати сноутюбінг, скористатися лижною школою, покататися на квадроциклах або відпочити на гойдалках та атракціонах. На завершення — Кам’янка й смачна вечеря.</p>
             <p style="margin:14px 0 0"><a href="/tours/pohar.html" class="btn-details">Детальніше про екскурсію →</a></p>
@@ -904,10 +908,10 @@ photo.src='img/'+name+'.webp';
                 <div class="order-group"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D1%8E%D0%B2%D0%B0%D1%82%D0%B8%3A%20%D0%A1%D0%BB%D0%B0%D0%B2%D1%81%D1%8C%D0%BA%D0%B5%20%28%D0%9F%D0%BE%D0%B3%D0%B0%D1%80%29%20%E2%80%94%20900%20%D0%B3%D1%80%D0%BD" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div>
             </div>
         </div>
-    <template class="warm-pohar"><div style="overflow:hidden;padding-top:48%;position:relative"><img class="tour-img" src="img/hike-kluch.jpg" style="position:absolute;top:0;width:100%;height:auto" alt="Водоспад Кам’янка" loading="lazy"></div><div class="tour-content"><h3>Літній Погар у Славському</h3><div class="tour-stats"><span>⏱️ 14:30–19:30</span><span>💰 900 грн</span></div><p>У Славському сядемо на крісельний витяг і піднімемося на гору Погар. Згори видно, як між зеленими схилами розкинулося селище. Можна прогулятися, погойдатися на гойдалках або покататися на квадроциклах. Робота атракціонів залежить від погоди.</p><p style="margin:14px 0 0"><a href="/tours/pohar.html" class="btn-details">Детальніше про екскурсію →</a></p><div class="order-group" style="margin-top:20px"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D0%9F%D0%BE%D0%B3%D0%B0%D1%80" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div></div></template></div>
+    <template class="warm-pohar"><div class="summer-grid pohar-grid" role="img" aria-label="Гойдалка на Погарі, витяг у Славському й водоспад Кам’янка"><img loading="lazy" decoding="async" src="img/card-pohar-summer-swing.webp" alt=""><img loading="lazy" decoding="async" src="img/card-pohar-summer-lift.webp" alt=""><img loading="lazy" decoding="async" src="img/summer-plai-falls.webp" alt=""></div><div class="tour-content"><h3>Погар</h3><div class="tour-stats"><span>⏱️ 14:30–19:30</span><span>💰 900 грн</span></div><p>У Славському сядемо на крісельний витяг і піднімемося на гору Погар. Згори видно, як між зеленими схилами розкинулося селище. Можна прогулятися, погойдатися на гойдалках або покататися на квадроциклах. Робота атракціонів залежить від погоди.</p><p style="margin:14px 0 0"><a href="/tours/pohar.html" class="btn-details">Детальніше про екскурсію →</a></p><div class="order-group" style="margin-top:20px"><a class="btn-main" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D0%9F%D0%BE%D0%B3%D0%B0%D1%80" target="_blank" rel="noopener noreferrer">Замовити</a><span class="order-alt"><a href="viber://chat?number=%2B380674296132" title="Viber">Viber</a><span class="dot">·</span><a href="tel:+380674296132" title="Подзвонити">дзвінок</a></span></div></div></template></div>
 
     <div class="tour-card" data-trip="tram">
-        <picture><source type="image/webp" srcset="img/bus-tram-400.webp 400w, img/bus-tram-800.webp 800w, img/bus-tram-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-tram-800.jpg" width="1200" height="1200" alt="Екскурсія Карпатським трамваєм: Вигода, водоспади та Гошівський монастир" loading="lazy" decoding="async"></picture>
+        <template class="warm-tram"><img class="tour-img" style="object-position:50% 0" src="img/card-tram-church.webp" alt="Гошівський монастир на Ясній Горі на маршруті Карпатського трамвая" loading="lazy" decoding="async"></template><picture><source type="image/webp" srcset="img/bus-tram-400.webp 400w, img/bus-tram-800.webp 800w, img/bus-tram-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-tram-800.jpg" width="1200" height="1200" alt="Екскурсія Карпатським трамваєм: Вигода, водоспади та Гошівський монастир" loading="lazy" decoding="async"></picture>
         <div class="tour-content">
             <h3 data-winter-title="Зимовий Карпатський трамвай: Вигода та Гошівський монастир">Карпатський трамвай: Вигода та Гошівський монастир</h3>
             <div class="tour-stats"><span>⏱️ 8:30–18:30</span><span>💰 800 грн</span><span>📅 За набором групи</span></div>
@@ -1147,9 +1151,11 @@ viewCatalog();
   for (const img of document.querySelectorAll('img[alt^="Зимовий круїз"],img[alt^="Зимова екскурсія до Славського і на Тростян"]')) {
     img.alt = img.alt.replace(/^Зимовий круїз/, 'Круїз').replace(/^Зимова екскурсія/, 'Екскурсія');
   }
-  const lake = document.querySelector('template.warm-synevyr');
-  const winterPicture = lake?.nextElementSibling;
-  if (winterPicture?.matches('picture')) winterPicture.replaceWith(lake.content);
+  for (const slug of ['synevyr','borzhava','uzhhorod','tram']) {
+    const warm = document.querySelector('template.warm-' + slug);
+    const cover = warm?.nextElementSibling;
+    if (cover?.matches('picture')) cover.replaceWith(warm.content);
+  }
   for (const slug of ['plai','pohar']) {
     const summer = document.querySelector('.warm-' + slug);
     if (!summer) continue;

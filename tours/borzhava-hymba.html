@@ -134,7 +134,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <div class="cta switch" role="group" aria-label="Сезон фотографій" style="margin-bottom:20px;display:none"><button class="btn" type="button" data-season="winter">❄ Зима</button><button class="btn" type="button" data-season="summer">☀ Літо</button></div><div data-photos><template data-set="summer"><div class="tour-cover"><img src="/img/hymba-summer-ridge.webp" alt="Зелені полонини Боржавського хребта під літніми хмарами" width="1120" height="1136" fetchpriority="high" decoding="async"></div></template><template data-set="winter"><div class="tour-cover"><img src="/img/hymba-winter-lift.webp" width="1050" height="1091" alt="Червоні крісла витягу над засніженим схилом Гимби" fetchpriority="high" decoding="async"></div></template><div class="current-photos"></div><noscript><div class="tour-cover"><img src="/img/hymba-summer-ridge.webp" alt="Зелені полонини Боржавського хребта під літніми хмарами" width="1120" height="1136" fetchpriority="high" decoding="async"></div></noscript></div>
 
     <span class="eyebrow">Карпати з висоти пташиного польоту</span>
-    <h1 data-winter-title="Зимова Боржава з Трускавця — гора Гимба та водоспад Шипіт">Екскурсія з Трускавця на Боржаву — гора Гимба та водоспад Шипіт</h1>
+    <h1>Екскурсія з Трускавця на Боржаву — гора Гимба та водоспад Шипіт</h1>
     <div class="sub">Воловецький перевал, канатно-крісельний витяг і водоспад Шипіт</div>
     <p class="lead">Мрієте побачити справжні Карпати з висоти, прогулятися серед гірських краєвидів, але не готові витрачати декілька годин на сходження?</p>
     <p class="lead">Тоді ця подорож саме для вас!</p>
@@ -299,9 +299,6 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     return now.getMonth() + 1;
   })();
   if (month === 12 || month < 3) {
-    for (const title of document.querySelectorAll('[data-winter-title]')) {
-      title.textContent = title.dataset.winterTitle;
-    }
     for (const link of document.querySelectorAll('a[data-winter-text]')) {
       const url = new URL(link.href);
       url.searchParams.set('text', link.dataset.winterText);

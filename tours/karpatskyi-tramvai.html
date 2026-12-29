@@ -138,7 +138,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <img class="hero-photo" src="/img/tram-train.webp" width="1187" height="1536" fetchpriority="high" alt="Локомотив і вагони Карпатського трамвая серед засніжених гір">
 
     <span class="eyebrow">Маленький потяг у велику карпатську казку</span>
-    <h1>Карпатський трамвай з Трускавця — Вигода та Гошівський монастир</h1>
+    <h1 data-winter-title="Зимовий Карпатський трамвай з Трускавця — Вигода та Гошівський монастир">Карпатський трамвай з Трускавця — Вигода та Гошівський монастир</h1>
     <div class="sub">Вузькоколійка долиною Мізунки, водоспади «Сріблясті» та Гошівська святиня</div>
     <p class="lead">А коли ви востаннє подорожували потягом, який везе вас просто в серце Карпат?</p>
     <p class="lead">Під ритмічний стукіт коліс за вікном пропливають густі ліси, гірські схили, маленькі бойківські села, стрімкі річки та водоспади. Дорогою вас супроводжує шум води, а за кожним поворотом відкривається новий краєвид.</p>
@@ -155,7 +155,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     <div class="cta">
       <a class="btn gold" href="tel:+380674296132">📞 Забронювати місце</a>
       <a class="btn ghost" href="/about.html">Про нас</a>
-      <a class="btn ghost" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a class="btn ghost" data-winter-text="Хочу на зимовий Карпатський трамвай" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9" target="_blank" rel="noopener noreferrer">Telegram</a>
     </div>
   </div>
 
@@ -288,7 +288,7 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
     </div>
     <div class="cta" style="margin-top:16px">
       <a class="btn gold" href="viber://chat?number=%2B380674296132">Viber</a>
-      <a class="btn ghost" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a class="btn ghost" data-winter-text="Хочу на зимовий Карпатський трамвай" href="https://t.me/gagarin2080?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9" target="_blank" rel="noopener noreferrer">Telegram</a>
     </div>
   </section>
 
@@ -309,5 +309,28 @@ body a.vegaSocial[href]:is(:hover,:focus-visible){background:#fff7e3;border-colo
   <footer>© 2026 VEGA-ТУР Трускавець · <a href="tel:+380674296132">+380 67 429 61 32</a></footer>
 </div>
 
+<script>
+(() => {
+  const month = (() => {
+    const now = new Date();
+    for (const timeZone of ['Europe/Kyiv', 'Europe/Kiev']) {
+      try {
+        return Number(new Intl.DateTimeFormat('en-US', {timeZone, month:'numeric'}).format(now));
+      } catch (error) { /* Older browsers may only recognize the former name. */ }
+    }
+    return now.getMonth() + 1;
+  })();
+  if (month === 12 || month < 3) {
+    for (const title of document.querySelectorAll('[data-winter-title]')) {
+      title.textContent = title.dataset.winterTitle;
+    }
+    for (const link of document.querySelectorAll('a[data-winter-text]')) {
+      const url = new URL(link.href);
+      url.searchParams.set('text', link.dataset.winterText);
+      link.href = url.href;
+    }
+  }
+})();
+</script>
 </body>
 </html>

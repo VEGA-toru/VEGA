@@ -26,18 +26,6 @@ fbq('init', '1112206997668752');
 fbq('track', 'PageView');
 
 (function () {
-  function tourName(a) {
-    var card = a.closest ? a.closest('.tour-card') : null;
-    var h = card ? card.querySelector('h3') : null;
-    return h ? h.textContent.trim().slice(0, 60) : 'site';
-  }
-  document.addEventListener('click', function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a') : null;
-    if (!a || typeof fbq !== 'function') return;
-    var href = a.getAttribute('href') || '';
-    if (href.indexOf('tel:') !== 0 && href.indexOf('viber:') !== 0 && href.indexOf('t.me') === -1) return;
-    fbq('track', 'Contact', { content_name: tourName(a) });
-  });
   document.addEventListener('toggle', function (e) {
     if (!e.target || e.target.tagName !== 'DETAILS' || !e.target.open) return;
     if (typeof fbq !== 'function') return;
@@ -156,6 +144,7 @@ fbq('track', 'PageView');
     .btn{width:100%;justify-content:center;}
   }
 </style>
+<script defer src="/contact-events.js"></script>
 </head>
 <body>
 

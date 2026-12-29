@@ -12,18 +12,6 @@ fbq('init', '1112206997668752');
 fbq('track', 'PageView');
 
 (function () {
-  function tourName(a) {
-    var card = a.closest ? a.closest('.tour-card') : null;
-    var h = card ? card.querySelector('h3') : null;
-    return h ? h.textContent.trim().slice(0, 60) : 'site';
-  }
-  document.addEventListener('click', function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a') : null;
-    if (!a || typeof fbq !== 'function') return;
-    var href = a.getAttribute('href') || '';
-    if (href.indexOf('tel:') !== 0 && href.indexOf('viber:') !== 0 && href.indexOf('t.me') === -1) return;
-    fbq('track', 'Contact', { content_name: tourName(a) });
-  });
   document.addEventListener('toggle', function (e) {
     if (!e.target || e.target.tagName !== 'DETAILS' || !e.target.open) return;
     if (typeof fbq !== 'function') return;
@@ -41,20 +29,6 @@ fbq('track', 'PageView');
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-Z2ZVCCCWDT');
-  document.addEventListener('click', function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a') : null;
-    if (!a || typeof gtag !== 'function') return;
-    var href = a.getAttribute('href') || '';
-    if (href.indexOf('tel:') !== 0 && href.indexOf('viber:') !== 0 && href.indexOf('t.me') === -1) return;
-    var card = a.closest('.tour-card');
-    var h = card ? card.querySelector('h3') : null;
-    gtag('event', 'contact_click', {
-      contact_type: href.indexOf('tel:') === 0 ? 'phone' : (href.indexOf('viber:') === 0 ? 'viber' : 'telegram'),
-      tour: h ? h.textContent.trim().slice(0, 60) : '',
-      page: location.pathname,
-      link_text: (a.textContent || '').trim().slice(0, 40)
-    });
-  });
 </script>
 
 <meta charset="UTF-8">
@@ -613,6 +587,7 @@ body .tour-card .tour-label{background:#08161ee8;color:#f5cd7a}
 .synevyr-grid img:nth-child(2){object-position:left 48%}
 .synevyr-grid img:last-child{object-position:center 44%}
 </style>
+<script defer src="/contact-events.js"></script>
 </head>
 <body>
 

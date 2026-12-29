@@ -670,6 +670,8 @@ body .tour-card .tour-label{background:#08161ee8;color:#f5cd7a}
 #cover #summit[src*="borzhava"]~.starLine{top:max(42%,calc(20% + 36vw))}
 }
 </style><style>
+.summer-grid.evening-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.summer-grid.evening-grid img:first-child{grid-row:auto;object-position:center}
 .summer-grid{display:grid;grid-template-columns:56fr 44fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:3px;width:100%;aspect-ratio:1.43;max-height:340px;overflow:hidden;background:#fff}
 .summer-grid img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:cover}
 .cities-grid img:last-child{object-position:center top}
@@ -729,7 +731,7 @@ photo.src='img/'+name+'.webp';
 <div class="tours-grid" id="routes">
 
     <div class="tour-card" data-trip="evening">
-        <picture><source type="image/webp" srcset="img/bus-vecherniy-400.webp 400w, img/bus-vecherniy-800.webp 800w, img/bus-vecherniy-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-vecherniy-800.jpg" width="1200" height="800" alt="Вечірня прогулянка Трускавцем" loading="lazy" decoding="async"></picture>
+        <template class="warm-evening"><div class="summer-grid evening-grid" role="img" aria-label="Вечірній Трускавець — бювет, дерев’яна вілла, альтанка та готель у підсвітці"><img loading="lazy" decoding="async" src="img/vecherniy-hero-1600.webp" alt=""><img loading="lazy" decoding="async" src="img/vecherniy-2-1200.webp" alt=""><img loading="lazy" decoding="async" src="img/vecherniy-3-1200.webp" alt=""><img loading="lazy" decoding="async" src="img/vecherniy-4-1200.webp" alt=""></div></template><picture><source type="image/webp" srcset="img/bus-vecherniy-400.webp 400w, img/bus-vecherniy-800.webp 800w, img/bus-vecherniy-1200.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 380px"><img class="tour-img" src="img/bus-vecherniy-800.jpg" width="1200" height="800" alt="Вечірня прогулянка Трускавцем" loading="lazy" decoding="async"></picture>
         <div class="tour-content">
             <h3>Вечірній Трускавець</h3>
             <div class="tour-stats"><span>⏱️ 16:00–18:00</span><span>💰 150 грн</span><span>📅 Середа та субота</span></div>
@@ -1151,7 +1153,7 @@ viewCatalog();
   for (const img of document.querySelectorAll('img[alt^="Зимовий круїз"],img[alt^="Зимова екскурсія до Славського і на Тростян"]')) {
     img.alt = img.alt.replace(/^Зимовий круїз/, 'Круїз').replace(/^Зимова екскурсія/, 'Екскурсія');
   }
-  for (const slug of ['synevyr','borzhava','uzhhorod','tram','berehove','kosyno']) {
+  for (const slug of ['synevyr','borzhava','uzhhorod','tram','berehove','kosyno','evening']) {
     const warm = document.querySelector('template.warm-' + slug);
     const cover = warm?.nextElementSibling;
     if (cover?.matches('picture')) cover.replaceWith(warm.content);

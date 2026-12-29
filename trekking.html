@@ -589,7 +589,11 @@ body .tour-card .tour-label{background:#08161ee8;color:#f5cd7a}
 @media(min-width:761px){.front.hike>div{width:46%}}
 @media(max-width:760px){
 .front.hike h1{font-size:clamp(28px,7.6vw,42px);max-width:21ch}
-.front.hike:before{background:linear-gradient(transparent 24%,#04192ee8 53%,#061c30fa)}
+.front.hike{display:block;min-height:0;padding:0 0 22px}
+.front.hike img{position:static;display:block;width:100%;height:118vw;object-position:center 66%}
+.front.hike:before{display:none}
+.front.hike>div{position:relative;margin-top:-9vw;padding:10vw 5% 0;background:linear-gradient(transparent,var(--bg) 9vw)}
+.front.hike .aboutGo{margin-inline:auto}
 }
 .front.hike .aboutGo:focus-visible{outline:3px solid white;outline-offset:3px}
 </style>
@@ -621,7 +625,7 @@ m.addEventListener('focusout',e=>{if(e.relatedTarget&&!m.contains(e.relatedTarge
 </div></div><section class="features" aria-label="Переваги походів з VEGA-ТУР">
     <div class="feature-card">
         <h3>🏔️ Авторські маршрути</h3>
-        <p>На Говерлі ми йдемо по колу, щоб на спуску побачити Чорногору з іншого боку. А на Боржаві за день встигаємо пройти полонинами від Гимби до Великого Верху й спуститися в прохолоду лісу до водоспаду Шипіт.</p>
+        <p>За роки походів ми зібрали в наших маршрутах улюблені куточки Карпат — від тихих лісових стежок до панорамних хребтів.</p>
     </div>
     <div class="feature-card">
         <h3>🥾 Понад 25 років досвіду</h3>

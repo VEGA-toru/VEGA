@@ -3,12 +3,12 @@
 
   <url>
     <loc>https://vega-tur.pp.ua/avtobusni-ekskursii.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
 
   <url>
     <loc>https://vega-tur.pp.ua/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -111,5 +111,9 @@
   <url>
     <loc>https://vega-tur.pp.ua/tours/pohar.html</loc>
     <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://vega-tur.pp.ua/tours/skhidnytsia-urych-tustan.html</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>
